@@ -1,1 +1,7 @@
+* [Alignments and crosswalks](Alignments-and-crosswalks)
+* [Application profiles](Application-profiles)
+* [Data aspects - semantics](Data-aspects---semantics)
 * [Data service](Data-service)
+* [Dataset versioning](Dataset-versioning)
+* [License and rights](License-and-rights)
+* [Provenance patterns](Provenance-patterns)
