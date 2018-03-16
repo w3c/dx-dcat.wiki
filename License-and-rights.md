@@ -1,0 +1,1 @@
+This page is for proposals related to the [licenses and rights milestone](https://github.com/w3c/dxwg/milestone/1).
