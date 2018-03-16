@@ -1,0 +1,1 @@
+This page is for proposals related to the [application profiles milestone](https://github.com/w3c/dxwg/milestone/3).
