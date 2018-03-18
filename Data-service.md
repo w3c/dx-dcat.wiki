@@ -9,7 +9,7 @@ It has been suggested that **dcat:Distribution** (or a subclass) can be used for
 
 GeoDCAT-AP took a different approach. The adopted solution followed from considering **dcat:Catalog** as a type of service (corresponding to a geospatial catalog service, as a CSW), and used **dctype:Service** for WMS, WFS, WCS etc services.
 
-So a class for Services is already needed, and while dctype:Service might be enough, there may be a need for a small service taxonomy in the DCAT model that also ties in with dcat:Catalog. I propose the addition of two classes:
+So a class for Services is already needed, and while **dctype:Service** might be enough, there may be a need for a small service taxonomy in the DCAT model that also ties in with **dcat:Catalog**. I propose the addition of two classes:
 
 1. **WebService** - an (abstract) superclass of Catalog and
 1. **DataService**
