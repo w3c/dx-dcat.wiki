@@ -5,11 +5,11 @@ Two of the listed use-cases relate to the description of data services:
 * [DCAT Distribution to describe web services - ID6](https://www.w3.org/TR/dcat-ucr/#ID6)
 * [Modeling service-based data access - ID18](https://www.w3.org/TR/dcat-ucr/#ID18)
 
-It has been suggested that **dcat:Distribution** (or a subclass) can be used for the description of a data service, and early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but are marked deprecated in the published vocabulary. Furthermore, in the current core DCAT model **dcat:Distribution** is a second-class resource, often implemented as an RDF blank-node, and is not expected to be accessed or described separately from the **dcat:Dataset** that it represents.
+It has been suggested that **dcat:Distribution** (or a subclass) can be used for the description of a data service, and early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but they are marked "deprecated" in the published vocabulary. Furthermore, in the current core DCAT model **dcat:Distribution** is a second-class resource, often implemented as an RDF blank-node, and is not expected to be accessed or described separately from the **dcat:Dataset** that it represents.
 
 GeoDCAT-AP took a different approach. The adopted solution followed from considering **dcat:Catalog** as a type of service (corresponding to a geospatial catalog service, as a CSW), and used **dctype:Service** for WMS, WFS, WCS etc services.
 
-So a class for Services is already needed, and while **dctype:Service** might be enough, there may be a need for a small service taxonomy in the DCAT model that also ties in with **dcat:Catalog**. I propose the addition of two classes:
+So a class for Services is already needed, and while **dctype:Service** has supported some implementations, it looks like cataloging services is a first class requirements and needs to be surfaced in the core DCAT model. To support this, I propose a small service taxonomy in the DCAT model that recognizes that **dcat:Catalog** is a services that might catalog services. It adds two classes:
 
 1. **WebService** - an (abstract) superclass of Catalog and
 1. **DataService**
