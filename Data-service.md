@@ -17,7 +17,7 @@ as shown in the next figure -
 
 ![taxonomy of DCAT web services](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/WebService.png)
 
-New classes and properties are shown here with the **dcat-s:** prefix. 
+New classes and properties are shown here with the **dcat-s:** prefix - if this proposal is accepted I would expect them to be rolled into the dcat: namespace. 
 
 A description of a data-service may be part of a DCAT **Catalog**. And a **DataService** will indicate the **Datasets** that it serves. So the core DCAT model is enhanced as shown in the next figure -
 
