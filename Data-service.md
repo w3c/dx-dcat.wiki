@@ -17,6 +17,7 @@ It adds two classes:
 
 1. **WebService** - an (abstract) superclass of Catalog and
 1. **DataService**
+
 _New classes and properties are shown here with the `dcat-s:` prefix - (if this proposal is accepted I would expect them to be rolled into the dcat: namespace)._ 
 
 A description of a data-service may be included in a DCAT **Catalog**. And a **DataService** should indicate the **Datasets** that it serves. So the DCAT model backbone is extended as shown in the next figure -
