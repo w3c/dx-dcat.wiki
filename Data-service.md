@@ -23,6 +23,6 @@ A description of a data-service may be part of a DCAT **Catalog**. And a **DataS
 
 ![DCAT core model with DataService added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/DataService.png)
 
-This enhanced DCAT model allows both **Datasets** and **DataServices** to be cataloged, and for **DataServices** to clearly indicate the **Datasets** served. A classification (controlled vocabulary) of service-types will be needed to provide values for the dcterms:type property of a service. This should be formalized as a **skos:ConceptScheme** and associated with a catalog of services through the **dcat:themeTaxonomy** link.
+This enhanced DCAT model allows both **Datasets** and **DataServices** to be cataloged, and for **DataServices** to clearly indicate the **Datasets** served. A classification (controlled vocabulary) of service-types will be needed to provide values for the dcterms:type property of a service (e.g. discovery, view, download, interpolation, ...). This should be formalized as a **skos:ConceptScheme** and associated with a catalog of services through the **dcat:themeTaxonomy** link. **dcterms:conformsTo** should be used to indicate the service definition or standard (e.g. WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
 
 The relationship between **DataService** and **Distribution** needs some more thought. In particular the property **dcat:accessURL** might need supplementing or replacing with **dcat-s:accessService**
