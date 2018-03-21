@@ -2,7 +2,7 @@ _This page is for proposals related to the [data aspects & semantics milestone](
 
 Predicates from other W3C vocabularies that might be used to support more specific semantic descriptions of datasets:
 
-From [SOSA/SSN](https://www.w3.org/TR/vocab-ssn/)
+From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:observedProperty](https://www.w3.org/TR/vocab-ssn/#SOSAobservedProperty)
 * [sosa:hasFeatureOfInterest](https://www.w3.org/TR/vocab-ssn/#SOSAhasFeatureOfInterest)
 * [sosa:usedProcedure](https://www.w3.org/TR/vocab-ssn/#SOSAusedProcedure)
