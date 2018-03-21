@@ -3,10 +3,11 @@ _This page is for proposals related to the [data aspects & semantics milestone](
 Predicates from other W3C vocabularies that might be used to support more specific semantic descriptions of datasets:
 
 From [SOSA/SSN](https://www.w3.org/TR/vocab-ssn/)
-* observedProperty
-* hasFeatureOfInterest
-* usedProcedure
-* madeBySensor
+* [sosa:observedProperty](https://www.w3.org/TR/vocab-ssn/#SOSAobservedProperty)
+* [sosa:hasFeatureOfInterest](https://www.w3.org/TR/vocab-ssn/#SOSAhasFeatureOfInterest)
+* [sosa:usedProcedure](https://www.w3.org/TR/vocab-ssn/#SOSAusedProcedure)
+* [sosa:madeBySensor](https://www.w3.org/TR/vocab-ssn/#SOSAmadeBySensor)
+* [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime) ~ `dcterms:temporal`
 
 From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
 * [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
