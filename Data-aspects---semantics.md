@@ -22,5 +22,6 @@ From [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications)
 From [schema.org](https://schema.org/docs/schemas.html)
 * [variablesMeasured](https://schema.org/variablesMeasured) but see https://github.com/schemaorg/schemaorg/issues/1471 
 * [instrument](https://schema.org/instrument)
+* [object](https://schema.org/object)
 
 Suggested in [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
