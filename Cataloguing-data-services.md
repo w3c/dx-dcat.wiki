@@ -1,4 +1,4 @@
-_This page is for proposals related to the [data services milestone](https://github.com/w3c/dxwg/milestone/5)._
+_This page is for proposals related to the [cataloguing data services milestone](https://github.com/w3c/dxwg/milestone/5)._
 
 Two of the listed use-cases relate to the description of data services:
 
