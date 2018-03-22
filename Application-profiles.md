@@ -1,4 +1,4 @@
-This page is for proposals related to the [application profiles milestone](https://github.com/w3c/dxwg/milestone/3).
+_This page is for proposals related to the [application profiles milestone](https://github.com/w3c/dxwg/milestone/3)._
 
 RobA has made a [first proposal for an RDF vocabulary to describe profiles](https://github.com/w3c/dxwg/blob/roba-profile/dcat/rdf/profile.ttl) along with some [examples](https://github.com/w3c/dxwg/blob/roba-profile/dcat/rdf/profile_examples.ttl) from DCAT v 1.0 DCAT-AP and OGC. Here follows the example for DCAT-AP. Comments with LarsG are from me (to see if I understand Rob's thinking correctly)
 
