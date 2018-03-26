@@ -5,9 +5,9 @@ Two of the listed use-cases relate to the description of data services:
 * [DCAT Distribution to describe web services - ID6](https://www.w3.org/TR/dcat-ucr/#ID6)
 * [Modeling service-based data access - ID18](https://www.w3.org/TR/dcat-ucr/#ID18)
 
-It has been suggested that `dcat:Distribution` (or a subclass) can be used for the description of a data service, and early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but they are marked "deprecated" in the published vocabulary. Furthermore, in the current core DCAT model `dcat:Distribution` is a second-class resource, often implemented as an RDF blank-node, and is not expected to be accessed or described separately from the `dcat:Dataset` that it represents. GeoDCAT-AP took a different approach. The adopted solution considers `dcat:Catalog` as a type of service (corresponding to a geospatial catalog service, as a CSW), and used `dctype:Service` for WMS, WFS, WCS etc services.
+Early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but they are marked "deprecated" in the published vocabulary. It has been suggested that `dcat:Distribution` (or a subclass) can be used for the description of a data service, but in the current core DCAT model `dcat:Distribution` is a second-class resource, and individuals are often implemented as RDF blank-nodes, and are not expected to be accessed or described separately from the `dcat:Dataset` that it represents. GeoDCAT-AP took a different approach, considering `dcat:Catalog` as a type of service (corresponding to a geospatial catalog service, as a CSW), and using `dctype:Service` for WMS, WFS, WCS (etc) services in the catalog.
 
-So it looks like cataloging services is a first-class requirement, and therefore a class for data services should be a first-class element in the DCAT backbone. 
+In practice it looks like cataloging services is a first-class requirement, and therefore a class for data services should be a first-class element in the DCAT backbone. 
 
 To satisfy this requirement, I propose a small service taxonomy that recognizes that `dcat:Catalog` is a service and adds one class to DCAT, provisionally called `dcat-s:DataService`. 
 
