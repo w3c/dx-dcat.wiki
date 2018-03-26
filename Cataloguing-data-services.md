@@ -13,9 +13,9 @@ So it looks like cataloging services is a first class requirement, and I suggest
 
 ![taxonomy of DCAT web services](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Service.png)
 
-The `dct:type` of `dcat:Catalog` could be fixed to **discovery** and `dcat-s:DataService` to **download**
+The `dct:type` of `dcat:Catalog` could be fixed to **discovery** and `dcat-s:DataService` to **download** (using values from the INSPIRE registry). 
 
-_New classes and properties are shown here with the `dcat-s:` prefix - (if this proposal is accepted I would expect them to be rolled into the dcat: namespace)._ 
+_New classes and properties are shown here with the `dcat-s:` prefix - if this proposal is accepted they can be rolled into the `dcat:` namespace._ 
 
 A description of a data-service may be included in a DCAT **Catalog**. And a **DataService** should indicate the **Datasets** that it serves. So the DCAT model backbone is extended as shown in the next figure -
 
