@@ -1,8 +1,8 @@
 _This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
 
 DCAT supports the indication of dataset semantics through 
-* `dcat:keyword` - which has a literal value
-* `dcat:theme` - which uses a `skos:Concept` from a controlled vocabulary
+* [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
+* [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 
 However, the semantics of these properties are quite weak. 
 Predicates from other W3C vocabularies that might be used to support more specific semantic descriptions of datasets:
