@@ -9,7 +9,7 @@ Early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but the
 
 In practice, it looks like cataloging services is a first-class requirement, and therefore a class for data services should be a first-class element in the DCAT backbone. 
 
-To satisfy this requirement, I that we add one class to DCAT, provisionally called `dcat-s:DataService`, with a corresonding catalog-membership property `dcat-s:dataService`. 
+To satisfy this requirement, I propose that we add one class to DCAT, provisionally called `dcat-s:DataService`, with a corresonding catalog-membership property `dcat-s:dataService`. 
 
 _Note: New classes and properties are shown here with the `dcat-s:` prefix - if this proposal is accepted they can be rolled into the `dcat:` namespace._ 
 
