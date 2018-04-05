@@ -5,7 +5,7 @@ DCAT supports the indication of dataset semantics through
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 
 However, the semantics of these properties are quite weak. 
-Predicates from other W3C vocabularies that might be used to support more specific semantic descriptions of datasets:
+Predicates from other vocabularies that might be used to support more explicit semantic descriptions of datasets:
 
 From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:observedProperty](https://www.w3.org/TR/vocab-ssn/#SOSAobservedProperty)
