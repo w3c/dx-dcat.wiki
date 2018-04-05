@@ -25,7 +25,8 @@ From [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications)
 * [dimensions](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
 
 From [schema.org](https://schema.org/docs/schemas.html)
-* [pending:variableMeasured](https://pending.schema.org/variableMeasured) but see https://github.com/schemaorg/schemaorg/issues/1471 
+* [pending:variableMeasured](https://pending.schema.org/variableMeasured)
+* [pending:measurementTechnique](https://schema.org/measurementTechnique) 
 * [schema:instrument](https://schema.org/instrument)
 * [schema:object](https://schema.org/object)
 
