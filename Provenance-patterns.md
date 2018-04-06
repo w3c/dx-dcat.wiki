@@ -22,7 +22,7 @@ output:Dataset a dcat:Dataset ;
   prov:qualifiedDerivation [
     a prov:Derivation ;
     prov:entity input:Dataset ; 
-    prov:hadActivity   :data_anonymization 
+    prov:hadActivity :data_anonymization 
 ] .
 
 input:Dataset a dcat:Dataset .
@@ -35,6 +35,79 @@ input:Dataset a dcat:Dataset .
   prov:startedAtTime  "2018-01-23T01:52:02Z"^^xsd:dateTime;
 # When the process ended  
   prov:endedAtTime "2018-01-23T02:00:02Z"^^xsd:dateTime .
+````
+
+# Specifying the source catalog and the source metadata
+
+> :information_source: Source: [#132](https://github.com/w3c/dxwg/issues/132)
+
+In federated scenarios, metadata are harvested across catalog, and possibly transformed from the original metadata schema to the one implemented in the target catalog.
+
+For instance, the following example illustrates a scenario where a catalog (`a:Catalogue`) include a metadata record (`a:Record`), that has been harvested from another catalog (`the:SourceCatalog`). In the example, the original record corresponds to `the:SourceRecord`.
+
+````turtle
+a:Catalogue a dcat:Catalog ;
+  dcat:record a:Record .
+
+the:SourceCatalogue a dcat:Catalog .
+  dcat:record the:SourceRecord .
+
+a:Record a dcat:CatalogRecord ;
+  dct:source the:SourceRecord .
+
+the:SourceRecord a dcat:CatalogRecord .
+````
+
+The example can be further extended by specifying the metdata schema the two metadata records conform to.
+
+````turtle
+a:Catalogue a dcat:Catalog ;
+  dcat:record a:Record .
+
+the:SourceCatalogue a dcat:Catalog .
+  dcat:record the:SourceRecord .
+
+a:Record a dcat:CatalogRecord ;
+# The record conforms to the DCAT metadata schema
+  dct:conformsTo dcat: ;
+  dct:source the:SourceRecord .
+
+the:SourceRecord a dcat:CatalogRecord ;
+# The record conforms to the ISO-19115 metadata schema
+  dct:conformsTo iso-19115: .
+````
+
+Since `a:Record` and `the:SourceRecord` are encoded in different metadata schemas, it is very likely that `the:SourceRecord` has been transformed from [ISO-19115-1] to [VOCAB-DCAT] by using a software agent (e.g., the XSLT implementing the transformation rules defined in [GeoDCAT-AP])
+
+This information can be expressed by using [PROV-O], in a way similar to the example illustrated in the previous section:
+
+````turtle
+a:Catalogue a dcat:Catalog ;
+  dcat:record a:Record .
+
+the:SourceCatalogue a dcat:Catalog .
+  dcat:record the:SourceRecord .
+
+a:Record a dcat:CatalogRecord ;
+  dct:conformsTo dcat: ;
+  prov:qualifiedDerivation [
+    a prov:Derivation ;
+    prov:entity the:SourceRecord ; 
+    prov:hadActivity :data_transformation 
+] .
+
+the:SourceRecord a dcat:CatalogRecord ;
+  dct:conformsTo iso-19115: .
+
+# The process of transforming the metadata record (load the data, process it, and generate the transformed version)
+
+:data_transformation
+  a prov:Activity ;
+  prov:wasAssociatedWith :GeoDCAT-AP-XSLT .
+
+# The software agent used for running the transformation
+
+:GeoDCAT-AP-XSLT a prov:SoftwareAgent .
 ````
 
 # Specifying conformance test results on data quality
