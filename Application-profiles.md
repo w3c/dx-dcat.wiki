@@ -63,3 +63,4 @@ eg:dcat-shacl a prof:ImplResourceDesc;
 .
 ```
 This following is a graphic version of the above turtle (still lacking the `dct:type`)
+![Image depicting the code above](https://github.com/w3c/dxwg/blob/gh-pages/profiles/dxwg-profile.svg)
