@@ -9,6 +9,8 @@ Early drafts of DCAT v1 had WebService, Download and Feed as subclasses, but the
 
 In practice, it looks like cataloging services is a first-class requirement, and therefore a class for data services should be a first-class element in the DCAT backbone. 
 
+## Simon's proposal
+
 To satisfy this requirement, I propose that we add one class to DCAT, provisionally called `dcat-s:DataService`, with a corresonding catalog-membership property `dcat-s:dataService`. 
 
 _Note: New classes and properties are shown here with the `dcat-s:` prefix - if this proposal is accepted they can be rolled into the `dcat:` namespace._ 
@@ -26,3 +28,11 @@ Following the precedent of `dcat:dataset`, each of `dcat-s:dataService` and `dca
 This enhanced DCAT model allows both **Datasets** and **DataServices** to be cataloged explicitly, and for **DataServices** to clearly indicate the **Datasets** served. A classification (controlled vocabulary) of service-types will be needed to provide values for the `dcterms:type` property of a service (e.g. discovery, view, download, interpolation, ... e.g. https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). `dcterms:conformsTo` should be used to indicate the service definition or standard (e.g. WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
 
 The relationship between **DataService** and **Distribution** needs some more thought. In particular the property `dcat:accessURL` might need supplementing or replacing with `dcat-s:accessService`.
+
+## Alternative views
+
+There has been discussion of some alternative breakdowns, abstractions, and subclass hierarchies. 
+Depending on your point of view these might simplify or complicate the construction of DCAT catalogues. 
+In order to support the discussion I've tried to capture some of the options that I've heard in the diagram below. 
+
+![Some options for cataloguing sergices and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-options.png)
