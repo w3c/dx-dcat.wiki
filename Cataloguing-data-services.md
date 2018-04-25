@@ -35,4 +35,6 @@ There has been discussion of some alternative breakdowns, abstractions, and subc
 Depending on your point of view these might simplify or complicate the construction of DCAT catalogues. 
 In order to support the discussion I've tried to capture some of the options that I've heard in the diagram below. 
 
+Note that under the current DCAT model, `dcat:Distribution` is _not_ a first-class member of a `dcat:Catalog`. So other changes to the model are required in order for **DataService** to (a) be a member of a `dcat:Catalog` and (b) a subclass of `dcat:Distribution`.  
+
 ![Some options for cataloguing sergices and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-options.png)
