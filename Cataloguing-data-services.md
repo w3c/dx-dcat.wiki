@@ -18,7 +18,7 @@ In order to support the discussion I've tried to capture some of the options tha
 ## Chosen solution
 
 In the [2018-04-25 meeting of the DCAT sub-group](https://www.w3.org/2018/04/25-dxwgdcat-minutes) it was resolved to adopt a combination of options E and F. 
-This appears to offer a balance of backward compatibility and scalability going forward. 
+This appears to offer both backward compatibility and scalability going forward. 
 The following figure attempts to summarize this: 
 
 ![Chosen solution for cataloguing services and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-resolution.png)
@@ -26,9 +26,10 @@ The following figure attempts to summarize this:
 Note the following: 
 * the DCAT 2014 backbone is shown in **bold**
 * new class- and property- names are only indicative and might change
-* the blue predicates are all sub-properties of **dct:hasPart**
 * the set of sub-classes of **Service** is not complete
-* extensibility points are shown in green
+* the catalog-membership predicates (in blue) are all sub-properties of **dct:hasPart** 
+** dcat:dataset is a sub-property of dct:hasPart in DCAT 2014 already
+* natural extensibility points are shown in green
 
 The sub-classes of **Service** might be constructed using a **dct:type** property rather than by formal sub-classing. 
 Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
