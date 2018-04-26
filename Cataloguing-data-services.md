@@ -15,6 +15,8 @@ In order to support the discussion I've tried to capture some of the options tha
 
 ![Some options for cataloguing services and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-options.png)
 
+## Chosen solution
+
 In the [2018-04-25 meeting of the DCAT sub-group](https://www.w3.org/2018/04/25-dxwgdcat-minutes) it was resolved to adopt a combination of options E and F. 
 This appears to offer a balance of backward compatibility and scalability going forward. 
 The following figure attempts to summarize this: 
@@ -31,7 +33,7 @@ Note the following:
 The sub-classes of **Service** might be constructed using a **dct:type** property rather than by formal sub-classing. 
 Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
 
-## Simon's original proposal
+## Simon's original proposal - now superseded
 
 To satisfy this requirement, I propose that we add one class to DCAT, provisionally called `dcat-s:DataService`, with a corresponding catalog-membership property `dcat-s:dataService`. 
 
