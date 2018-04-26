@@ -28,7 +28,7 @@ Note the following:
 * new class- and property- names are only indicative and might change
 * the set of sub-classes of `Service` is not complete
 * the catalog-membership predicates (in blue) are all sub-properties of `dct:hasPart` 
- * `dcat:dataset` is a sub-property of `dct:hasPart` in DCAT 2014 already
+    * `dcat:dataset` is a sub-property of `dct:hasPart` in DCAT 2014 already
 * natural extensibility points are shown in green
 
 The sub-classes of `Service` might be constructed using a `dct:type` property rather than by formal sub-classing. 
