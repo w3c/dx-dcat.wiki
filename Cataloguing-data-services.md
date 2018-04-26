@@ -5,7 +5,7 @@ Two of the listed use-cases relate to the description of data services:
 * [DCAT Distribution to describe web services - ID6](https://www.w3.org/TR/dcat-ucr/#ID6)
 * [Modeling service-based data access - ID18](https://www.w3.org/TR/dcat-ucr/#ID18)
 
-Early drafts of DCAT v1 had WebService, Download and Feed as subclasses of dcat:Distribution, but they are marked "deprecated" in the published vocabulary. In the current core DCAT model `dcat:Distribution` is a second-class resource, and individuals are often implemented as RDF blank-nodes because a Distribution is not expected to be accessed or described separately from the `dcat:Dataset` that it represents. GeoDCAT-AP uses `dctype:Service` for WMS, WFS, WCS (etc) services in the catalog.
+Early drafts of DCAT v1 had WebService, Download and Feed as subclasses of `dcat:Distribution`, but they are marked "deprecated" in the published vocabulary. In the current core DCAT model `dcat:Distribution` is a second-class resource, and individuals are often implemented as RDF blank-nodes because a Distribution is not expected to be accessed or described separately from the `dcat:Dataset` that it represents. GeoDCAT-AP uses `dctype:Service` for WMS, WFS, WCS (etc) services in the catalog.
 
 ## Alternative views
 
@@ -26,12 +26,12 @@ The following figure attempts to summarize this:
 Note the following: 
 * the DCAT 2014 backbone is shown in **bold**
 * new class- and property- names are only indicative and might change
-* the set of sub-classes of **Service** is not complete
-* the catalog-membership predicates (in blue) are all sub-properties of **dct:hasPart** 
-** dcat:dataset is a sub-property of dct:hasPart in DCAT 2014 already
+* the set of sub-classes of `Service` is not complete
+* the catalog-membership predicates (in blue) are all sub-properties of `dct:hasPart` 
+..* `dcat:dataset` is a sub-property of `dct:hasPart` in DCAT 2014 already
 * natural extensibility points are shown in green
 
-The sub-classes of **Service** might be constructed using a **dct:type** property rather than by formal sub-classing. 
+The sub-classes of `Service` might be constructed using a `dct:type` property rather than by formal sub-classing. 
 Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
 
 ## Simon's original proposal - now superseded
