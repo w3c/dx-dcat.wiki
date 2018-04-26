@@ -24,8 +24,12 @@ The following figure attempts to summarize this:
 Note the following: 
 * the DCAT 2014 backbone is shown in **bold**
 * extensibility points are shown in green
-* the blue predicates are all sub-properties of dct:hasPart
 * all new class- and property- names are indicative and might change
+* the blue predicates are all sub-properties of **dct:hasPart**
+* the set of sub-classes of **Service** is not complete
+
+The sub-classes of **Service** might be constructed using a **dct:type** property rather than by formal sub-classing. 
+Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
 
 ## Simon's original proposal
 
