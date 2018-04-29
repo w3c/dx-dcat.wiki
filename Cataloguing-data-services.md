@@ -9,16 +9,16 @@ Early drafts of DCAT v1 had WebService, Download and Feed as subclasses of `dcat
 
 ## Alternative views
 
-There has been discussion of some alternative breakdowns, abstractions, and subclass hierarchies. 
+There are a number of alternative breakdowns, abstractions, and subclass hierarchies. 
 Depending on your point of view these might simplify or complicate the construction of DCAT catalogues. 
-In order to support the discussion I've tried to capture some of the options that I've heard in the diagram below. 
+In order to support the discussion some of the options are shown in the diagram below. 
 
 ![Some options for cataloguing services and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-options.png)
 
 ## Chosen solution
 
 In the [2018-04-25 meeting of the DCAT sub-group](https://www.w3.org/2018/04/25-dxwgdcat-minutes) it was resolved to adopt a combination of options E and F. 
-This appears to offer both backward compatibility and scalability going forward. 
+This offers both backward compatibility and scalability going forward. 
 The following figure attempts to summarize this: 
 
 ![Chosen solution for cataloguing services and other things](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Catalog-membership-resolution.png)
@@ -34,22 +34,32 @@ Note the following:
 The sub-classes of `Service` might be constructed using a `dct:type` property rather than by formal sub-classing. 
 Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
 
-## Simon's original proposal - now superseded
+## Simon's revised proposal 
 
-To satisfy this requirement, I propose that we add one class to DCAT, provisionally called `dcat-s:DataService`, with a corresponding catalog-membership property `dcat-s:dataService`. 
+* five new classes
+    1. `dcat:CataloguedItem` - the super-class for all members of a `dcat:Catalog`
+    2. `dcat:Service` - the class of all catalogued services
+    3. `dcat:DataDistributionService`
+    4. `dcat:DataTransformationService` 
+    5. `dcat:DiscoveryService` 
 
-_Note: New classes and properties are shown here with the `dcat-s:` prefix - if this proposal is accepted they can be rolled into the `dcat:` namespace._ 
+![DCAT core model with generic CataloguedItem and Services added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Backbone.png)
 
-![taxonomy of DCAT web services](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Service.png)
+A `dcat:Service` is expected to have a value for `dcterms:type` and `dcterms:conformsTo`. 
+A classification (controlled vocabulary) of service-types will provide values for the `dcterms:type` property of a service (e.g. discovery, view, download, interpolation). 
+The specialized service types shown have the value of the `dcterms:type` property fixed to values from [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). 
+Individuals of the specialized service types might alternatively be implemented as individuals of the 'generic' `dcat:Service`, with the `dcterms:type` property bound to a value from a suitable service-type taxonomy.
 
-The `dct:type` of `dcat-s:DataService` is fixed to **download** (value here from the INSPIRE registry). An individual catalog _service_ might be classified as a `dctype:Service` as well as `dcat:Catalog`, with its `dct:type` fixed to **discovery**.   
+`dcterms:conformsTo` should be used to indicate the service definition or standard (e.g. OGC WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
 
-A **DataService** should indicate the **Datasets** that it serves. So the DCAT model backbone is extended as shown in the next figure -
+* four new properties
+    1. `dcat:service` - property to link a catalog to a service description
+    1. `dcat:catalog` - property to link a catalog to a member catalog
+    3. `dcat:servesDataset` - property to link a `dcat:DataDistributionService` to a `dcat:Dataset` which it can serve
+    4. `dcat:accessService` - property to link a `dcat:Distribution` to a `dcat:DataDistributionService` which can serve it
 
-![DCAT core model with DataService added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Backbone.png)
+![DCAT catalog-membership predicates](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/membership-predicate.png)
 
-Following the precedent of `dcat:dataset`, each of `dcat-s:dataService` and `dcat-s:servesData` can be sub-properties of `dct:hasPart`. 
+The catalog-membership predicates `dcat:dataset`, `dcat:service` and `dcat:catalog` are sub-properties of `dcterms:hasPart` and `rdfs:member`. 
 
-This enhanced DCAT model allows both **Datasets** and **DataServices** to be cataloged explicitly, and for **DataServices** to clearly indicate the **Datasets** served. A classification (controlled vocabulary) of service-types will be needed to provide values for the `dcterms:type` property of a service (e.g. discovery, view, download, interpolation, ... e.g. https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). `dcterms:conformsTo` should be used to indicate the service definition or standard (e.g. WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
-
-The relationship between **DataService** and **Distribution** needs some more thought. In particular the property `dcat:accessURL` might need supplementing or replacing with `dcat-s:accessService`.
+This enhanced DCAT model allows **Datasets**, **Services**, other **Catalogs**, or anything else to be cataloged explicitly, all considered to be sub-classes of `dcat:CataloguedItem`, and also for **DataDistributionServices** to clearly indicate the **Datasets** served. 
