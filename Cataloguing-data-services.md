@@ -36,12 +36,12 @@ Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](htt
 
 ## Simon's revised proposal 
 
-* five new classes
+* three/five new classes
     1. `dcat:CataloguedItem` - the super-class for all members of a `dcat:Catalog`
     2. `dcat:Service` - the class of all catalogued services
     3. `dcat:DataDistributionService`
-    4. `dcat:DataTransformationService` 
-    5. `dcat:DiscoveryService` 
+    4. `dcat:DataTransformationService` (to be confirmed)
+    5. `dcat:DiscoveryService` (to be confirmed)
 
 ![DCAT core model with generic CataloguedItem and Services added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Backbone.png)
 
@@ -54,12 +54,14 @@ Individuals of the specialized service types might alternatively be implemented 
 
 * four new properties
     1. `dcat:service` - property to link a catalog to a service description
-    1. `dcat:catalog` - property to link a catalog to a member catalog
+    2. `dcat:catalog` - property to link a catalog to a member catalog
     3. `dcat:servesDataset` - property to link a `dcat:DataDistributionService` to a `dcat:Dataset` which it can serve
     4. `dcat:accessService` - property to link a `dcat:Distribution` to a `dcat:DataDistributionService` which can serve it
 
 ![DCAT catalog-membership predicates](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/membership-predicate.png)
 
-The catalog-membership predicates `dcat:dataset`, `dcat:service` and `dcat:catalog` are sub-properties of `dcterms:hasPart` and `rdfs:member`. 
+* The catalog-membership predicates `dcat:dataset`, `dcat:service` and `dcat:catalog` are sub-properties of `dcterms:hasPart` and `rdfs:member`. 
+
+* The links `dcat:servesDataset` and `dcat:accessService` still need discussing. 
 
 This enhanced DCAT model allows **Datasets**, **Services**, other **Catalogs**, or anything else to be cataloged explicitly, all considered to be sub-classes of `dcat:CataloguedItem`, and also for **DataDistributionServices** to clearly indicate the **Datasets** served. 
