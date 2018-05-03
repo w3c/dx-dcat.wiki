@@ -57,6 +57,7 @@ Individuals of the specialized service types might alternatively be implemented 
     2. `dcat:catalog` - property to link a catalog to a member catalog
     3. `dcat:servesDataset` - property to link a `dcat:DataDistributionService` to a `dcat:Dataset` which it can serve
     4. `dcat:accessService` - property to link a `dcat:Distribution` to a `dcat:DataDistributionService` which can serve it
+        * `accessService` replaces (or specializes) `dcat:accessURL` which had no range constraints
 
 ![DCAT catalog-membership predicates](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/membership-predicate.png)
 
