@@ -45,9 +45,10 @@ Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](htt
 
 ![DCAT core model with generic CataloguedItem and Services added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Backbone.png)
 
-A `dcat:Service` is expected to have a value for `dcterms:type` and `dcterms:conformsTo`. 
-A classification (controlled vocabulary) of service-types will provide values for the `dcterms:type` property of a service (e.g. discovery, view, download, interpolation). 
-The specialized service types shown have the value of the `dcterms:type` property fixed to values from [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). 
+A `dcat:Service` is expected to have a value for `dcterms:type` (inherited from `dcat:CataloguedItem`) and `dcterms:conformsTo`. 
+
+The value of `dcterms:type` should be taken from a classification (controlled vocabulary) of service-types (e.g. discovery, view, download, interpolation, coordinate-transformation). 
+The service types shown here might have `dcterms:type` fixed to values from [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). 
 Individuals of the specialized service types might alternatively be implemented as individuals of the 'generic' `dcat:Service`, with the `dcterms:type` property bound to a value from a suitable service-type taxonomy.
 
 `dcterms:conformsTo` should be used to indicate the service definition or standard (e.g. OGC WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
