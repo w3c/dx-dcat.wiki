@@ -1,6 +1,6 @@
 _This page is for proposals related to the [application profiles milestone](https://github.com/w3c/dxwg/milestone/3)._
 
-RobA and NicholasCar have made a start, with feedback from others [ for an RDF vocabulary to describe profiles](https://github.com/w3c/dxwg/tree/gh-pages/profiledesc) along with some [examples](https://github.com/w3c/dxwg/tree/gh-pages/gh-pages/examples) from DCAT v 1.0, DCAT-AP, OGC and some Geoscience Australia projects. Here follows the example for DCAT-AP. Comments with LarsG are from me (to see if I understand Rob's thinking correctly)
+RobA and NicholasCar have made a start, with feedback from others [ for an RDF vocabulary to describe profiles](https://github.com/w3c/dxwg/tree/gh-pages/profiledesc) along with some [examples](https://github.com/w3c/dxwg/tree/gh-pages/profiledesc/examples) from DCAT v 1.0, DCAT-AP, OGC and some Geoscience Australia projects. Here follows the example for DCAT-AP. Comments with LarsG are from me (to see if I understand Rob's thinking correctly)
 
 ```
 #DCAT-AP examples
