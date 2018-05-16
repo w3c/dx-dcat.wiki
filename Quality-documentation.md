@@ -1,0 +1,1 @@
+_This page is for proposals related to the milestone  [Description of quality in DCAT](https://github.com/w3c/dxwg/milestone/12)._
