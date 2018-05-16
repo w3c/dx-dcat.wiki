@@ -13,7 +13,7 @@ For those who are not familiar with DQV, the DQV can relate any items with diffe
 Each type of quality statement can be related to one or more quality dimensions, namely, quality characteristics relevant to the consumer. The practice to see the quality as a multi-dimensional space is consolidated in the field of quality management, it is a sort of pattern which helps in splitting the quality management into addressable chunks.
 DQV does not define a normative list of quality dimensions. Starting from use cases included in the [DWBP Use Cases & Requirements document](http://www.w3.org/TR/2015/NOTE-dwbp-ucr-20150224/), DQV offers the quality dimensions proposed in [ISO 25012](http://iso25000.com/index.php/en/iso-25000-standards/iso-250123) and [Zaveri et al.](https://content.iospress.com/articles/semantic-web/sw175) as two possible starting points. It also provides an [RDF representation](https://www.w3.org/2016/05/ldqd) for the quality dimensions and categories defined in the latter. Ultimately, implementers will need to choose themselves the collection of quality dimensions that best fits their needs.
  
-## Proposal 1: To reuse DQV (as it is) for describing the quality-related information of DCAT Datasets and Distributions.
+## Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
 
 The properties `dqv:hasQualityAnnotation` and   `dqv:hasQualityMeasurement` can connect  DCAT dataset/distribution to `dqv:QualityAnnotation ` and  `dqv:QualityMeasurement`.
 dcterms:Standard, and dqv:QualityPolicy  can be considered as well.
@@ -23,7 +23,7 @@ dcterms:Standard, and dqv:QualityPolicy  can be considered as well.
 (The following excerpts readapt some examples included in DQV Note)
 
 Considering  (i) a dataset `:busStopInGenoa`, which provides an incomplete georeferenced list of bus stops in Genoa; 
-(ii) the quality dimension ldqd:completeness, which refers to "the degree to which all required information is present in a particular dataset"; we can provide information about the completeness of  the dataset :busStopInGenoa  by the quality annotation `:qualityNote` included in the following excerpt.
+(ii) the quality dimension `ldqd:completeness`, which refers to "the degree to which all required information is present in a particular dataset"; we can provide information about the completeness of the dataset `:busStopInGenoa` by the quality annotation `:qualityNote` included in the following excerpt.
     
     :busStopInGenoa a dcat:Dataset ;
         dqv:hasQualityAnnotation :qualityNote .
@@ -42,7 +42,7 @@ Considering  (i) a dataset `:busStopInGenoa`, which provides an incomplete geore
         dc:format "text/plain" 
         . 
 
-Alternatively, the following quality measurement `:myMeasurement` for the metric  `:completenessWRTExpectedNumberOfEntities` provides the same quality information.
+The following `:myMeasurement` quality measurement for the `:completenessWRTExpectedNumberOfEntities` metric provides the same quality information.
 
     :busStopInGenoa
         dqv:hasQualityMeasurement :myMeasurement .
