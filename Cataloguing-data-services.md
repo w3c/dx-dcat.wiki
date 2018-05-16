@@ -26,26 +26,26 @@ The following figure attempts to summarize this:
 Note the following: 
 * the DCAT 2014 backbone is shown in **bold**
 * new class- and property- names are only indicative and might change
-* the set of sub-classes of `Service` is not complete
+* the set of sub-classes of `DataService` is not complete
 * the catalog-membership predicates (in blue) are all sub-properties of `dct:hasPart` 
     * `dcat:dataset` is a sub-property of `dct:hasPart` in DCAT 2014 already
 * natural extensibility points are shown in green
 
-The sub-classes of `Service` might be constructed using a `dct:type` property rather than by formal sub-classing. 
+The sub-classes of `DataService` might be constructed using a `dct:type` property rather than by formal sub-classing. 
 Type vocabularies such as [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType) are available for this. 
 
 ## Simon's revised proposal 
 
 * three/five new classes
     1. `dcat:CataloguedItem` - the super-class for all members of a `dcat:Catalog`
-    2. `dcat:Service` - the class of all catalogued services
+    2. `dcat:DataService` - the class of all catalogued services
     3. `dcat:DataDistributionService`
     4. `dcat:DataTransformationService` (to be confirmed)
     5. `dcat:DiscoveryService` (to be confirmed)
 
 ![DCAT core model with generic CataloguedItem and Services added](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/Backbone.png)
 
-A `dcat:Service` is expected to have a value for `dcterms:type` (inherited from `dcat:CataloguedItem`) and `dcterms:conformsTo`. 
+A `dcat:DataService` is expected to have a value for `dcterms:type` (inherited from `dcat:CataloguedItem`) and `dcterms:conformsTo`. 
 
 The value of `dcterms:type` should be taken from a classification (controlled vocabulary) of service-types (e.g. discovery, view, download, interpolation, coordinate-transformation). 
 The service types shown here might have `dcterms:type` fixed to values from [the INSPIRE Spatial data service type vocabulary](https://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType). 
@@ -53,17 +53,19 @@ Individuals of the specialized service types might alternatively be implemented 
 
 `dcterms:conformsTo` should be used to indicate the service definition or standard (e.g. OGC WMS, WFS, SOS, WCS, SPARQL-query, OAI-ORE, ...)
 
-* four new properties
+* five new properties
     1. `dcat:service` - property to link a catalog to a service description
     2. `dcat:catalog` - property to link a catalog to a member catalog
     3. `dcat:servesDataset` - property to link a `dcat:DataDistributionService` to a `dcat:Dataset` which it can serve
     4. `dcat:accessService` - property to link a `dcat:Distribution` to a `dcat:DataDistributionService` which can serve it
-        * `accessService` replaces (or specializes) `dcat:accessURL` which had no range constraints
+        * `accessService` specializes `dcat:accessURL` which had no range constraints
+    5. `dcat:hasDatasetPart` - property to link a `dcat:Dataset` to another `dcat:Dataset` which is part of it
 
 ![DCAT catalog-membership predicates](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/membership-predicate.png)
 
 * The catalog-membership predicates `dcat:dataset`, `dcat:service` and `dcat:catalog` are sub-properties of `dcterms:hasPart` and `rdfs:member`. 
 
 * The links `dcat:servesDataset` and `dcat:accessService` still need discussing. 
+* The predicates `dcat:hasDatasetPart` is a sub-property of `dcterms:hasPart` and supports relationships with components and sub-sets - still need discussing. 
 
-This enhanced DCAT model allows **Datasets**, **Services**, other **Catalogs**, or anything else to be cataloged explicitly, all considered to be sub-classes of `dcat:CataloguedItem`, and also for **DataDistributionServices** to clearly indicate the **Datasets** served. 
+This enhanced DCAT model allows **Datasets**, **DataServices**, other **Catalogs**, or anything else to be cataloged explicitly, all considered to be sub-classes of `dcat:CataloguedItem`, and also for **DataDistributionServices** to clearly indicate the **Datasets** served. 
