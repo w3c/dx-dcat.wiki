@@ -5,3 +5,4 @@
 * [Dataset versioning](Dataset-versioning)
 * [License and rights](License-and-rights)
 * [Provenance patterns](Provenance-patterns)
+* [Quality Documentation for DCAT items (e.g., datasets, distributions, ...)](Quality-documentation)
