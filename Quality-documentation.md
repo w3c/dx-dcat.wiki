@@ -80,6 +80,15 @@ The following `:myMeasurement` quality measurement for the `:completenessWRTExpe
         prov:endedAtTime      "2018-05-27T02:52:02Z"^^xsd:dateTime;
         prov:startedAtTime     "2018-05-27T00:52:02Z"^^xsd:dateTime .
 
+
+## Proposal 2: To define new properties for DCAT building upon the DQV
+
+If we want to provide a more specific semantics than in Proposal 1, we might consider specialising `dqv:hasQualityMeasurement` and `dqv:hasQualityAnnotation`. For example, we might consider the extension illustrated in the following figure.
+![property hierarchy](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/DCATPropertyExtensionToDQV.png)
+
+This might have sense if we want assuming some sorts of domain restriction for `dcat:hasQualityDescription`, for example,  restricting the property domain to dcat:CatalogItem or an equivalent union of dcat:Dataset, dcat:Distribution, dcat:Catalog and dcat:Service, 
+
+
 (to be continued ...)
 
 
