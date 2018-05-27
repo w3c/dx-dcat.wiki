@@ -1,0 +1,1 @@
+The requirement [RDSC](https://www.w3.org/TR/dcat-ucr/#RDSC) on 'data citation' indicates that the revision of DCAT should "Provide a way to specify information required for data citation (e.g., dataset authors, title, publication year, publisher, persistent identifier)". The related use cases is [ID10](https://www.w3.org/TR/dcat-ucr/#ID10).
