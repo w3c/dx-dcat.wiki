@@ -14,6 +14,10 @@ From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:madeBySensor](https://www.w3.org/TR/vocab-ssn/#SOSAmadeBySensor)
 * [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime) ~ `dcterms:temporal`
 
+![DCAT + SSN profile](https://raw.githubusercontent.com/CSIRO-enviro-informatics/dcat-science-profiles/master/empo/Empirical-observations-profile.png)
+
+Example of a DCAT profile which adds properties from SOSA/SSN
+
 From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
 * [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
 * [qb:measure](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
