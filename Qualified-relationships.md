@@ -1,14 +1,16 @@
 # Qualified relation pattern and precedents
 
-The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary) or defined at 'run-time'. Examples of qualified relationships in W3C vocabularies include:
+The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary) or defined at 'run-time'. Examples of qualified relationships in W3C vocabularies include:
 
-1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg). 
+1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
 
-2. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations/) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
+2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relations between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
+
+3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations/) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
 
 # DCAT requirements
 
-The following **Use Cases** potentially involve solutions using qualified forms
+The following **Use Cases** potentially require solutions using qualified forms
 - [Relationships between Datasets [ID32]](https://w3c.github.io/dxwg/ucr/#ID32)
 - [Relationships between Distributions of a Dataset [ID34]](https://w3c.github.io/dxwg/ucr/#ID34)
 - [Modeling data lineage [ID12]](https://w3c.github.io/dxwg/ucr/#ID12)
@@ -17,7 +19,7 @@ The following **Use Cases** potentially involve solutions using qualified forms
 - [Modeling agent roles [ID13]](https://w3c.github.io/dxwg/ucr/#ID13)
 - [Guidance on the use of qualified forms [ID19]](https://w3c.github.io/dxwg/ucr/#ID19)
 
-The following **Requirements** appear to be amenable to solutions using qualified forms
+The following **Requirements** appear to be resolvable using qualified forms
 - [Provenance information [RPIF]](https://w3c.github.io/dxwg/ucr/#RPIF) #76
 - [Funding source [RFS]](https://w3c.github.io/dxwg/ucr/#RFS) #66
 - [Project context [RPCX]](https://w3c.github.io/dxwg/ucr/#RPCX) #71
