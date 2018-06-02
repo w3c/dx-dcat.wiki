@@ -2,6 +2,8 @@
 
 The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary) or defined at 'run-time'. 
 
+![Qualified relation pattern](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png)
+
 Examples of qualified relationships in existing W3C vocabularies include:
 
 1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
