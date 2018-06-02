@@ -12,7 +12,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 
 Simple relationships can be related to qualified relationships using property-chain-axioms. 
 For example, in the [proposed Project ontology](https://dr-shorthair.github.io/ont/project/) the relation
-- `proj:hasLeader` matches the property chain `prov:qualifiedAssociation/prov:agent` with the value of `prov:hadRole` on the association class fixed to `leader`
+- `proj:hasSponsor` matches the property chain `prov:qualifiedAssociation/prov:agent` with the value of `prov:hadRole` on the association class fixed to `sponsor`
 - `proj:hasSubActivity` matches the property chain `proj:hasRelatedActivity/prov:activity` with the value of `prov:hadRole` on the association class fixed to `sub-activity`
 
 # DCAT requirements
