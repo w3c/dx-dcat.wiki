@@ -4,9 +4,9 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
 
 1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
 
-2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relations between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
+2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relationships between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
 
-3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations/) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
+3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
 
 # DCAT requirements
 
@@ -19,12 +19,12 @@ The following **Use Cases** potentially require solutions using qualified forms
 - [Modeling agent roles [ID13]](https://w3c.github.io/dxwg/ucr/#ID13)
 - [Guidance on the use of qualified forms [ID19]](https://w3c.github.io/dxwg/ucr/#ID19)
 
-The following **Requirements** appear to be resolvable using qualified forms
-- [Provenance information [RPIF]](https://w3c.github.io/dxwg/ucr/#RPIF) #76
-- [Funding source [RFS]](https://w3c.github.io/dxwg/ucr/#RFS) #66
-- [Project context [RPCX]](https://w3c.github.io/dxwg/ucr/#RPCX) #71
-- [Project relation [RPR]](https://w3c.github.io/dxwg/ucr/#RPR)#77
-- [Related datasets [RRDS]](https://w3c.github.io/dxwg/ucr/#RRDS) #81
-- [Qualified forms [RQF]](https://w3c.github.io/dxwg/ucr/#RQF) #79
+The following **Requirements** derived from these use cases appear to be resolvable using qualified forms
+- [Provenance information [RPIF]](https://github.com/w3c/dxwg/issues/76) 
+- [Funding source [RFS]](https://github.com/w3c/dxwg/issues/66)
+- [Project context [RPCX]](https://github.com/w3c/dxwg/issues/71)
+- [Project relation [RPR]](https://github.com/w3c/dxwg/issues/77)
+- [Related datasets [RRDS]](https://github.com/w3c/dxwg/issues/81)
+- [Qualified forms [RQF]](https://github.com/w3c/dxwg/issues/79)
 
 
