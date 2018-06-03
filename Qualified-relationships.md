@@ -48,23 +48,60 @@ The following **Requirements** derived from these use cases appear to be resolva
 # Solution patterns
 ## Agent roles
 
-The qualified term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) may be used to support any role played by an agent in relation to a dataset using the following pattern: 
+The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** may be used to support any role played by an agent in relation to a dataset using the following pattern: 
 
-    ex:Resource1 prov:qualifiedAttribution [
-        a prov:Attribution ;
-        prov:agent [ 
-            a foaf:Organization ;
-            rdfs:label "CSIRO" ;
-            foaf:homePage <http://www.csiro.au> ; ] ;
-        prov:hadRole <http://registry.it.csiro.au/def/agldwg/role/Distributor> ; ] .    
+    ex:Resource1
+        a dcat:Dataset ;
+        prov:qualifiedAttribution [
+            a prov:Attribution ;
+            prov:agent [ 
+                a foaf:Organization ;
+                rdfs:label "Atlas of Living Australia" ;
+                foaf:homePage <https://www.ala.org.au/> ] ;
+            prov:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
 
 Various controlled vocabularies of agent roles are available, including
 
 - [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
 - CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
-  - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/agldwg/role)
+  - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 
 ## Project context
 
+The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource using the following pattern: 
+
+    ex:Resource1 
+        a dcat:Dataset ;
+        prov:qualifiedGeneration [
+            a prov:Generation ;
+            prov:activity [ 
+                a proj:Project ;
+                rdfs:label "Improved management of feral animals in remote tropical Australia" ;
+                foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ] ;
+            prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime ] .    
+
 ## Related datasets
+
+The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources. However, it does not appear to apply to some important relationships such as 
+- part-whole 
+- previous in a series
+- sibling
+- alternative representation
+- ...
+
+Some specific relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/), including
+- `dct:hasPart`
+- `dct:hasVersion` 
+- `dct:hasFormat` 
+- `dct:references` 
+- `dct:requires` 
+- `dct:replaces` 
+- `dct:conformsTo` 
+and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
+- `qb:slice` 
+- `qb:observation`. 
+However, these relationships are not exhaustive. 
+
+For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class may be required, such as the `QualifiedRelationship` shown above. 
+
