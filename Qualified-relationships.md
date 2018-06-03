@@ -98,6 +98,7 @@ Some specific relationships are included in the [Dublin Core Metadata Terms](htt
 - `dct:requires` 
 - `dct:replaces` 
 - `dct:conformsTo` 
+
 and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
 - `qb:slice` 
 - `qb:observation`. 
