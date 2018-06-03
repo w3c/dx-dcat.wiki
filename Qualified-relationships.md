@@ -1,6 +1,6 @@
 # Qualified relation pattern and precedents
 
-The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary) or defined at 'run-time'. 
+The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
 ![Qualified relation pattern](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png)
 
@@ -12,7 +12,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 
 3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
 
-Simple relationships can be related to qualified relationships using property-chain-axioms. 
+Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
 For example, in the [proposed Project ontology](https://dr-shorthair.github.io/ont/project/) the relation
 - `proj:hasSponsor` matches the property chain `prov:qualifiedAssociation/prov:agent` with the value of `prov:hadRole` on the association class fixed to `sponsor`
 - `proj:hasSubActivity` matches the property chain `proj:hasRelatedActivity/prov:activity` with the value of `prov:hadRole` on the association class fixed to `sub-activity`
