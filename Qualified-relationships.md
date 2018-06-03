@@ -2,7 +2,8 @@
 
 The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
-<table><tr><td> ![Qualified relation pattern](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png) </td><td> 
+<table><tr><td> <img ref="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
+
     ex:Resource2 :relatedResource ex:Resource1 .
 
     ex:Resource2 :related [
