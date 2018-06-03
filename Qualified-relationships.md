@@ -4,6 +4,14 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
 
 ![Qualified relation pattern](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png)
 
+    ex:Resource2 :relatedResource ex:Resource1 .
+
+    ex:Resource2 :related [
+        a :QualifiedRelationship ; 
+        :hadRole cv:roleA ; 
+        :atTime "timeB" ;
+        :resource ex:Resource1 ] . 
+   
 Examples of qualified relationships in existing W3C vocabularies include:
 
 1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
