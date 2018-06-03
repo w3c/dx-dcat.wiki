@@ -102,6 +102,7 @@ Some specific relationships are included in the [Dublin Core Metadata Terms](htt
 and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
 - `qb:slice` 
 - `qb:observation`. 
+
 However, these relationships are not exhaustive. 
 
 For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class may be required, such as the `QualifiedRelationship` shown above. 
