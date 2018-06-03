@@ -7,9 +7,9 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
     ex:Resource2 :relatedResource ex:Resource1 .
 
     ex:Resource2 :related [
-        a :QualifiedRelationship ; 
+        a :QualifiedRelation ; 
         :hadRole voc32:roleA ; 
-        :atTime "timeB" ;
+        :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
         :resource ex:Resource1 ] . 
 </td></tr></table>
  
@@ -50,12 +50,12 @@ The following **Requirements** derived from these use cases appear to be resolva
 
 The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** may be used to support any role played by an agent in relation to a dataset using the following pattern: 
 
-    ex:Resource1
+    ex:DS987
         a dcat:Dataset ;
         prov:qualifiedAttribution [
             a prov:Attribution ;
             prov:agent [ 
-                a foaf:Organization ;
+                a foaf:Organization , prov:Organization , org:FormalOrganization ;
                 rdfs:label "Atlas of Living Australia" ;
                 foaf:homePage <https://www.ala.org.au/> ] ;
             prov:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
@@ -71,7 +71,7 @@ Various controlled vocabularies of agent roles are available, including
 
 The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource using the following pattern: 
 
-    ex:Resource1 
+    ex:DS987 
         a dcat:Dataset ;
         prov:qualifiedGeneration [
             a prov:Generation ;
@@ -105,5 +105,5 @@ and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) su
 
 However, these relationships are not exhaustive. 
 
-For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelationship - :resource` shown above. 
+For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelation` shown above. 
 
