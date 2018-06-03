@@ -1,6 +1,6 @@
 # Qualified relation pattern and precedents
 
-The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is commonly used for refining a relationship between entities. This is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary, which is refined with a qualifier. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
+The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a commonly used solution for refining a relationship between entities. It is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary and refined with a qualifier for the local role. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
 <table><tr><td> <img src="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
 
@@ -105,5 +105,5 @@ and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) su
 
 However, these relationships are not exhaustive. 
 
-For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class may be required, such as the `QualifiedRelationship` shown above. 
+For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelationship - :resource` shown above. 
 
