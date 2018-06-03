@@ -15,7 +15,7 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
  
 Examples of qualified relationships in existing W3C vocabularies include:
 
-1. The [Qualified Terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. They are [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
+1. The [qualified terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary - for example `prov:qualifiedAttribution` with the class `prov:Attribution` enable more properties to be attached than when using the simple `prov:wasAttributedTo`. The set of qualified terms is [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
 
 2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relationships between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
 
