@@ -8,7 +8,7 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
 
     ex:Resource2 :related [
         a :QualifiedRelationship ; 
-        :hadRole cv:roleA ; 
+        :hadRole voc32:roleA ; 
         :atTime "timeB" ;
         :resource ex:Resource1 ] . 
 </td></tr></table>
@@ -39,10 +39,32 @@ The following **Use Cases** potentially require solutions using qualified forms
 
 The following **Requirements** derived from these use cases appear to be resolvable using qualified forms
 - [Provenance information [RPIF]](https://github.com/w3c/dxwg/issues/76) 
-- [Funding source [RFS]](https://github.com/w3c/dxwg/issues/66)
 - [Project context [RPCX]](https://github.com/w3c/dxwg/issues/71)
+- [Funding source [RFS]](https://github.com/w3c/dxwg/issues/66)
 - [Project relation [RPR]](https://github.com/w3c/dxwg/issues/77)
 - [Related datasets [RRDS]](https://github.com/w3c/dxwg/issues/81)
 - [Qualified forms [RQF]](https://github.com/w3c/dxwg/issues/79)
 
+# Solution patterns
+## Agent roles
 
+The qualified term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) may be used to support any role played by an agent in relation to a dataset using the following pattern: 
+
+    ex:Resource1 prov:qualifiedAttribution [
+        a prov:Attribution ;
+        prov:agent [ 
+            a foaf:Organization ;
+            rdfs:label "CSIRO" ;
+            foaf:homePage <http://www.csiro.au> ; ] ;
+        prov:hadRole <http://registry.it.csiro.au/def/agldwg/role/Distributor> ; ] .    
+
+Various controlled vocabularies of agent roles are available, including
+
+- [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
+- CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
+  - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/agldwg/role)
+- [MARC relators](https://id.loc.gov/vocabulary/relators)
+
+## Project context
+
+## Related datasets
