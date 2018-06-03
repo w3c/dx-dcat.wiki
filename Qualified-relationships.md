@@ -76,9 +76,10 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
         prov:qualifiedGeneration [
             a prov:Generation ;
             prov:activity [ 
-                a proj:Project ;
+                a prov:Activity , proj:Project ;
                 rdfs:label "Improved management of feral animals in remote tropical Australia" ;
-                foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ] ;
+                foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
+                foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> ] ;
             prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime ] .    
 
 ## Related datasets
