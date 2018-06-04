@@ -60,7 +60,7 @@ The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttr
                 foaf:homePage <https://www.ala.org.au/> ] ;
             prov:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
 
-Various controlled vocabularies of agent roles are available, including
+Various **controlled vocabularies of agent roles** are available, including
 
 - [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
 - CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
@@ -108,7 +108,7 @@ However, these relationships are not exhaustive.
 
 For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelation` shown above. 
 
-Various controlled vocabularies of dataset relations are available, including
+Various **controlled vocabularies of dataset relations** are available, including
 
 - DataCite resource relations - see [row 12.2 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
 - [MARC relators](https://id.loc.gov/vocabulary/relators) in particular [Relationship sub-types](https://id.loc.gov/search/?q=&q=cs%3Ahttp%3A%2F%2Fid.loc.gov%2Fvocabulary%2Fpreservation%2FrelationshipSubType)
