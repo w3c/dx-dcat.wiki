@@ -110,4 +110,4 @@ For full flexibility to accommodate all the potential relationships between cata
 
 Various controlled vocabularies of dataset relations are available, including
 
-- [Resource relations](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd) from DataCite
+- DataCite resource relations - see [row 12.2 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
