@@ -111,3 +111,4 @@ For full flexibility to accommodate all the potential relationships between cata
 Various controlled vocabularies of dataset relations are available, including
 
 - DataCite resource relations - see [row 12.2 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
+- [MARC relators](https://id.loc.gov/vocabulary/relators) in particular [Relationship sub-types](https://id.loc.gov/search/?q=&q=cs%3Ahttp%3A%2F%2Fid.loc.gov%2Fvocabulary%2Fpreservation%2FrelationshipSubType)
