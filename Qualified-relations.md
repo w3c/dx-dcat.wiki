@@ -108,3 +108,6 @@ However, these relationships are not exhaustive.
 
 For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelation` shown above. 
 
+Various controlled vocabularies of dataset relations are available, including
+
+- [Resource relations](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd) from DataCite
