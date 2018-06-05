@@ -66,6 +66,7 @@ Various **controlled vocabularies of agent roles** are available, including
 - CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
   - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
+- DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
 ## Project context
 
@@ -110,5 +111,5 @@ For full flexibility to accommodate all the potential relationships between cata
 
 Various **controlled vocabularies of dataset relations** are available, including
 
-- DataCite resource relations - see [row 12.2 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
+- DataCite resource relations - see [Table 9 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
 - [MARC relators](https://id.loc.gov/vocabulary/relators) in particular [Relationship sub-types](https://id.loc.gov/search/?q=&q=cs%3Ahttp%3A%2F%2Fid.loc.gov%2Fvocabulary%2Fpreservation%2FrelationshipSubType)
