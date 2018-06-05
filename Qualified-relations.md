@@ -114,3 +114,5 @@ Various **controlled vocabularies of dataset relations** are available, includin
 
 - DataCite resource relations - see [Table 9 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-relationType-v4.xsd)
 - [MARC relators](https://id.loc.gov/vocabulary/relators) in particular [Relationship sub-types](https://id.loc.gov/search/?q=&q=cs%3Ahttp%3A%2F%2Fid.loc.gov%2Fvocabulary%2Fpreservation%2FrelationshipSubType)
+- DS_AssociationTypeCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
+  - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/_DS_AssociationTypeCode)
