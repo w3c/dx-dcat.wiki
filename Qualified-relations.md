@@ -68,7 +68,7 @@ Various **controlled vocabularies of agent roles** are available, including
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
-Note that the `rdfs:domain` of `prov:hadRole` is `prov:Association` so is not available for use on a `prov:Attribution`. Therefore a new `hadRole` property is required. 
+Note that the `rdfs:domain` of `prov:hadRole` is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)], so it is not available for use on a `prov:Attribution`. Therefore a new `hadRole` property is required. 
 
 ## Project context
 
