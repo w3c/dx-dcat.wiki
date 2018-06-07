@@ -94,14 +94,14 @@ The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedD
 - alternative representation
 - ...
 
-Some specific relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/), including
+Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
 - `dct:hasPart`
-- `dct:hasVersion` 
-- `dct:hasFormat` 
-- `dct:references` 
+- `dct:hasVersion	rdfs:subPropertyOf	prov:hadRevision` 
+- `dct:hasFormat	rdfs:subPropertyOf	prov:alternateOf`
+- `dct:references	rdfs:subPropertyOf	prov:wasDerivedFrom` 
 - `dct:requires` 
 - `dct:replaces` 
-- `dct:source` 
+- `dct:source rdfs:subPropertyOf prov:wasDerivedFrom` 
 - `dct:conformsTo` 
 
 and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
