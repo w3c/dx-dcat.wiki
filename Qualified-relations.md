@@ -58,7 +58,7 @@ The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttr
                 a foaf:Organization , prov:Organization , org:FormalOrganization ;
                 rdfs:label "Atlas of Living Australia" ;
                 foaf:homePage <https://www.ala.org.au/> ] ;
-            my:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
+            my:hasRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
 
 Various **controlled vocabularies of agent roles** are available, including
 
@@ -68,7 +68,7 @@ Various **controlled vocabularies of agent roles** are available, including
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
-Note that the `rdfs:domain` of `prov:hadRole` is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)], so it is not available for use on a `prov:Attribution`. Therefore a new `hadRole` property is required. 
+Note that the `rdfs:domain` of `prov:hadRole` is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)]. Therefore a new `hasRole` property is required to attach a specific role to a `prov:Attribution`. 
 
 ## Project context
 
