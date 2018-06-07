@@ -102,15 +102,13 @@ Some specific entity-entity relationships are included in the [Dublin Core Metad
 - `dct:requires` 
 - `dct:replaces` [complex mapping](https://www.w3.org/TR/prov-dc/#dct-replaces)
 - `dct:source	rdfs:subPropertyOf	prov:wasDerivedFrom` 
-- `dct:conformsTo` 
+- `dct:conformsTo` .
 
-and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
-- `qb:slice` 
-- `qb:observation`. 
+The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) has two properties related to specific sub-setting arrangements:  
+- `qb:slice` for lower dimensional subsets
+- `qb:observation` for a single item from a dataset . 
 
-However, these relationships are not exhaustive. 
-
-For full flexibility to accommodate all the potential relationships between catalogued resources, a general predicate and association class is probably required, such as the `:related - :QualifiedRelation` shown above. 
+These relationships are clearly not exhaustive. So for full flexibility, to accommodate all the potential relationships between catalogued resources, a general predicate and association class can be used, such as the `:related - :QualifiedRelation` shown above. 
 
 Some **controlled vocabularies of dataset relations** are available, including
 
