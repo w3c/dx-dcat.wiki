@@ -48,7 +48,7 @@ The following **Requirements** derived from these use cases appear to be resolva
 # Solution patterns
 ## Agent roles
 
-The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** may be used to support any role played by an agent in relation to a dataset using the following pattern: 
+The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** may be used to attach additional information to the relationship between an agent and a dataset using the following pattern: 
 
     ex:DS987
         a dcat:Dataset ;
@@ -68,7 +68,7 @@ Various **controlled vocabularies of agent roles** are available, including
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
-Note that the `rdfs:domain` of `prov:hadRole` is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)]. Therefore a new `hasRole` property is required to attach a specific role to a `prov:Attribution`. 
+Note that the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)]. Therefore a new `hasRole` property is required to attach a specific role to a `prov:Attribution`. 
 
 ## Project context
 
