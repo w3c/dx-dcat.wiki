@@ -87,12 +87,12 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
 
 ## Related datasets
 
-The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources. However, it does not appear to apply to some important relationships such as 
-- part-whole 
+The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources. However, it does not to apply to some important relationships such as 
+- part-whole or entity composition
 - previous in a series
-- sibling
-- alternative representation
-- ...
+- replacement
+- dependency
+- 
 
 Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
 - `dct:hasPart`
@@ -100,8 +100,8 @@ Some specific entity-entity relationships are included in the [Dublin Core Metad
 - `dct:hasFormat	rdfs:subPropertyOf	prov:alternateOf`
 - `dct:references	rdfs:subPropertyOf	prov:wasDerivedFrom` 
 - `dct:requires` 
-- `dct:replaces` 
-- `dct:source rdfs:subPropertyOf prov:wasDerivedFrom` 
+- `dct:replaces` [complex mapping](https://www.w3.org/TR/prov-dc/#dct-replaces)
+- `dct:source	rdfs:subPropertyOf	prov:wasDerivedFrom` 
 - `dct:conformsTo` 
 
 and in the [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) such as 
