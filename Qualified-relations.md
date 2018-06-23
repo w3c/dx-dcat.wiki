@@ -87,12 +87,9 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
 
 ## Related datasets
 
-The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources. However, it does not to apply to some important relationships such as 
-- part-whole or entity composition
+The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources and also provides a `prov:Collection` class with `prov:Entity` members indicated by `prov:hadMember`. However, it does not fully cater for some important relationships such as 
+- part-whole or entity composition (other than members of a collection)
 - previous in a series
-- replacement
-- dependency
-- 
 
 Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
 - `dct:hasPart`
