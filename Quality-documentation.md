@@ -13,6 +13,10 @@ For those who are not familiar with DQV, the DQV can relate any items with diffe
 Each type of quality statement can be related to one or more quality dimensions, namely, quality characteristics relevant to the consumer. The practice to see the quality as a multi-dimensional space is consolidated in the field of quality management, it is a sort of pattern which helps in splitting the quality management into addressable chunks.
 DQV does not define a normative list of quality dimensions. Starting from use cases included in the [DWBP Use Cases & Requirements document](http://www.w3.org/TR/2015/NOTE-dwbp-ucr-20150224/), DQV offers the quality dimensions proposed in [ISO 25012](http://iso25000.com/index.php/en/iso-25000-standards/iso-250123) and [Zaveri et al.](https://content.iospress.com/articles/semantic-web/sw175) as two possible starting points. It also provides an [RDF representation](https://www.w3.org/2016/05/ldqd) for the quality dimensions and categories defined in the latter. Ultimately, implementers will need to choose themselves the collection of quality dimensions that best fits their needs.
  
+ # Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57)) 
+ 
+## The group selected  the proposal 1 as arranged in the DCAT document,   Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)**
+
 ## Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
 
 The properties `dqv:hasQualityAnnotation` and   `dqv:hasQualityMeasurement` can connect  DCAT dataset/distribution to `dqv:QualityAnnotation ` and  `dqv:QualityMeasurement`.
@@ -88,7 +92,22 @@ If we want to provide a more specific semantics than in Proposal 1, we might con
 
 This might have sense if we want assuming some sorts of domain restriction for `dcat:hasQualityDescription`, for example,  restricting the property domain to dcat:CatalogItem or an equivalent union of dcat:Dataset, dcat:Distribution, dcat:Catalog and dcat:Service, 
 
+# Data quality conformance test results
+The  following two sub-requirements seem quite intertwined:
+-  the degree a dataset conforms to a stated quality standard.
+- details of data quality conformance test results
 
-(to be continued ...)
+A list of suggested solutions to consider are 
 
+ 1. The use of PROV qualified association  [to specify the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60) 
+ 2. The use of non standard ontologies such as  [Test-Driven Data Validation Ontology (RUT)](http://rdfunit.aksw.org/ns/core#), which provides classes such as 
+	 - [rut:TestCaseResult](http://rdfunit.aksw.org/ns/core#TestCaseResult), a prov:Entity, whose intances are  (prov:wasGeneratedBy) the result of a prov:Activity [rut:TestExecution](http://rdfunit.aksw.org/ns/core#TestExecution) 
+ 3. [Evaluation and Report Language (EARL) 1.0  Schema,  W3C Working Group Note 2 February 2017 ](https://www.w3.org/TR/EARL10-Schema/), which provides 
+	- Assertor: This can include information about who or what ran the test. For example human evaluators, automated accessibility checkers, or combinations of these.
+	 - Test Subject: This can include web content (such as web pages, videos, applets, etc.), software (such as authoring tools, user agents, etc.), or other  _things_  being tested.
 
+	 - Test Criterion: What are we evaluating the test subject against? This could be a specification, a set of guidelines, a test from a test suite, or some other testable statement.
+	 - Test Result: What was the outcome of the test? A test result could also include contextual information such as error messages or relevant locations within the test subject.
+<!--stackedit_data:
+eyJoaXN0b3J5IjpbMzE1OTUzODQ4LC0xNTU5MzAxMTE0XX0=
+-->
