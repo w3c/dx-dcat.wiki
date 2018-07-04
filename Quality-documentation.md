@@ -14,14 +14,14 @@ Each type of quality statement can be related to one or more quality dimensions,
 DQV does not define a normative list of quality dimensions. Starting from use cases included in the [DWBP Use Cases & Requirements document](http://www.w3.org/TR/2015/NOTE-dwbp-ucr-20150224/), DQV offers the quality dimensions proposed in [ISO 25012](http://iso25000.com/index.php/en/iso-25000-standards/iso-250123) and [Zaveri et al.](https://content.iospress.com/articles/semantic-web/sw175) as two possible starting points. It also provides an [RDF representation](https://www.w3.org/2016/05/ldqd) for the quality dimensions and categories defined in the latter. Ultimately, implementers will need to choose themselves the collection of quality dimensions that best fits their needs.
  
  # Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57))  
-## The group selected  the proposal 1 as arranged in the DCAT document,   Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)**
+## The group selected  the proposal 1 as arranged in the DCAT document,  see Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)
 
-## Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
+### Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
 
 The properties `dqv:hasQualityAnnotation` and   `dqv:hasQualityMeasurement` can connect  DCAT dataset/distribution to `dqv:QualityAnnotation ` and  `dqv:QualityMeasurement`.
 dcterms:Standard, and dqv:QualityPolicy  can be considered as well.
  
-### Example 1:
+#### Example 1:
 
 (The following excerpts readapt some examples included in DQV Note)
 
@@ -84,7 +84,7 @@ The following `:myMeasurement` quality measurement for the `:completenessWRTExpe
         prov:startedAtTime     "2018-05-27T00:52:02Z"^^xsd:dateTime .
 
 
-## Proposal 2: To define new properties for DCAT building upon the DQV
+### Proposal 2: To define new properties for DCAT building upon the DQV
 
 If we want to provide a more specific semantics than in Proposal 1, we might consider specialising `dqv:hasQualityMeasurement` and `dqv:hasQualityAnnotation`. For example, we might consider the extension illustrated in the following figure.
 ![property hierarchy](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/DCATPropertyExtensionToDQV.png)
