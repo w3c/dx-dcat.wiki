@@ -91,77 +91,260 @@ If we want to provide a more specific semantics than in Proposal 1, we might con
 
 This might have sense if we want assuming some sorts of domain restriction for `dcat:hasQualityDescription`, for example,  restricting the property domain to dcat:CatalogItem or an equivalent union of dcat:Dataset, dcat:Distribution, dcat:Catalog and dcat:Service, 
 
+
 # Data quality conformance test results (part of [issue #58](https://github.com/w3c/dxwg/issues/58)) 
-The  following two sub-requirements seem quite intertwined:
--  the degree a dataset conforms to a stated quality standard.
-- details of data quality conformance test results
+A list of W3C based possible solutions to consider and mix-up  are listed below, in order to help in the discussion of the two sub-requirements, which seem quite intertwined:
+-  the degree a dataset conforms to a stated quality standard;
+- details of data quality conformance test results.
 
-A list of suggested solutions to consider are 
+ W3C based possible example of solution are:
+ 1. The use of PROV qualified association  [to specify the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60) ;
+ 2. The use of PROV and [Evaluation and Report Language (EARL) 1.0  Schema,  W3C Working Group Note 2 February 2017 ](https://www.w3.org/TR/EARL10-Schema/) to state conformance test results;
+3. The use of DQV and PROV  to specify compliance metric and  the conformance test results.
 
- 1. The use of PROV qualified association  [to specify the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60)  
- 2. [Evaluation and Report Language (EARL) 1.0  Schema,  W3C Working Group Note 2 February 2017 ](https://www.w3.org/TR/EARL10-Schema/), which provides 
-	- Assertor: This can include information about who or what ran the test. For example human evaluators, automated accessibility checkers, or combinations of these.
-	 - Test Subject: This can include web content (such as web pages, videos, applets, etc.), software (such as authoring tools, user agents, etc.), or other  _things_  being tested.
-	 - Test Criterion: What are we evaluating the test subject against? This could be a specification, a set of guidelines, a test from a test suite, or some other testable statement.
-	 - Test Result: What was the outcome of the test? A test result could also include contextual information such as error messages or relevant locations within the test subject.
+Other non-W3C-related vocabularies that are not considered below     
+ - [Test-Driven Data Validation Ontology (RUT)](http://rdfunit.aksw.org/ns/core#), which provides classes such as 
+    - [rut:TestCaseResult](http://rdfunit.aksw.org/ns/core#TestCaseResult), a prov:Entity, whose intances are  (prov:wasGeneratedBy) the result of a prov:Activity [rut:TestExecution](http://rdfunit.aksw.org/ns/core#TestExecution) 
+ - [The Evaluation Result Ontology (EVAL)](http://purl.org/net/EvaluationResult#) , in which   [_Evaluation_](http://vocab.linkeddata.es/eval/index.html#Evaluation) class represents the process of evaluation, where  a particular product, service or action is evaluated ([_EvaluationSubject_](http://vocab.linkeddata.es/eval/index.html#EvaluationSubject) class). Each evaluation produces a quality value (represented by the [_QualityValue_](http://vocab.linkeddata.es/eval/index.html#QualityValue) class) which is related to a particular quality measure ([_qmo:QualityMeasure_](http://vocab.linkeddata.es/eval/index.html#http://purl.org/net/QualityModel#QualityMeasure)), and uses some input data (e.g, a document) which is represented by the [_EvaluationData_](http://vocab.linkeddata.es/eval/index.html#EvaluationData) class. Finally, each evaluation subject belongs to a certain category of products, services or actions, which is represented by the [_SubjectCategory_](http://vocab.linkeddata.es/eval/index.html#SubjectCategory) class.
+ - The [Quality Problem Report Ontology (QPRO)](http://purl.org/eis/vocab/qpro#) enables the fine-grained description of quality problems found while assessing a dataset.
+    - [qpro:QualityReport](http://purl.org/eis/vocab/qpro#QualityReport)  , representing a report on the problems detected during the assessment  of quality on a dataset; 
+    -  [qpro:QualityProblem](http://purl.org/eis/vocab/qpro#QualityProblem), representing the individual quality problems contained in that report.
 
-Other non W3C  related ontologies includes   
-- [Test-Driven Data Validation Ontology (RUT)](http://rdfunit.aksw.org/ns/core#), which provides classes such as 
-	- [rut:TestCaseResult](http://rdfunit.aksw.org/ns/core#TestCaseResult), a prov:Entity, whose intances are  (prov:wasGeneratedBy) the result of a prov:Activity [rut:TestExecution](http://rdfunit.aksw.org/ns/core#TestExecution) 
-- [The Evaluation Result Ontology (EVAL)](http://purl.org/net/EvaluationResult#) , in which   [_Evaluation_](http://vocab.linkeddata.es/eval/index.html#Evaluation) class represents the process of evaluation, where  a particular product, service or action is evaluated ([_EvaluationSubject_](http://vocab.linkeddata.es/eval/index.html#EvaluationSubject) class). Each evaluation produces a quality value (represented by the [_QualityValue_](http://vocab.linkeddata.es/eval/index.html#QualityValue) class) which is related to a particular quality measure ([_qmo:QualityMeasure_](http://vocab.linkeddata.es/eval/index.html#http://purl.org/net/QualityModel#QualityMeasure)), and uses some input data (e.g, a document) which is represented by the [_EvaluationData_](http://vocab.linkeddata.es/eval/index.html#EvaluationData) class. Finally, each evaluation subject belongs to a certain category of products, services or actions, which is represented by the [_SubjectCategory_](http://vocab.linkeddata.es/eval/index.html#SubjectCategory) class.
-- The [Quality Problem Report Ontology (QPRO)](http://purl.org/eis/vocab/qpro#) enables the fine-grained description of quality problems found while assessing a dataset.
-	- [qpro:QualityReport](http://purl.org/eis/vocab/qpro#QualityReport)  , representing a report on the problems detected during the assessment  of quality on a dataset; 
-	-  [qpro:QualityProblem](http://purl.org/eis/vocab/qpro#QualityProblem), representing the individual quality problems contained in that report.
+ ## Example 3:  PROV qualified association  to specify the conformance test results
+ This example is copied from [specifing the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60).
+  It uses 
+   (i) _dcterms:type_ on _a:TestResult_ to state the kind of conformance result; 
+(ii) _dcterms:conformsTo_ to state the conformace to a standard; 
+(iii) _prov:Association_ to bind the _a:ConformaceTest_ as a plan followed by the _a:TestingActivity_;
 
-  
-## Example 3 : Stating test results with EARL  and PROV
-The following _earl:Assertion_ state conformace of a  dataset _a:Dataset_ has been tested with the conformace test _a:conformanceTest_.
+   
+        a:Dataset a dcat:Dataset ; 
+            dcterms:conformsTo <http://data.europa.eu/eli/reg/2014/1312/oj>
+            prov:wasUsedBy a:TestingActivity .
+               
+        a:TestingActivity a prov:Activity ;
+              prov:generated a:TestResult ;
+              prov:qualifiedAssociation [ 
+                  a prov:Association ;
+                # Here you can specify which is the agent who did the test, when, etc.
+                prov:hadPlan a:ConformanceTest 
+                ] .
+              
+       # Conformance test result
+       a:TestResult a prov:Entity ;
+           dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> .
+       
+       a:ConformanceTest a prov:Plan ;
+            # Here you can specify additional information on the test
+            prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj> .
+         
+       # Reference standard / specification
+        <http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
+            dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing 
+                             Directive 2007/2/EC of the European Parliament and of the Council as regards 
+                             interoperability of spatial data sets and services"@en
+           dcterms:issued "2010-11-23"^^xsd:date .
+       
+
+## Example 4 : The use of PROV and EARL 1.0  to state conformance test results;
+The following example states the same as the previous example but using EARL.
+EARL provides 
+    - Assertor: This can include information about who or what ran the test. For example human evaluators, automated accessibility checkers, or combinations of these.
+     - Test Subject: This can include web content (such as web pages, videos, applets, etc.), software (such as authoring tools, user agents, etc.), or other  _things_  being tested.
+     - Test Criterion: What are we evaluating the test subject against? This could be a specification, a set of guidelines, a test from a test suite, or some other testable statement.
+     - Test Result: What was the outcome of the test? A test result could also include contextual information such as error messages or relevant locations within the test subject.
+    
+ The example  uses 
+  (i) _dcterms:type_ on _a:TestResult_ to state the kind of conformance result;  
+  (ii) _dcterms:conformsTo_ to state the conformace to a standard; 
+
+Differently from the previous example,  it provides  
+  (iii) the _earl:Assertion_ instead of the qualified association on PROV activity.  The _earl:Assertion_ states that the conformace of a  dataset _a:Dataset_ has been tested with the conformance test _a:ConformanceTest_.
+  It also provides
+ (iv) a description of the errors/test failed ( as earl:TestResult) .
+
+
 
     a:assertion a earl:Assertion;
-	    earl:subject a:Dataset;
-	    earl:test a:conformanceTest;
-	    earl:result [ #a:testResult 
-		    a earl:TestResult;
-		    dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
-		    earl:outcome earl:passed .
-		    ];
-		earl:mode earl:undisclosed.   
+        earl:subject a:Dataset;
+        earl:test a:ConformanceTest;
+        earl:result a:testResult ;
+        # let's indicate if the test was manual, automatic, or what ..     
+        earl:mode earl:automatic ;
+        earl:assertedBy <http://validator.example.org/> ;
+        prov:wasAttributedTo <http://validator.example.org/>.   
 
-    a:conformanceTest a earl:TestRequirement, prov:Plan;
-		     dct:title "Conformance to ...";
-		     dct:hasPart a:test1, a:test2, ...,  a:testn.   
-		     prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj>.  
-	
-	# Reference standard / specification
-	<http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
-		  dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing  Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services"@en
-		  dcterms:issued "2010-11-23"^^xsd:date . 
+    a:ConformanceTest a earl:TestRequirement, prov:Plan;
+             dct:title "Set of conformance test derived by the Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing  Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services"@en";
+             # it includes different subtests
+             dct:hasPart a:test1, a:test2, ...,  a:testn.
+             #It is derived  by the reference standard
+             prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj>.  
+    
+    a:testResult ;
+            a earl:TestResult;
+            #  results in conformancy.
+            dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>;
+            #the overall set of tests have been passed (!?) 
+            earl:outcome earl:passed .
+            ];
+    
+    # Reference standard / specification
+    <http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
+          dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing  Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services"@en
+          dcterms:issued "2010-11-23"^^xsd:date . 
+    
+    # the description of the validator
+    <http://validator.example.org/> a earl:Assertor, prov:Agent ;
+          dcterms:description "A test execution service that runs conformance test suites."@en ;
+          dcterms:title "Validator"@en .
+    
+    #the testing activity
+    a:TestingActivity a prov:Activity;
+        prov:generated a:TestAssertion, a:TestResult;
+        prov:use a:dataset ;
+        prov:wasAssociatedWith  <http://validator.example.org/> .
+    
+By using  EARL, we might also provide info about the single subtests.
+The following is derived by a [third-party example]( https://github.com/opengeospatial/teamengine/wiki/EARL-results) and it shows how the description would have looked like if the subtest _a:test1_ had failed.  In particular, _dcterms:description_ and _earl:info_ provide additional warnings or error messages in a human-readable form. 
 
+    a:assertion a earl:Assertion;
+        earl:subject a:Dataset;
+        earl:test a:ConformanceTest;
+        earl:result [ #a:testResult 
+            a earl:TestResult;
+            #  results in no conformancy. 
+            dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+            #the overall set of tests have not been passed (!?) 
+            dcterms:date "2015-09-29T11:50:00+00:00"^^xsd:dateTime ;
+            # Some XML encoding of the error
+                dcterms:description """
+                     <ul xmlns="http://www.w3.org/1999/xhtml">
+                     <li> test 1 has failed. Some description of the errors found</li>
+                     </ul>"""^^rdf:XMLLiteral;
+                earl:info """ 
+                    <test-method duration-ms="47" finished-at="2015-09-29T11:50:00Z"     name="validate" signature="validate()" started-at="2015-09-29T11:50:00Z" status="FAIL"> 
+                    <exception class="java.lang.AssertionError">
+                        <message>
+                         Total validation errors found: 2
+                         </message>
+                   </exception>
+                 </test-method> """^^rdf:XMLLiteral;
+           earl:outcome earl:fail .
+            ];
+        # we do not know if the test was manual, automatic, or what ..     
+        earl:mode earl:automatic.   
 
-## Example 4 :  using PROV Association
-	a:Dataset a dcat:Dataset ;
-      prov:wasUsedBy a:TestingActivity .
-    a:TestingActivity a prov:Activity ;
-      prov:generated a:TestResult ;
-    # Conformance test result
-    a:TestResult a prov:Entity ;
-      dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> .
-      a:ConformanceTest a prov:Plan ;
-	# Here you can specify additional information on the test
-	  prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj> .
-	# Reference standard / specification
-		<http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
-		  dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing 
-                 Directive 2007/2/EC of the European Parliament and of the Council as regards 
-                 interoperability of spatial data sets and services"@en
-		  dcterms:issued "2010-11-23"^^xsd:date .
+    a:ConformanceTest a earl:TestRequirement, prov:Plan;
+                 dct:title "Set of conformance test derived by the Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing  Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services"@en";
+                 # it includes different subtests
+                 dct:hasPart a:test1, a:test2, ...,  a:testn.
+                 #It is derived by the reference standard
+                 prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj>. 
 
+# Example 5: The use of DQV and PROV  to specify compliance metric and the conformance test result.
+This example  uses 
+(i) _dcterms:type_ on _a:TestResult_ to state the kind of conformance result;  
+(ii) _dcterms:conformsTo_ to state the conformance to a standard; 
+(iv) a description of the errors/test failed. (via dqv:QualityAnnotation)
+(v) association with certificates obtained during the validation ( via dqv:QualityCertificate)
+(vi) an explicit  DQV metric to measure the  level Of Compliance (via _:levelOfComplianceToTheStandardXXX_)
+It does not explicitly use, but it could use 
+(iii) _prov:Association_ to bind the _a:ConformaceTest_ as a plan followed by the _a:TestingActivity_, and/or  [Open Provenance Model for Workflows (OPMW)](http://www.opmw.org/ontology/) to provide workflows for plan.
 
+Below,  a specific metric _:levelOfComplianceToTheStandardXXX_  measures the compliance of a dataset to a standard XXX. _iso_ is a  namespace representing the quality dimensions and categories defined in the ISO/IEC25012.
 
-<!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzNjgzNDQxNjIsMTE5MjcxODQyOCwtMT
-E2MDY0MTY5OCwtMTA4MDYzODIsMTY3ODUzODg5OSwtODg5MTQ0
-Nzg0LDE2ODc2NjUxMzYsLTE4NjMzMTU1MDAsNzM0NTY3NTQsLT
-E0MTUyNDg0MjQsMTA1MjkwMDk5MCwtMTk0OTg5MDQ1NiwzMTU5
-NTM4NDgsLTE1NTkzMDExMTRdfQ==
--->
+    :levelOfComplianceToTheStandardXXX
+        a dqv:Metric ;
+        skos:definition "It returns the degree of compliance to the standard XXX defined as the percentage of passed compleance tests."@en
+        dqv:expectedDataType xsd:double ;
+        dqv:inDimension  iso:compliance .
+    
+    iso:compliance
+        a  dqv:Dimension ;
+        skos:prefLabel "Compliance"@en ;
+        skos:definition "The degree to which data has attributes that adhere to standards, conventions or regulations in force and similar rules relating to data quality in a specific context of use."@en ;
+        dqv:inCategory  iso:InherentandSystemDependentDataQuality
+        .
+    iso:inherentandSystemDependentDataQuality
+        a  dqv:Category ;
+       skos:prefLabel "Inherent and System-Dependent Data Quality"@en.
+
+    
+The  quality measurement _measurement_complianceToXXX_  represents the level of compliance for a dataset _a:Dataset_, namely,  measurement of the metric _:levelOfComplianceToTheStandardXXX_. In case of full compliance, the measurement would look like in the following.
+
+    :measurement_complianceToXXX 
+               a         dqv:QualityMeasurement;
+               dqv:computedOn      a:dataset;
+               dqv:value           "100"^^xsd:double ;
+               sdmx-attribute:unitMeasure <http://www.wurvoc.org/vocabularies/om-1.8/Percentage>
+               dcterms:date      "2018-01-10"^^xsd:date ;
+               dqv:isMeasurementOf    :levelOfComplianceToTheStandardXXX ;
+and the dataset can be declared conformat. 
+
+    a:dataset  dcterms:conformsTo XXX.
+
+Otherwise, if only a part of the compliance tests succeed ( e.g. half of the compliance tests),  
+
+    :measurement_complianceToXXX 
+           a         dqv:QualityMeasurement;
+           dqv:computedOn      a:dataset;
+           dqv:value           "50.0"^^xsd:double ;
+           sdmx-attribute:unitMeasure <http://www.wurvoc.org/vocabularies/om-1.8/Percentage>
+           dcterms:date      "2018-01-10"^^xsd:date ;
+           dqv:isMeasurementOf    :levelOfComplianceToTheStandardXXX ;
+
+and  the following  _dqv:QualityAnnotation_  embeds  the result of compliance test :
+
+     :errors  
+        a dqv:QualityAnnotation ;
+        #this annotation is derived by the measurement
+        prov:wasDerivedFrom  measurement_complianceToXXX ;
+        oa:hasTarget a:dataset ;
+        oa:hasBody [
+            #errors/failed test description 
+              a  oa:TextualBody;
+              rdf:value  "<p>description of the errors /failed Test</p>"  ;
+              dc:language  "en"  ;
+              #it can be in any format suppored by dc
+              dc:format  "text/html"
+              ]
+        oa:motivatedBy dqv:qualityAssessment, oa:assessing ;
+        dqv:inDimension iso:compliance
+        .
+       
+In case a certificate is released during the validation, for example, an ODI certificate, it can be associated with the dataset. 
+
+    :certificateAnnotation 
+        a dqv:QualityCertificate ;
+        prov:wasDerivedFrom  :measurement_complianceToXXX ;
+        oa:hasTarget a:dataset ;
+        #example of ODI certificate
+        dqv:inDimension iso:compliance ;
+        oa:hasBody <https://certificates.theodi.org/en/datasets/393/certificate> ;
+        oa:motivatedBy dqv:qualityAssessment;
+        
+
+The quality metadata _a:testResult_ collects the annotations and the measurements to provide further provenance information.  It might also state the dcterm:type.
+
+    a:TestResult 
+        a dqv:QualityMetadata ;
+        #  change the the dcterms:type according to the resulted compliance 
+        dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> ;
+        prov:wasAttributedTo <http://validator.example.org/> ;
+        prov:generatedAtTime "2018-05-27T02:52:02Z"^^xsd:dateTime ;
+        prov:wasGeneratedBy a:TestingActivity .
+
+    # The graph contains the rest of the statements presented in the previous example.
+    a:testResult {
+        a:dataset
+            dqv:hasQualityMeasurement :measurement_complianceToXXX;
+            dqv:hasQualityAnnotation :errors, :certificateAnnotation.       
+    }
+
+    #the testing activity
+    a:TestingActivity a prov:Activity;
+        prov:generated  a:TestResult;
+        prov:use a:dataset ;
+        prov:wasAssociatedWith  <http://validator.example.org/>
+         .
