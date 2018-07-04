@@ -13,8 +13,7 @@ For those who are not familiar with DQV, the DQV can relate any items with diffe
 Each type of quality statement can be related to one or more quality dimensions, namely, quality characteristics relevant to the consumer. The practice to see the quality as a multi-dimensional space is consolidated in the field of quality management, it is a sort of pattern which helps in splitting the quality management into addressable chunks.
 DQV does not define a normative list of quality dimensions. Starting from use cases included in the [DWBP Use Cases & Requirements document](http://www.w3.org/TR/2015/NOTE-dwbp-ucr-20150224/), DQV offers the quality dimensions proposed in [ISO 25012](http://iso25000.com/index.php/en/iso-25000-standards/iso-250123) and [Zaveri et al.](https://content.iospress.com/articles/semantic-web/sw175) as two possible starting points. It also provides an [RDF representation](https://www.w3.org/2016/05/ldqd) for the quality dimensions and categories defined in the latter. Ultimately, implementers will need to choose themselves the collection of quality dimensions that best fits their needs.
  
- # Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57)) 
- 
+ # Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57))  
 ## The group selected  the proposal 1 as arranged in the DCAT document,   Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)**
 
 ## Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
@@ -92,22 +91,77 @@ If we want to provide a more specific semantics than in Proposal 1, we might con
 
 This might have sense if we want assuming some sorts of domain restriction for `dcat:hasQualityDescription`, for example,  restricting the property domain to dcat:CatalogItem or an equivalent union of dcat:Dataset, dcat:Distribution, dcat:Catalog and dcat:Service, 
 
-# Data quality conformance test results
+# Data quality conformance test results (part of [issue #58](https://github.com/w3c/dxwg/issues/58)) 
 The  following two sub-requirements seem quite intertwined:
 -  the degree a dataset conforms to a stated quality standard.
 - details of data quality conformance test results
 
 A list of suggested solutions to consider are 
 
- 1. The use of PROV qualified association  [to specify the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60) 
- 2. The use of non standard ontologies such as  [Test-Driven Data Validation Ontology (RUT)](http://rdfunit.aksw.org/ns/core#), which provides classes such as 
-	 - [rut:TestCaseResult](http://rdfunit.aksw.org/ns/core#TestCaseResult), a prov:Entity, whose intances are  (prov:wasGeneratedBy) the result of a prov:Activity [rut:TestExecution](http://rdfunit.aksw.org/ns/core#TestExecution) 
- 3. [Evaluation and Report Language (EARL) 1.0  Schema,  W3C Working Group Note 2 February 2017 ](https://www.w3.org/TR/EARL10-Schema/), which provides 
+ 1. The use of PROV qualified association  [to specify the conformance test results ](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60)  
+ 2. [Evaluation and Report Language (EARL) 1.0  Schema,  W3C Working Group Note 2 February 2017 ](https://www.w3.org/TR/EARL10-Schema/), which provides 
 	- Assertor: This can include information about who or what ran the test. For example human evaluators, automated accessibility checkers, or combinations of these.
 	 - Test Subject: This can include web content (such as web pages, videos, applets, etc.), software (such as authoring tools, user agents, etc.), or other  _things_  being tested.
-
 	 - Test Criterion: What are we evaluating the test subject against? This could be a specification, a set of guidelines, a test from a test suite, or some other testable statement.
 	 - Test Result: What was the outcome of the test? A test result could also include contextual information such as error messages or relevant locations within the test subject.
+
+Other non W3C  related ontologies includes   
+- [Test-Driven Data Validation Ontology (RUT)](http://rdfunit.aksw.org/ns/core#), which provides classes such as 
+	- [rut:TestCaseResult](http://rdfunit.aksw.org/ns/core#TestCaseResult), a prov:Entity, whose intances are  (prov:wasGeneratedBy) the result of a prov:Activity [rut:TestExecution](http://rdfunit.aksw.org/ns/core#TestExecution) 
+- [The Evaluation Result Ontology (EVAL)](http://purl.org/net/EvaluationResult#) , in which   [_Evaluation_](http://vocab.linkeddata.es/eval/index.html#Evaluation) class represents the process of evaluation, where  a particular product, service or action is evaluated ([_EvaluationSubject_](http://vocab.linkeddata.es/eval/index.html#EvaluationSubject) class). Each evaluation produces a quality value (represented by the [_QualityValue_](http://vocab.linkeddata.es/eval/index.html#QualityValue) class) which is related to a particular quality measure ([_qmo:QualityMeasure_](http://vocab.linkeddata.es/eval/index.html#http://purl.org/net/QualityModel#QualityMeasure)), and uses some input data (e.g, a document) which is represented by the [_EvaluationData_](http://vocab.linkeddata.es/eval/index.html#EvaluationData) class. Finally, each evaluation subject belongs to a certain category of products, services or actions, which is represented by the [_SubjectCategory_](http://vocab.linkeddata.es/eval/index.html#SubjectCategory) class.
+- The [Quality Problem Report Ontology (QPRO)](http://purl.org/eis/vocab/qpro#) enables the fine-grained description of quality problems found while assessing a dataset.
+	- [qpro:QualityReport](http://purl.org/eis/vocab/qpro#QualityReport)  , representing a report on the problems detected during the assessment  of quality on a dataset; 
+	-  [qpro:QualityProblem](http://purl.org/eis/vocab/qpro#QualityProblem), representing the individual quality problems contained in that report.
+
+  
+## Example 3 : Stating test results with EARL  and PROV
+The following _earl:Assertion_ state conformace of a  dataset _a:Dataset_ has been tested with the conformace test _a:conformanceTest_.
+
+    a:assertion a earl:Assertion;
+	    earl:subject a:Dataset;
+	    earl:test a:conformanceTest;
+	    earl:result [ #a:testResult 
+		    a earl:TestResult;
+		    dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+		    earl:outcome earl:passed .
+		    ];
+		earl:mode earl:undisclosed.   
+
+    a:conformanceTest a earl:TestRequirement, prov:Plan;
+		     dct:title "Conformance to ...";
+		     dct:hasPart a:test1, a:test2, ...,  a:testn.   
+		     prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj>.  
+	
+	# Reference standard / specification
+	<http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
+		  dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing  Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services"@en
+		  dcterms:issued "2010-11-23"^^xsd:date . 
+
+
+## Example 4 :  using PROV Association
+	a:Dataset a dcat:Dataset ;
+      prov:wasUsedBy a:TestingActivity .
+    a:TestingActivity a prov:Activity ;
+      prov:generated a:TestResult ;
+    # Conformance test result
+    a:TestResult a prov:Entity ;
+      dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> .
+      a:ConformanceTest a prov:Plan ;
+	# Here you can specify additional information on the test
+	  prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj> .
+	# Reference standard / specification
+		<http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
+		  dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing 
+                 Directive 2007/2/EC of the European Parliament and of the Council as regards 
+                 interoperability of spatial data sets and services"@en
+		  dcterms:issued "2010-11-23"^^xsd:date .
+
+
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMzE1OTUzODQ4LC0xNTU5MzAxMTE0XX0=
+eyJoaXN0b3J5IjpbLTEzNjgzNDQxNjIsMTE5MjcxODQyOCwtMT
+E2MDY0MTY5OCwtMTA4MDYzODIsMTY3ODUzODg5OSwtODg5MTQ0
+Nzg0LDE2ODc2NjUxMzYsLTE4NjMzMTU1MDAsNzM0NTY3NTQsLT
+E0MTUyNDg0MjQsMTA1MjkwMDk5MCwtMTk0OTg5MDQ1NiwzMTU5
+NTM4NDgsLTE1NTkzMDExMTRdfQ==
 -->
