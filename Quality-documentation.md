@@ -103,8 +103,8 @@ This subsection introduces a list of W3C based  examples to consider and mix-up 
 3. The use of DQV and PROV  to specify compliance metric and  the conformance test results.
 
  ## Example 3:  PROV qualified association  to specify the conformance test results
- This example ["specifing the conformance test results"](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60).
- is copied from  the wiki page about provenance patterns.
+ This example ["specifing the conformance test results"](https://github.com/w3c/dxwg/wiki/Provenance-patterns#specifying-conformance-test-results-on-data-quality%60)
+ is copied from the wiki page about provenance patterns.
 
  It uses 
 (i) _dcterms:type_ on _a:TestResult_ to state the kind of conformance result; 
