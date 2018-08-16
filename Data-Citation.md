@@ -4,6 +4,19 @@ A related requirement is that of [Dereferenceable identifiers](https://github.co
 
 The [DataCite metadata schema](http://schema.datacite.org/) consists of "a list of core metadata properties chosen for an accurate and consistent identification of a resource for citation and retrieval purposes". The latest version of the DataCite schema is [4.1](http://schema.datacite.org/meta/kernel-4.1/).
 
+The required elements in DataCite are:
+- identifier
+- creator
+- title
+- publisher
+- publicationYear
+- resourceType (that would be Dataset in our case)
+
+In DCAT 2014, there is neither ```identifier``` for dataset nor ```creator```.
+
+The proposal would be to rely on dct:identifier (or ADMS, see discussion in related issue) and dct:creator. 
+
+
 
 
 
