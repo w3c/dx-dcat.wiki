@@ -16,6 +16,7 @@ In DCAT 2014, there is neither ```identifier``` for dataset nor ```creator```.
 
 The proposal would be to rely on dct:identifier (or ADMS, see discussion in related issue) and dct:creator. 
 
+In terms of the relationship with the PROV-O, which is being used to represent the dataset provenance, we might want to consider the [Dublin Core to PROV mapping](https://www.w3.org/TR/prov-dc/). 
 
 
 
