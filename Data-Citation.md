@@ -12,7 +12,7 @@ The required elements in DataCite are (see Table 1 from http://schema.datacite.o
 - publicationYear
 - resourceType (that would be Dataset in our case)
 
-In DCAT 2014, there is neither ```identifier``` for dataset nor ```creator```.
+DCAT 2014 is missing the ```creator``` information for a Dataset. 
 
 The proposal would be to rely on dct:identifier (or ADMS, see discussion in related issue) and dct:creator. 
 
