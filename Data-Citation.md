@@ -4,7 +4,7 @@ A related requirement is that of [Dereferenceable identifiers](https://github.co
 
 The [DataCite metadata schema](http://schema.datacite.org/) consists of "a list of core metadata properties chosen for an accurate and consistent identification of a resource for citation and retrieval purposes". The latest version of the DataCite schema is [4.1](http://schema.datacite.org/meta/kernel-4.1/).
 
-The required elements in DataCite are:
+The required elements in DataCite are (see Table 1 from http://schema.datacite.org/meta/kernel-4.1/doc/DataCite-MetadataKernel_v4.1.pdf):
 - identifier
 - creator
 - title
