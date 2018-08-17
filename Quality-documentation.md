@@ -1,4 +1,4 @@
-_This page is for proposals related to the milestone  [Description of quality in DCAT](https://github.com/w3c/dxwg/milestone/12)._
+_This page is for proposals related to the milestone  [Description of quality in DCAT](https://github.com/w3c/dxwg/milestone/12). The relevent issues are listed [here](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Aquality)._
 
 # Introducing the DQV
 The [Data Quality Vocabulary (DQV)](https://www.w3.org/TR/vocab-dqv/) is defined as a  W3C Working Group Note and it offers common modelling patterns for different aspects of Data Quality.
