@@ -1,6 +1,6 @@
 This page is for proposals related to the licenses and rights topic. 
-[These requirements relate to rights](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Adct%3Arights+). 
-[These requirements relate to licenses](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Adct%3Alicense+). 
+[These issues relate to rights](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Adct%3Arights+). 
+[These issues relate to licenses](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Adct%3Alicense+). 
 
 The primary issues that need to be addressed include  
 + [Issue #104](https://github.com/w3c/dxwg/issues/104)
