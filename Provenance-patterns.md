@@ -1,4 +1,4 @@
-This page is for proposals related to the [provenance patterns milestone](https://github.com/w3c/dxwg/milestone/2). The [requirements that need to be addressed](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Arequirement+label%3Aprovenance+) 
+This page is for proposals related to the [provenance patterns milestone](https://github.com/w3c/dxwg/milestone/2). These [requirements need to be addressed](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Arequirement+label%3Aprovenance+). 
 
 # Specifying the input dataset
 
