@@ -1,4 +1,4 @@
-This page is for proposals related to the [alignments and crosswalks milestone](https://github.com/w3c/dxwg/milestone/4). The constituent issues can be found [here](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Aalignment)
+This page is for proposals related to the [alignments and crosswalks milestone](https://github.com/w3c/dxwg/milestone/4). See these [constituent issues](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Aalignment)
 
 # PROF - ADMS alignment
 
