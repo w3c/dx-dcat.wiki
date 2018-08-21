@@ -1,7 +1,7 @@
 _This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
 
 Related issues:
-#60 , #83 , #119, #121 , #123 , #168 
+https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
 
 DCAT supports the indication of dataset semantics through 
 * [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
