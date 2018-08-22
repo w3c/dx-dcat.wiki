@@ -2,6 +2,8 @@ The requirement [RDSC](https://www.w3.org/TR/dcat-ucr/#RDSC) on 'data citation' 
 
 A related requirement is that of [Dereferenceable identifiers](https://github.com/w3c/dxwg/issues/53), [RDID](https://www.w3.org/TR/dcat-ucr/#RDID), indicating that identifiers should be encoded as dereferenceable HTTP URIs.
 
+The FORCE11 organization produced the [Joint Declaration of Data Citation Principles](https://www.force11.org/datacitationprinciples)
+
 The [DataCite metadata schema](http://schema.datacite.org/) consists of "a list of core metadata properties chosen for an accurate and consistent identification of a resource for citation and retrieval purposes". The latest version of the DataCite schema is [4.1](http://schema.datacite.org/meta/kernel-4.1/).
 
 The required elements in DataCite are (see Table 1 from http://schema.datacite.org/meta/kernel-4.1/doc/DataCite-MetadataKernel_v4.1.pdf):
