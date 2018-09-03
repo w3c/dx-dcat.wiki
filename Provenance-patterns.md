@@ -123,19 +123,25 @@ One of the ways of expressing data quality is to verify whether a given dataset 
 An example of the [GeoDCAT-AP] [PROV-O]-based representation of conformance is provided by the following code snippet:
 
 ````turtle
-a:Dataset a dcat:Dataset ;
-  prov:wasUsedBy a:TestingActivity .
+a:Dataset a dcat:Dataset .
+
 a:TestingActivity a prov:Activity ;
+  prov:used a:Dataset ;
   prov:generated a:TestResult ;
-  prov:qualifiedAssociation [ a prov:Association ;
-# Here you can specify which is the agent who did the test, when, etc.
-    prov:hadPlan a:ConformanceTest ] .
+  prov:qualifiedAssociation [ 
+    a prov:Association ;
+    # Here you can specify which is the agent did the test, when, etc.
+    prov:hadPlan a:ConformanceTest 
+  ] .
+
 # Conformance test result
 a:TestResult a prov:Entity ;
   dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> .
+
 a:ConformanceTest a prov:Plan ;
-# Here you can specify additional information on the test
+  # Here you can specify additional information on the test
   prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2014/1312/oj> .
+
 # Reference standard / specification
 <http://data.europa.eu/eli/reg/2014/1312/oj> a prov:Entity, dct:Standard ;
   dcterms:title "Commission Regulation (EU) No 1089/2010 of 23 November 2010 implementing 
