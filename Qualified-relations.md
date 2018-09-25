@@ -51,11 +51,13 @@ The following **Requirements** derived from these use cases appear to be resolva
 The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** allows additional information to be attached to the relationship between an agent and a dataset, compared with the the starting-point term `prov:wasAttributedTo`. 
 ```
 ex:DS987
-    a dcat:Dataset ;
-    prov:qualifiedAttribution [
-        a prov:Attribution ;
-        prov:agent <https://www.ala.org.au/> ;
-        dcat:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
+  a dcat:Dataset ;
+  prov:qualifiedAttribution [
+    a prov:Attribution ;
+    prov:agent <https://www.ala.org.au/> ;
+    dcat:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>
+  ] ;
+.    
 ```
 Some **controlled vocabularies of agent roles** are available, including
 
