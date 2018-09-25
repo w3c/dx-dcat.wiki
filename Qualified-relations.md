@@ -1,4 +1,4 @@
-# Qualified relation pattern
+# Pattern
 
 The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a solution for refining a relationship between entities. It is helpful when additional information about a relationship is required, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
@@ -112,21 +112,21 @@ For example, the well known Dublin Core properties `dct:creator`, `dct:contribut
 dct:publisher
   rdfs:subPropertyOf prov:wasAttributedTo ;  
   owl:propertyChainAxiom (                   
-      [                                      
-        rdf:type owl:ObjectProperty ;
-        rdfs:subPropertyOf prov:qualifiedAttribution ;
-        rdfs:range [
-            rdf:type owl:Class ;
-            rdfs:subClassOf prov:Attribution ;
-            rdfs:subClassOf [
-                rdf:type owl:Restriction ;
-                owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
-                owl:onProperty dcat:hadRole ;
-              ] ;
+    [                                      
+      rdf:type owl:ObjectProperty ;
+      rdfs:subPropertyOf prov:qualifiedAttribution ;
+      rdfs:range [
+        rdf:type owl:Class ;
+        rdfs:subClassOf prov:Attribution ;
+          rdfs:subClassOf [
+            rdf:type owl:Restriction ;
+            owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
+            owl:onProperty dcat:hadRole ;
           ] ;
-      ]
-      prov:agent
-    ) ;
+      ] ;
+    ]
+    prov:agent
+  ) ;
 .
 ```
 
