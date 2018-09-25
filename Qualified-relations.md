@@ -104,16 +104,19 @@ Some **controlled vocabularies of dataset relations** are available, including
 
 The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource using the following pattern: 
 ```
-   ex:DS987 
-        a dcat:Dataset ;
-        prov:qualifiedGeneration [
-            a prov:Generation ;
-            prov:activity [ 
-                a prov:Activity ;
-                rdfs:label "Improved management of feral animals in remote tropical Australia" ;
-                foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
-                foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> ] ;
-            prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime ] .    
+ex:DS987 
+  a dcat:Dataset ;
+  prov:qualifiedGeneration [
+    a prov:Generation ;
+    prov:activity [ 
+      a prov:Activity ;
+      rdfs:label "Improved management of feral animals in remote tropical Australia" ;
+      foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
+      foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> 
+    ] ;
+    prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime 
+  ] ;
+.    
 ```
 
 # Simple relations
