@@ -50,7 +50,9 @@ The following **Requirements** derived from these use cases appear to be resolva
 # Solution patterns
 ## Agent roles
 
-The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** allows additional information to be attached to the relationship between an agent and a dataset, compared with the the starting-point term `prov:wasAttributedTo`. 
+A generic attribution relationship from a dataset to an agent can be encoded using `prov:wasAttributedTo`. 
+
+A number of standard specializations (implicitly sub-properties) are available, from Dublin Core, in particular `dct:contributor`, `dct:creator`, and `dct:publisher`. However, there are many other potential roles for an agent with respect to an entity or resource. These can be encoded using the qualified form term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O**, as shown in the following example: 
 ```
 ex:DS987
   a dcat:Dataset ;
@@ -126,7 +128,7 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
         prov:qualifiedGeneration [
             a prov:Generation ;
             prov:activity [ 
-                a prov:Activity , proj:Project ;
+                a prov:Activity ;
                 rdfs:label "Improved management of feral animals in remote tropical Australia" ;
                 foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
                 foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> ] ;
