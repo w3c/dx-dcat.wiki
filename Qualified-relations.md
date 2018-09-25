@@ -107,7 +107,7 @@ Here the qualified relation pattern allows us to add a time-stamp to the associa
 # Simple relations
 
 Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
-The relationship of the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` to the qualified form from PROV-O may be axiomatized using the following property-chain-axiom pattern:
+For example, the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` can be related to the qualified forms from PROV-O as follows:
 ```
 dct:publisher
   rdfs:subPropertyOf prov:wasAttributedTo ;  
@@ -130,7 +130,10 @@ dct:publisher
 .
 ```
 
-i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
+i.e. `dct:publisher` is 
+- a special cases of `prov:wasAttributedTo`
+- corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` 
+- with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
 
 # DCT to PROV mappings
 
