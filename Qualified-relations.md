@@ -31,7 +31,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 # DCAT applications
 
 The code for these applications is currently in 
-* [DCAT-PROV alignment ontology](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/rdf/dcat-prov.ttl)
+* [DCAT qualified relations extension](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/rdf/dcat-qualrel.ttl)
 * [Relation examples](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/examples/relation-examples.ttl)
 
 ## Agent roles
