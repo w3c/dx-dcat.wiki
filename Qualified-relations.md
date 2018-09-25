@@ -1,6 +1,6 @@
 # Qualified relation pattern and precedents
 
-The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a commonly used solution for refining a relationship between entities. It is helpful when additional information about a relationship is important, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary, so a relatively generic predicate is included in the base vocabulary and refined with a qualifier for the local role. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
+The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a solution for refining a relationship between entities. It is helpful when additional information about a relationship is required, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
 <table><tr><td> <img src="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
 
@@ -12,19 +12,45 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
         :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
         :resource ex:Resource1 ] . 
 </td></tr></table>
- 
+
+Qualified relations are often implemented as blank-nodes, as shown here. 
+
 Examples of qualified relationships in existing W3C vocabularies include:
 
-1. The [qualified terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary - for example `prov:qualifiedAttribution` with the class `prov:Attribution` enable more properties to be attached than when using the simple `prov:wasAttributedTo`. The set of qualified terms is [summarized in a diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg) which shows both qualified and non-qualified forms. The qualified forms allow for various kinds of qualification, including time, role, plan etc
+1. The [qualified terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. The qualified forms allow for various kinds of qualification, including time, role, plan etc. 
+  * The set of qualified terms is [summarized in this diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg). 
 
 2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relationships between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
+  * Post and Membership can be seen [in this diagram](https://www.w3.org/TR/vocab-org/img/OrgOntology20130502.png). 
 
 3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
+  * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
 
 Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
-For example, in the [proposed Project ontology](https://dr-shorthair.github.io/ont/project/) the relation
-- `proj:hasSponsor` matches the property chain `prov:qualifiedAssociation/prov:agent` with the value of `prov:hadRole` on the association class fixed to `sponsor`
-- `proj:hasSubActivity` matches the property chain `proj:hasRelatedActivity/prov:activity` with the value of `prov:hadRole` on the association class fixed to `sub-activity`
+For example, the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` correspond with the qualified form of `prov:wasAttributedTo` using the following property-chain-axiom pattern:
+```
+dct:publisher
+  rdfs:subPropertyOf prov:wasAttributedTo ;  
+  owl:propertyChainAxiom (                   
+      [                                      
+        rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf prov:qualifiedAttribution ;
+        rdfs:range [
+            rdf:type owl:Class ;
+            rdfs:subClassOf prov:Attribution ;
+            rdfs:subClassOf [
+                rdf:type owl:Restriction ;
+                owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
+                owl:onProperty dcat:hadRole ;
+              ] ;
+          ] ;
+      ]
+      prov:agent
+    ) ;
+.
+```
+
+i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`. 
 
 # DCAT requirements
 
@@ -48,7 +74,7 @@ The following **Requirements** derived from these use cases appear to be resolva
 # Solution patterns
 ## Agent roles
 
-The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** may be used to attach additional information to the relationship between an agent and a dataset using the following pattern: 
+The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O** allows additional information to be attached to the relationship between an agent and a dataset, compared with the the starting-point term `prov:wasAttributedTo`. 
 
     ex:DS987
         a dcat:Dataset ;
