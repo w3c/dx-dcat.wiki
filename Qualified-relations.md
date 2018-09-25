@@ -63,11 +63,11 @@ Generic relationships between datasets can be encoded using `dct:relation` (see 
 Standard specializations (sub-properties) are available, including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Additional entity-entity relations available from PROV-O are `prov:wasInfluencedBy`, `prov:wasDerivedFrom`. 
 
 For cases where one of these is not suitable, the qualified relation pattern can be used. 
-Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, these does not cover 
-- part-whole or entity composition (other than members of a collection)
+Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, they do not cover 
+- part-whole or entity composition (other than as members of a collection)
 - previous in a series
 
-So a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` is proposed in DCAT, along with `dcat:hadRole`, and used as in the following example: 
+To satisfy this, a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` is proposed in DCAT, along with `dcat:hadRole`, and used following this example: 
 ```
 ex:Test987
   a dcat:Dataset ; 
