@@ -4,14 +4,13 @@ The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualifie
 
 <table><tr><td> <img src="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
  
-ex:Resource2 :relatedResource ex:Resource1 .
+    ex:Resource2 :relatedResource ex:Resource1 .
 
-ex:Resource2 :related [
-    a :QualifiedRelation ; 
-    :hadRole voc32:roleA ; 
-    :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
-    :resource ex:Resource1 ] . 
- 
+    ex:Resource2 :related [
+        a :QualifiedRelation ; 
+        :hadRole voc32:roleA ; 
+        :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
+        :resource ex:Resource1 ] . 
 </td></tr></table>
 
 Qualified relations are often implemented as blank-nodes, as shown here. 
