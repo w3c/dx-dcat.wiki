@@ -91,22 +91,19 @@ Some **controlled vocabularies of dataset relations** are available, including
 
 ## Project context
 
-The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource using the following pattern: 
+The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource, using the following pattern: 
 ```
 ex:DS987 
   a dcat:Dataset ;
   prov:qualifiedGeneration [
     a prov:Generation ;
-    prov:activity [ 
-      a prov:Activity ;
-      rdfs:label "Improved management of feral animals in remote tropical Australia" ;
-      foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
-      foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> 
-    ] ;
+    prov:activity <https://collections.ala.org.au/public/show/dp3904> ;
     prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime 
   ] ;
 .    
 ```
+Here the qualified relation pattern allows us to add a time-stamp to the association between a data set and the (ongoing) activity which generated it. 
+
 # Simple relations
 
 Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
