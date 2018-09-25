@@ -28,7 +28,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
     * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
 
-# Solution patterns
+# DCAT applications
 ## Agent roles
 
 A generic attribution relationship from a dataset to an agent can be encoded using `prov:wasAttributedTo`. 
