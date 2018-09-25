@@ -118,11 +118,11 @@ dct:publisher
       rdfs:range [
         rdf:type owl:Class ;
         rdfs:subClassOf prov:Attribution ;
-          rdfs:subClassOf [
-            rdf:type owl:Restriction ;
-            owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
-            owl:onProperty dcat:hadRole ;
-          ] ;
+        rdfs:subClassOf [
+          rdf:type owl:Restriction ;
+          owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
+          owl:onProperty dcat:hadRole ;
+        ] ;
       ] ;
     ]
     prov:agent
