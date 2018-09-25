@@ -62,7 +62,7 @@ Generic relationships between datasets can be encoded using `dct:relation`.
 
 A number of standard specializations (sub-properties) are also available, as discussed in [Property: resource relation](https://w3c.github.io/dxwg/dcat/#Property:resource_relation), including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. 
 
-For cases where one of these relations is not suitable, the **qualified relation** pattern may be used. 
+For cases where one of these relations is not suitable, the qualified relation pattern may be used. 
 PROV-O provides `prov:qualifiedDerivation` or `prov:qualifiedInfluence` to relate entities, but these do not appear to cover the full scope required. In particular, it does not cater for some important relationships such as 
 - part-whole or entity composition (other than members of a collection)
 - previous in a series
