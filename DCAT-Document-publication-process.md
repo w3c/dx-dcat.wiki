@@ -1,0 +1,14 @@
+This page captures the main steps for preparing the DCAT spec for publication on the W3C website, so that information is available to anyone interested.  The primary challenge is that the DCAT document itself contains links to other resources made available by DXWG which will be subject to change as work continues within DXWG, and additionally there may be changes to where files reside as the recommendation moves through the various stages to REC status.
+
+The approach described on this page has at best **draft** status - and will be updated after the successful publication of the Second Public Working Draft (formally at Working Draft status) to reflect what choices are made in this release.  The process isn't complex but could (actually _should_) probably be more automated.
+
+## Links within the document
+
+The document contains a number of classes of links, organised by characteristic of the target.
+
+1. Intra-document links.  These link to section ids within the document and should not need changed as part of the release
+1. Links to published/authoritative sources on the Web.  These also should not require changing as part of the release/publication process
+1. Links to authoritative DCAT rdf files.  The source in the Recommendation currently points at the namespace document at https://www.w3.org/ns/dcat.  As part of the publication of the Second Working Draft, additional text will be added to link to the new (draft) rdf for DCAT-rev. Further Working Draft publications may need to add additional information to this page.  See also [#377](https://github.com/w3c/dxwg/issues/377)
+1. Links to github resources such as issues, milestones and wiki pages. Typically these provide background explanation or statements of intent that will ultimately not survive in the CR.  Since these link directly to the live/still evolving environment they may get out of step with the (static) WD as further revisions are made to the Editors Draft and issues are discussed and closed.
+1. Links to files of various types, such as examples, alignment suggestions, profiles or normative dcat rdf such as [dcat.ttl](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/rdf/dcat.ttl).  For readability/consistency purposes, these need to be changed to point at static snapshots of the files.  This can be done by creating a persistent (static) branch of the repository and linking to those copies.  Alternatively these could be stored on the W3 webserver.  In either case the master branch will need to be updated to point at the correct place.
+1. Links to directories in github such as the [DXWG Code Repository](https://github.com/w3c/dxwg/tree/gh-pages/dcat/examples).  If files are held in a static branch, then these can be linked to the same static branch.  If the static rdf files are held on the W3 webserver then the approach is TBD.
