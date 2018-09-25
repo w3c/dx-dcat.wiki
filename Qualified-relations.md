@@ -33,7 +33,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 
 A generic attribution relationship from a dataset to an agent can be encoded using `prov:wasAttributedTo`. 
 
-A number of standard specializations (implicitly sub-properties) are available, from Dublin Core, in particular `dct:contributor`, `dct:creator`, and `dct:publisher`. However, there are many other potential roles for an agent with respect to an entity or resource. These can be encoded using the qualified form term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O**, as shown in the following example: 
+Standard specializations (implicitly sub-properties of `prov:wasAttributedTo`) are available from Dublin Core, `dct:contributor`, `dct:creator`, and `dct:publisher`. However, there are many other potential roles for an agent with respect to an entity or resource. These can be encoded using the qualified form [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) from **PROV-O**, as shown in the following example: 
 ```
 ex:DS987
   a dcat:Dataset ;
@@ -58,12 +58,12 @@ Since the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Associa
 
 ## Related datasets
 
-Generic relationships between datasets can be encoded using `dct:relation`. 
+Generic relationships between datasets can be encoded using `dct:relation` (see [Property: resource relation](https://w3c.github.io/dxwg/dcat/#Property:resource_relation)). 
 
-A number of standard specializations (sub-properties) are also available, as discussed in [Property: resource relation](https://w3c.github.io/dxwg/dcat/#Property:resource_relation), including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. 
+Standard specializations (sub-properties) are available, including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Additional entity-entity relations available from PROV-O are `prov:wasInfluencedBy`, `prov:wasDerivedFrom`. 
 
-For cases where one of these relations is not suitable, the qualified relation pattern may be used. 
-PROV-O provides `prov:qualifiedDerivation` or `prov:qualifiedInfluence` to relate entities, but these do not appear to cover the full scope required. In particular, it does not cater for some important relationships such as 
+For cases where one of these is not suitable, the qualified relation pattern can be used. 
+Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, these does not cover 
 - part-whole or entity composition (other than members of a collection)
 - previous in a series
 
