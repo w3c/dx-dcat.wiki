@@ -106,7 +106,7 @@ Here the qualified relation pattern allows us to add a time-stamp to the associa
 
 # Simple relations
 
-Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
+Simple relations can be mapped to qualified relations using **property-chain-axioms**. 
 For example, the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` can be related to the qualified forms from PROV-O as follows:
 ```
 dct:publisher
