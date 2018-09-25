@@ -28,25 +28,6 @@ Examples of qualified relationships in existing W3C vocabularies include:
 3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
     * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
 
-# DCAT requirements
-
-The following **Use Cases** potentially require solutions using qualified forms
-- [Relationships between Datasets [ID32]](https://w3c.github.io/dxwg/ucr/#ID32)
-- [Relationships between Distributions of a Dataset [ID34]](https://w3c.github.io/dxwg/ucr/#ID34)
-- [Modeling data lineage [ID12]](https://w3c.github.io/dxwg/ucr/#ID12)
-- [Dataset business context [ID49]](https://w3c.github.io/dxwg/ucr/#ID49) 
-- [Modeling funding sources [ID31]](https://w3c.github.io/dxwg/ucr/#ID31) 
-- [Modeling agent roles [ID13]](https://w3c.github.io/dxwg/ucr/#ID13)
-- [Guidance on the use of qualified forms [ID19]](https://w3c.github.io/dxwg/ucr/#ID19)
-
-The following **Requirements** derived from these use cases appear to be resolvable using qualified forms
-- [Provenance information [RPIF]](https://github.com/w3c/dxwg/issues/76) 
-- [Project context [RPCX]](https://github.com/w3c/dxwg/issues/71)
-- [Funding source [RFS]](https://github.com/w3c/dxwg/issues/66)
-- [Project relation [RPR]](https://github.com/w3c/dxwg/issues/77)
-- [Related datasets [RRDS]](https://github.com/w3c/dxwg/issues/81)
-- [Qualified forms [RQF]](https://github.com/w3c/dxwg/issues/79)
-
 # Solution patterns
 ## Agent roles
 
@@ -162,3 +143,22 @@ dct:publisher
 ```
 
 i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
+
+# DCAT requirements
+
+The following **Use Cases** potentially require solutions using qualified forms
+- [Relationships between Datasets [ID32]](https://w3c.github.io/dxwg/ucr/#ID32)
+- [Relationships between Distributions of a Dataset [ID34]](https://w3c.github.io/dxwg/ucr/#ID34)
+- [Modeling data lineage [ID12]](https://w3c.github.io/dxwg/ucr/#ID12)
+- [Dataset business context [ID49]](https://w3c.github.io/dxwg/ucr/#ID49) 
+- [Modeling funding sources [ID31]](https://w3c.github.io/dxwg/ucr/#ID31) 
+- [Modeling agent roles [ID13]](https://w3c.github.io/dxwg/ucr/#ID13)
+- [Guidance on the use of qualified forms [ID19]](https://w3c.github.io/dxwg/ucr/#ID19)
+
+The following **Requirements** derived from these use cases appear to be resolvable using qualified forms
+- [Provenance information [RPIF]](https://github.com/w3c/dxwg/issues/76) 
+- [Project context [RPCX]](https://github.com/w3c/dxwg/issues/71)
+- [Funding source [RFS]](https://github.com/w3c/dxwg/issues/66)
+- [Project relation [RPR]](https://github.com/w3c/dxwg/issues/77)
+- [Related datasets [RRDS]](https://github.com/w3c/dxwg/issues/81)
+- [Qualified forms [RQF]](https://github.com/w3c/dxwg/issues/79)
