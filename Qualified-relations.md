@@ -54,17 +54,15 @@ The term [prov:qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttr
         a dcat:Dataset ;
         prov:qualifiedAttribution [
             a prov:Attribution ;
-            prov:agent [ 
-                a foaf:Organization , prov:Organization , org:FormalOrganization ;
-                rdfs:label "Atlas of Living Australia" ;
-                foaf:homePage <https://www.ala.org.au/> ] ;
+            prov:agent <https://www.ala.org.au/> ;
             my:hasRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor> ] .    
 
 Some **controlled vocabularies of agent roles** are available, including
 
 - [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
 - CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
-  - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
+  - URIs for a selection of the individual entries are [available from INSPIRE](http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole)
+  - URIs for all of the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
@@ -86,6 +84,8 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
             prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime ] .    
 
 ## Related datasets
+
+
 
 The [PROV-O](https://www.w3.org/TR/prov-o/) vocabulary provides [prov:qualifiedDerivation](https://www.w3.org/TR/prov-o/#qualifiedDerivation) which supports some relationships between resources and also provides a `prov:Collection` class with `prov:Entity` members indicated by `prov:hadMember`. However, it does not fully cater for some important relationships such as 
 - part-whole or entity composition (other than members of a collection)
@@ -114,6 +114,7 @@ Some **controlled vocabularies of dataset relations** are available, including
 - DS_AssociationTypeCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
   - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/_DS_AssociationTypeCode)
   - URIs for an extended list of entries including PROV-O-aligned terms [available from Geoscience Australia](http://pid.geoscience.gov.au/def/schema/ga/ISO19115-3-2016/codelist/assocTypeCode_codelist.html)
+- the [IANA registry of Link Relations](https://www.iana.org/assignments/link-relations/link-relations.xhtml)
 
 # Simple relations
 
