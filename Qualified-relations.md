@@ -29,6 +29,11 @@ Examples of qualified relationships in existing W3C vocabularies include:
     * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
 
 # DCAT applications
+
+The code for these applications is currently in 
+* [DCAT-PROV alignment ontology](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/rdf/dcat-prov.ttl)
+* [Relation examples](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/examples/relation-examples.ttl)
+
 ## Agent roles
 
 A generic attribution relationship from a dataset to an agent can be encoded using `prov:wasAttributedTo`. 
