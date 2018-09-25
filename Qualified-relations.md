@@ -3,7 +3,7 @@
 The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a solution for refining a relationship between entities. It is helpful when additional information about a relationship is required, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
 <table><tr><td> <img src="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
-```
+ 
 ex:Resource2 :relatedResource ex:Resource1 .
 
 ex:Resource2 :related [
@@ -11,7 +11,7 @@ ex:Resource2 :related [
     :hadRole voc32:roleA ; 
     :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
     :resource ex:Resource1 ] . 
-```
+ 
 </td></tr></table>
 
 Qualified relations are often implemented as blank-nodes, as shown here. 
