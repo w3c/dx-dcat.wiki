@@ -60,9 +60,11 @@ Since the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Associa
 
 Generic relationships between datasets can be encoded using `dct:relation` (see [Property: resource relation](https://w3c.github.io/dxwg/dcat/#Property:resource_relation)). 
 
-Standard specializations (sub-properties) are available, including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Additional entity-entity relations available from PROV-O are `prov:wasInfluencedBy`, `prov:wasDerivedFrom`. 
+Standard specializations (sub-properties) are available, including  `dct:hasPart` (and its sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Entity-entity relations available from PROV-O are `prov:wasInfluencedBy`, `prov:wasDerivedFrom`, `prov:hadRevision`, `prov:alternateOf`. The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) has two properties related to specific sub-setting arrangements:  
+- `qb:slice` for lower dimensional subsets
+- `qb:observation` for a single item from a dataset . 
 
-For cases where one of these is not suitable, the qualified relation pattern can be used. 
+For cases where none of these are suitable, the qualified relation pattern can be used. 
 Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, they do not cover 
 - part-whole or entity composition (other than as members of a collection)
 - previous in a series
@@ -79,17 +81,6 @@ ex:Test987
 .
 ```
 In this example the value of `dcat:hadRole` is taken from the [IANA registry of Link Relations](https://www.iana.org/assignments/link-relations/link-relations.xhtml)
-
-Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
-- `dct:hasVersion	rdfs:subPropertyOf	prov:hadRevision` 
-- `dct:hasFormat	rdfs:subPropertyOf	prov:alternateOf`
-- `dct:references	rdfs:subPropertyOf	prov:wasDerivedFrom` 
-- `dct:replaces`        [complex mapping](https://www.w3.org/TR/prov-dc/#dct-replaces)
-- `dct:source	        rdfs:subPropertyOf	prov:wasDerivedFrom` 
-
-The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) has two properties related to specific sub-setting arrangements:  
-- `qb:slice` for lower dimensional subsets
-- `qb:observation` for a single item from a dataset . 
 
 Some **controlled vocabularies of dataset relations** are available, including
 
@@ -146,6 +137,14 @@ dct:publisher
 ```
 
 i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
+
+Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
+- `dct:hasVersion	rdfs:subPropertyOf	prov:hadRevision` 
+- `dct:hasFormat	rdfs:subPropertyOf	prov:alternateOf`
+- `dct:references	rdfs:subPropertyOf	prov:wasDerivedFrom` 
+- `dct:replaces`        [complex mapping](https://www.w3.org/TR/prov-dc/#dct-replaces)
+- `dct:source	        rdfs:subPropertyOf	prov:wasDerivedFrom` 
+
 
 # DCAT requirements
 
