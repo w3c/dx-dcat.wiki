@@ -54,7 +54,7 @@ Some **controlled vocabularies of agent roles** are available, including
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
-Since the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)] a new `dcat:hadRole` property is required to attach a specific role to a `prov:Attribution`. 
+> Note: Since the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)] a new `dcat:hadRole` property is required to attach a specific role to a `prov:Attribution`. 
 
 ## Related datasets
 
@@ -107,7 +107,6 @@ ex:DS987
   ] ;
 .    
 ```
-
 # Simple relations
 
 Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
@@ -136,13 +135,14 @@ dct:publisher
 
 i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
 
+# DCT to PROV mappings
+
 Some specific entity-entity relationships are included in the [Dublin Core Metadata Terms](http://www.dublincore.org/documents/dcmi-terms/) (with mappings to [PROV-O](https://www.w3.org/TR/prov-o/) taken from [prov-dc](https://www.w3.org/TR/prov-dc/)), including
 - `dct:hasVersion	rdfs:subPropertyOf	prov:hadRevision` 
 - `dct:hasFormat	rdfs:subPropertyOf	prov:alternateOf`
 - `dct:references	rdfs:subPropertyOf	prov:wasDerivedFrom` 
 - `dct:replaces`        [complex mapping](https://www.w3.org/TR/prov-dc/#dct-replaces)
 - `dct:source	        rdfs:subPropertyOf	prov:wasDerivedFrom` 
-
 
 # DCAT requirements
 
