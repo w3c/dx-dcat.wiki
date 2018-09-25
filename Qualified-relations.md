@@ -3,6 +3,7 @@
 The [Qualified Relation pattern](http://patterns.dataincubator.org/book/qualified-relation.html) is a solution for refining a relationship between entities. It is helpful when additional information about a relationship is required, such as the time-instant or -interval when a relationship existed, or when the complete set of relationships cannot be defined in the base vocabulary. The qualifier is either (preferably) taken from a set of values maintained separately to the base vocabulary (e.g. in a controlled vocabulary), or may be defined inline, i.e. at 'run-time'. 
 
 <table><tr><td> <img src="https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/qr.png" /> </td><td> 
+```
 ex:Resource2 :relatedResource ex:Resource1 .
 
 ex:Resource2 :related [
@@ -10,6 +11,7 @@ ex:Resource2 :related [
     :hadRole voc32:roleA ; 
     :atTime "2018-05-31T12:00:00.00"^^xsd:dateTime ;
     :resource ex:Resource1 ] . 
+```
 </td></tr></table>
 
 Qualified relations are often implemented as blank-nodes, as shown here. 
@@ -78,7 +80,6 @@ PROV-O provides `prov:qualifiedDerivation` or `prov:qualifiedInfluence` to relat
 - previous in a series
 
 So a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` is proposed in DCAT, along with `dcat:hadRole`, and used as in the following example: 
-
 ```
 ex:Test987
   a dcat:Dataset ; 
@@ -114,8 +115,8 @@ Some **controlled vocabularies of dataset relations** are available, including
 ## Project context
 
 The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGeneration) from **PROV-O** may be used to provide details of how an activity provides context for a dataset or other resource using the following pattern: 
-
-    ex:DS987 
+```
+   ex:DS987 
         a dcat:Dataset ;
         prov:qualifiedGeneration [
             a prov:Generation ;
@@ -125,7 +126,7 @@ The term [prov:qualifiedGeneration](https://www.w3.org/TR/prov-o/#qualifiedGener
                 foaf:homePage <https://collections.ala.org.au/public/show/dp3904> ;
                 foaf:isPrimaryTopicOf <https://dr-shorthair.github.io/ont/project/#research-project> ] ;
             prov:atTime "2014-05-31T12:00:00"^^xsd:dateTime ] .    
-
+```
 
 # Simple relations
 
