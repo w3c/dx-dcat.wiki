@@ -59,11 +59,13 @@ ex:DS987
   ] ;
 .    
 ```
+In this example the value of `dcat:hadRole` is taken from the [INSPIRE list of responsible party roles](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole)
+
 Some **controlled vocabularies of agent roles** are available, including
 
 - CI_RoleCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
   - URIs for all of the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
-- Subset of CI_ROleCode in [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
+- Subset of CI_RoleCode in [Responsible party role](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) from INSPIRE
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
