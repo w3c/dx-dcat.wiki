@@ -18,39 +18,13 @@ Qualified relations are often implemented as blank-nodes, as shown here.
 Examples of qualified relationships in existing W3C vocabularies include:
 
 1. The [qualified terms in Prov-O](https://www.w3.org/TR/prov-o/#description-qualified-terms) each elaborate one of the simple relationships defined in the 'Starting Point' and 'Expanded' parts of the vocabulary. The qualified forms allow for various kinds of qualification, including time, role, plan etc. 
-  * The set of qualified terms is [summarized in this diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg). 
+    * The set of qualified terms is [summarized in this diagram](https://www.w3.org/TR/prov-o/diagrams/qualified-patterns.svg). 
 
 2. In the [Organization Ontology](https://www.w3.org/TR/vocab-org/#membership-roles-posts-and-reporting) relationships between `Organizations` and `Agents` (e.g. `Persons`) are implemented using association classes `Post` and `Membership` which allow the role and timing of the relationship to be specified. 
-  * Post and Membership can be seen [in this diagram](https://www.w3.org/TR/vocab-org/img/OrgOntology20130502.png). 
+    * Post and Membership can be seen [in this diagram](https://www.w3.org/TR/vocab-org/img/OrgOntology20130502.png). 
 
 3. The [Sample Relations module in SSN](https://www.w3.org/TR/vocab-ssn/#Sample_Relations) supports the wide variety of relationships between `Samples` that are required to describe all potential scenarios in empirical science. 
-  * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
-
-Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
-For example, the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` correspond with the qualified form of `prov:wasAttributedTo` using the following property-chain-axiom pattern:
-```
-dct:publisher
-  rdfs:subPropertyOf prov:wasAttributedTo ;  
-  owl:propertyChainAxiom (                   
-      [                                      
-        rdf:type owl:ObjectProperty ;
-        rdfs:subPropertyOf prov:qualifiedAttribution ;
-        rdfs:range [
-            rdf:type owl:Class ;
-            rdfs:subClassOf prov:Attribution ;
-            rdfs:subClassOf [
-                rdf:type owl:Restriction ;
-                owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
-                owl:onProperty dcat:hadRole ;
-              ] ;
-          ] ;
-      ]
-      prov:agent
-    ) ;
-.
-```
-
-i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`. 
+    * Qualified sample relations can be seen [in this diagram](https://www.w3.org/TR/vocab-ssn/images/sample-relationships.png). 
 
 # DCAT requirements
 
@@ -140,3 +114,31 @@ Some **controlled vocabularies of dataset relations** are available, including
 - DS_AssociationTypeCode from [ISO 19115-1:2014](http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html)
   - URIs for the individual entries are [available from CSIRO](http://registry.it.csiro.au/def/isotc211/_DS_AssociationTypeCode)
   - URIs for an extended list of entries including PROV-O-aligned terms [available from Geoscience Australia](http://pid.geoscience.gov.au/def/schema/ga/ISO19115-3-2016/codelist/assocTypeCode_codelist.html)
+
+# Simple relations
+
+Simple relationships can be mapped to qualified relationships using property-chain-axioms. 
+The relationship of the well known Dublin Core properties `dct:creator`, `dct:contributor`, `dct:publisher` to the qualified form from PROV-O may be axiomatized using the following property-chain-axiom pattern:
+```
+dct:publisher
+  rdfs:subPropertyOf prov:wasAttributedTo ;  
+  owl:propertyChainAxiom (                   
+      [                                      
+        rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf prov:qualifiedAttribution ;
+        rdfs:range [
+            rdf:type owl:Class ;
+            rdfs:subClassOf prov:Attribution ;
+            rdfs:subClassOf [
+                rdf:type owl:Restriction ;
+                owl:hasValue <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher> ;
+                owl:onProperty dcat:hadRole ;
+              ] ;
+          ] ;
+      ]
+      prov:agent
+    ) ;
+.
+```
+
+i.e. `dct:publisher` is a special cases of `prov:wasAttributedTo`, corresponding to the property-chain `[ prov:qualifiedAttribution , prov:agent ]` with the value of the `dcat:hadRole` property on the `prov:Attribution` fixed to `<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/publisher>`.  
