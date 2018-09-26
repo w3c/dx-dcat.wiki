@@ -68,9 +68,10 @@ Generic relationships between datasets can be encoded using `dct:relation` (see 
 Standard specializations (sub-properties) of `dct:relation` available from [Dublin Core](http://www.dublincore.org/documents/dcmi-terms/#section-2) are: `dct:hasPart` (and its DCAT sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Entity-entity relations available from [PROV-O](https://www.w3.org/TR/prov-o/#prov-o-at-a-glance) are: `prov:wasInfluencedBy`, `prov:wasDerivedFrom`, `prov:hadRevision`, `prov:alternateOf`, `prov:wasQuotedFrom`, `prov:hadPrimarySource`, `prov:specializationOf`, `prov:hadMember`. The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) has two properties related to specific sub-setting arrangements:  `qb:slice` for lower dimensional subsets; `qb:observation` for a single item from a dataset . 
 
 For cases where none of these are suitable, the qualified relation pattern can be used. 
-Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, they do not cover 
+Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation` or `prov:qualifiedInfluence`, but do not appear to cover the full scope required. In particular, they do not fully cover 
 - part-whole or entity composition (other than as members of a collection)
 - members of a series, including sequential or relative positions within the series
+- spatio-temporal and topological relationships
 
 To satisfy this, a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` is proposed in DCAT, along with `dcat:hadRole`, and used following this example: 
 ```
