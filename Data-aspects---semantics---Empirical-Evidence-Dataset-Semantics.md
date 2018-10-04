@@ -1,4 +1,4 @@
-_This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
+This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
 
 Related issues:
 https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
@@ -6,8 +6,9 @@ https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , 
 DCAT supports the indication of dataset semantics through 
 * [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
+* [dct:subject](http://www.dublincore.org/documents/dcmi-terms/#terms-subject) - intended to be used with a link to a value in a controlled vocabulary
 
-However, the semantics of these properties are quite weak. 
+However, the semantics of these properties are quite weak, so 
 Predicates from other vocabularies that might be used to support more explicit semantic descriptions of datasets:
 
 From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
@@ -35,6 +36,14 @@ From [schema.org](https://schema.org/docs/schemas.html)
 * [pending:variableMeasured](https://pending.schema.org/variableMeasured)
 * [pending:measurementTechnique](https://schema.org/measurementTechnique) 
 * [schema:instrument](https://schema.org/instrument)
+* [schema:usesDevice](http://schema.org/usesDevice)
 * [schema:object](https://schema.org/object)
 
 Suggested in [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
+
+Other concerns - (inputs from DDI)
+* collectionFrequency
+* summary statistics ...
+
+Other important sources to correlate 
+* THREDDS/netCDF 
