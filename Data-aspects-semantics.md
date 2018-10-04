@@ -1,28 +1,29 @@
-## Research Dataset Semantics
+## Research Dataset Discovery
 
 This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
 
-Related issues:
-https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
+> Related issues:
+> https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
 
 DCAT supports the indication of dataset semantics through 
 * [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 * [dct:subject](http://www.dublincore.org/documents/dcmi-terms/#terms-subject) - intended to be used with a link to a value in a controlled vocabulary
 
-However, the semantics of these properties are quite weak, so 
-Predicates from other vocabularies that might be used to support more explicit semantic descriptions of datasets:
+The semantics of these properties are quite weak, so 
+Additional predicates, some from existing other vocabularies might be used to support more explicit semantic descriptions of datasets. 
 
+### Strawman proposal - DCAT profile which adds properties from SOSA/SSN
+
+![DCAT + SSN profile](https://raw.githubusercontent.com/CSIRO-enviro-informatics/dcat-science-profiles/master/empo/Empirical-observations-profile.png)
+
+### Properties 
 From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:observedProperty](https://www.w3.org/TR/vocab-ssn/#SOSAobservedProperty)
 * [sosa:hasFeatureOfInterest](https://www.w3.org/TR/vocab-ssn/#SOSAhasFeatureOfInterest)
 * [sosa:usedProcedure](https://www.w3.org/TR/vocab-ssn/#SOSAusedProcedure)
 * [sosa:madeBySensor](https://www.w3.org/TR/vocab-ssn/#SOSAmadeBySensor)
 * [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime) ~ `dcterms:temporal`
-
-![DCAT + SSN profile](https://raw.githubusercontent.com/CSIRO-enviro-informatics/dcat-science-profiles/master/empo/Empirical-observations-profile.png)
-
-Example of a DCAT profile which adds properties from SOSA/SSN
 
 From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
 * [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
