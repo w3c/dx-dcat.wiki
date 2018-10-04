@@ -44,8 +44,9 @@ From [schema.org](https://schema.org/docs/schemas.html)
 Suggested in [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
 
 Other concerns - (inputs from DDI)
-* collectionFrequency
+* collectionFrequency (different to accrualPeriodicity)
 * summary statistics ...
+* questionaire is a kind of sensor or instrument
 
 Other important sources to correlate 
 * THREDDS/netCDF 
