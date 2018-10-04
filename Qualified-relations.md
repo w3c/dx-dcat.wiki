@@ -59,7 +59,7 @@ Some **controlled vocabularies of agent roles** are available, including
 - [MARC relators](https://id.loc.gov/vocabulary/relators)
 - DataCite contributor types - see [Table 5 in PDF](http://schema.datacite.org/meta/kernel-4.0/doc/DataCite-MetadataKernel_v4.0.pdf) or [XML schema](http://schema.datacite.org/meta/kernel-4.0/include/datacite-contributorType-v4.xsd)
 
-> Note: Since the `rdfs:domain` of the standard `prov:hadRole` property is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)] a new `dcat:hadRole` property is required to attach a specific role to a `prov:Attribution`. 
+> Note: The `rdfs:domain` of `prov:hadRole` property is `prov:Association` [[PROV-O](https://www.w3.org/TR/prov-o/#hadRole)] i.e. PROV-O roles relate to _activities_, not _entities_. Therefore, a new property `dcat:hadRole` is required to attach a specific role to a `prov:Attribution`. 
 
 ## Related datasets
 
