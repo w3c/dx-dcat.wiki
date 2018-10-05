@@ -10,8 +10,9 @@ DCAT supports the indication of dataset semantics through
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 * [dct:subject](http://www.dublincore.org/documents/dcmi-terms/#terms-subject) - intended to be used with a link to a value in a controlled vocabulary
 
-The semantics of these properties are quite weak, so 
-Additional predicates, some from existing other vocabularies might be used to support more explicit semantic descriptions of datasets. 
+The semantics of these properties are quite weak, so additional predicates, some from existing other vocabularies might be used to support more explicit semantic descriptions of datasets, to support cross-domain research data discovery and initial assessment. 
+
+Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115. Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
 
 ### Strawman proposal - DCAT profile which adds properties from SOSA/SSN
 
