@@ -45,10 +45,14 @@ From [schema.org](https://schema.org/docs/schemas.html)
 
 Suggested in [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
 
-Other concerns - (inputs from DDI)
+Other concerns
+- from DDI
 * collectionFrequency (different to accrualPeriodicity)
 * summary statistics ...
 * questionaire is a kind of sensor or instrument
+- from Geospatial
+* spatial resolution
+* spatial aggregation level
 
 Other important sources to correlate 
 * THREDDS/netCDF 
