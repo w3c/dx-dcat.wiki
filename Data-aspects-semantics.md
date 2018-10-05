@@ -15,7 +15,7 @@ Additional predicates, some from existing other vocabularies might be used to su
 
 ### Strawman proposal - DCAT profile which adds properties from SOSA/SSN
 
-![DCAT + SSN profile](https://raw.githubusercontent.com/CSIRO-enviro-informatics/dcat-science-profiles/master/empo/Empirical-observations-profile.png)
+![DCAT + SSN profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
 ### Properties 
 From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
