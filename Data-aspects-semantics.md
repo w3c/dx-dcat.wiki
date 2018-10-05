@@ -1,6 +1,6 @@
 ## Research Dataset Discovery
 
-This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7)._
+This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7).
 
 > Related issues:
 > https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
