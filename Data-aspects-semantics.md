@@ -27,9 +27,10 @@ From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime) ~ `dcterms:temporal`
 
 From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
-* [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
-* [qb:measure](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
-* [qb:attribute](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
+* [qb:componentProperty](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
+    * [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
+    * [qb:measure](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
+    * [qb:attribute](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
 
 From [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications)
 * [isAbout](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
