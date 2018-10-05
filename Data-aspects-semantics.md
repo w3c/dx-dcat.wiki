@@ -14,7 +14,7 @@ The semantics of these properties are quite weak, so additional predicates, some
 
 Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
 
-### Strawman proposal - DCAT profile which adds properties from SOSA/SSN
+### Strawman proposal - DCAT profile which adds properties from SOSA/SSN, QB, ++
 
 ![DCAT + SSN profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
