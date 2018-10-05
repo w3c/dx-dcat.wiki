@@ -12,7 +12,7 @@ DCAT supports the indication of dataset semantics through
 
 The semantics of these properties are quite weak, so additional predicates, some from existing other vocabularies might be used to support more explicit semantic descriptions of datasets, to support cross-domain research data discovery and initial assessment. 
 
-Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115. Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
+Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
 
 ### Strawman proposal - DCAT profile which adds properties from SOSA/SSN
 
@@ -45,12 +45,12 @@ From [schema.org](https://schema.org/docs/schemas.html)
 
 Suggested in [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
 
-Other concerns
-- from DDI
+### Other concerns
+- from **DDI**
 * collectionFrequency (different to accrualPeriodicity)
 * summary statistics ...
 * questionaire is a kind of sensor or instrument
-- from Geospatial
+- from **Geospatial**
 * spatial resolution
 * spatial aggregation level
 
