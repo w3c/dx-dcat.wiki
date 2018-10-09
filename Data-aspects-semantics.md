@@ -28,8 +28,8 @@ Note: these additional properties would be expected to correspond with slots wit
 #### Approximate equivalences
 * `disco:universe` ~ `ssne:hasUltimateFeatureOfInterest`
 * `schema:object` ~ `sosa:hasFeatureOfInterest` ~ `disco:analysisUnit` ~ `dats:isAbout`
-* `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications)
 * `schema:variableMeasured` ~ `sosa:observedProperty` ~ `qb:concept` ~ `disco:variable`
+* `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications)
 * `schema:measurementTechnique` ~ `sosa:usedProcedure` ~ `dats:producedBy`
 
 ### Strawman proposal - DCAT augmented with properties from [SOSA/SSN](https://w3c.github.io/sdw/proposals/ssn-extensions/), [QB](https://www.w3.org/TR/vocab-data-cube/), [DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
