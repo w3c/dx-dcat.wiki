@@ -20,7 +20,8 @@ From [W3C SSN](https://www.w3.org/TR/vocab-ssn/)
 * [sosa:hasFeatureOfInterest](https://www.w3.org/TR/vocab-ssn/#SOSAhasFeatureOfInterest)
 * [sosa:usedProcedure](https://www.w3.org/TR/vocab-ssn/#SOSAusedProcedure)
 * [sosa:madeBySensor](https://www.w3.org/TR/vocab-ssn/#SOSAmadeBySensor)
-* [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime) ~ `dcterms:temporal`
+* [sosa:phenomenonTime](https://www.w3.org/TR/vocab-ssn/#SOSAphenomenonTime)
+* [ssne:hasUltimateFeatureOfInterest](https://w3c.github.io/sdw/proposals/ssn-extensions/#ssn-ext:hasUltimateFeatureOfInterest)
 
 From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
 * [qb:concept](https://www.w3.org/TR/vocab-data-cube/#reference-concepts)
@@ -34,17 +35,16 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 * disco:universe
 * disco:analysisUnit
 
+#### Equivalences
+* sosa:observedProperty ~ qb:concept ~ disco:variable
+* sosa:hasFeatureOfInterest ~ disco:analysisUnit
+* ssne:hasUltimateFeatureOfInterest ~ disco:universe
+
 ### Strawman proposal - DCAT augmented with properties from [SOSA/SSN](https://w3c.github.io/sdw/proposals/ssn-extensions/), [QB](https://www.w3.org/TR/vocab-data-cube/), [DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
 
 ![DCAT + SSN + DISCO profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
 **res:** is a new namespace for research dataset metadata
-
-#### Equivalent properties
-* sosa:observedProperty ~ qb:concept ~ disco:variable
-* sosa:hasFeatureOfInterest ~ disco:analysisUnit
-* ssne:hasUltimateFeatureOfInterest ~ disco:universe
-
 
 ### Other vocabularies
 
