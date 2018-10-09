@@ -35,7 +35,7 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 * disco:universe
 * disco:analysisUnit
 
-#### Equivalences
+#### Approximate equivalences
 * sosa:hasFeatureOfInterest ~ disco:analysisUnit ~ schema:object ~ dats:isAbout
 * ssne:hasUltimateFeatureOfInterest ~ disco:universe
 * sosa:observedProperty ~ qb:concept ~ disco:variable ~ schema:variableMeasured
