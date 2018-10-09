@@ -3,6 +3,7 @@
 This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7).
 
 > Related Use Case: [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
+>
 > Related issues:
 > https://github.com/w3c/dxwg/issues/60 , https://github.com/w3c/dxwg/issues/83 , https://github.com/w3c/dxwg/issues/119, https://github.com/w3c/dxwg/issues/121 , https://github.com/w3c/dxwg/issues/123 , https://github.com/w3c/dxwg/issues/168 
 
