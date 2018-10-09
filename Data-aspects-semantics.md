@@ -38,6 +38,7 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 #### Approximate equivalences
 * sosa:hasFeatureOfInterest ~ disco:analysisUnit ~ schema:object ~ dats:isAbout
 * ssne:hasUltimateFeatureOfInterest ~ disco:universe
+* sosa:madeBySensor ~ schema:instrument (also schema:usesDevice)
 * sosa:observedProperty ~ qb:concept ~ disco:variable ~ schema:variableMeasured
 * sosa:usedProcedure ~ schema:measurementTechnique ~ dats:producedBy
 
