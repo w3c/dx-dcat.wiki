@@ -15,7 +15,7 @@ The semantics of these properties are quite weak, so additional predicates, some
 
 Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
 
-### Properties 
+### Candidate properties 
 
 | Vocabulary | properties |
 |------------|------------|
@@ -25,16 +25,16 @@ Note: these additional properties would be expected to correspond with slots wit
 | [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications) | [isAbout](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [producedBy](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [types](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [dimensions](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) |
 | [schema.org](https://schema.org/docs/schemas.html) | [schema:variableMeasured](https://pending.schema.org/variableMeasured) [schema:measurementTechnique](https://schema.org/measurementTechnique) [schema:instrument](https://schema.org/instrument) [schema:usesDevice](http://schema.org/usesDevice) [schema:object](https://schema.org/object) |
 
-#### Approximate equivalences
+### Approximate equivalences
 * `disco:universe` ~ `ssne:hasUltimateFeatureOfInterest`
 * `schema:object` ~ `sosa:hasFeatureOfInterest` ~ `disco:analysisUnit` ~ `dats:isAbout`
 * `schema:variableMeasured` ~ `sosa:observedProperty` ~ `qb:concept` ~ `disco:variable`
 * `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications)
 * `schema:measurementTechnique` ~ `sosa:usedProcedure` ~ `dats:producedBy`
 
-### Strawman proposal - DCAT augmented with properties from [SOSA/SSN](https://w3c.github.io/sdw/proposals/ssn-extensions/), [QB](https://www.w3.org/TR/vocab-data-cube/), [DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
+### Strawman proposal - DCAT augmented for research data
 
-![DCAT + SSN + DISCO profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
+![DCAT research profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
 **res:** is a new namespace for research dataset metadata
 
