@@ -11,9 +11,9 @@ DCAT supports the indication of dataset semantics through
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 * [dct:subject](http://www.dublincore.org/documents/dcmi-terms/#terms-subject) - intended to be used with a link to a value in a controlled vocabulary
 
-The semantics of these properties are quite weak, so additional predicates, some from existing other vocabularies might be used to support more explicit semantic descriptions of datasets, to support cross-domain research data discovery and initial assessment. 
+The semantics of these properties are quite weak. Additional predicates might be used to support more explicit semantic descriptions of datasets, to support cross-domain research data **discovery** and initial **assessment**. 
 
-Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
+Note: the additional properties correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information should be copied up from the specialized metadata records to support description in the x-domain DCAT research profile. 
 
 ### Candidate properties 
 
@@ -24,13 +24,14 @@ Note: these additional properties would be expected to correspond with slots wit
 | [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html) | `disco:variable` `disco:universe` `disco:analysisUnit` |
 | [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications) | [isAbout](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [producedBy](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [types](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) [dimensions](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json) |
 | [schema.org](https://schema.org/docs/schemas.html) | [schema:variableMeasured](https://pending.schema.org/variableMeasured) [schema:measurementTechnique](https://schema.org/measurementTechnique) [schema:instrument](https://schema.org/instrument) [schema:usesDevice](http://schema.org/usesDevice) [schema:object](https://schema.org/object) |
+| [ISO 19115-1](https://ddi-alliance.atlassian.net/wiki/spaces/DDI4/pages/548405259/ISO+19115+Geographic+Information+--+Metadata) |
 
 ### Approximate equivalences
-* `disco:universe` ~ `ssne:hasUltimateFeatureOfInterest`
+* `disco:universe` ~ `ssne:hasUltimateFeatureOfInterest` ~ `iso19115:extent`
 * `schema:object` ~ `sosa:hasFeatureOfInterest` ~ `disco:analysisUnit` ~ `dats:isAbout`
-* `schema:variableMeasured` ~ `sosa:observedProperty` ~ `qb:concept` ~ `disco:variable`
-* `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications)
-* `schema:measurementTechnique` ~ `sosa:usedProcedure` ~ `dats:producedBy`
+* `schema:variableMeasured` ~ `sosa:observedProperty` ~ `qb:concept` ~ `disco:variable` ~ `iso19115:rangeElementDescription`
+* `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications) ~ `iso19115:instrument`
+* `schema:measurementTechnique` ~ `sosa:usedProcedure` ~ `dats:producedBy` ~ `iso19115:acquisitionInformation`
 
 ### Strawman proposal - DCAT augmented for research data
 
