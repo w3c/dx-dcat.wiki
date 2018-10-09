@@ -14,7 +14,7 @@ The semantics of these properties are quite weak, so additional predicates, some
 
 Note: these additional properties would be expected to correspond with slots within the more specialized domain-specific metadata standards such as DDI, DATS, ISO 19115 (Geospatial). Information would be copied up from the specialized metadata records to support description in the DCAT profile. 
 
-### Strawman proposal - DCAT profile which adds properties from SOSA/SSN, QB, ++
+### Strawman proposal - DCAT augmented with properties from [SOSA/SSN](https://w3c.github.io/sdw/proposals/ssn-extensions/), [QB](https://www.w3.org/TR/vocab-data-cube/), [DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
 
 ![DCAT + SSN profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
@@ -32,6 +32,11 @@ From [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/)
     * [qb:dimension](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
     * [qb:measure](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
     * [qb:attribute](https://www.w3.org/TR/vocab-data-cube/#reference-compspec)
+
+From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
+* disco:variable
+* disco:universe
+* disco:analysisUnit
 
 From [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications)
 * [isAbout](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
