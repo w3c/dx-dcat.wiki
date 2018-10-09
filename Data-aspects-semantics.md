@@ -26,8 +26,8 @@ Note: these additional properties would be expected to correspond with slots wit
 | [schema.org](https://schema.org/docs/schemas.html) | [schema:variableMeasured](https://pending.schema.org/variableMeasured) [schema:measurementTechnique](https://schema.org/measurementTechnique) [schema:instrument](https://schema.org/instrument) [schema:usesDevice](http://schema.org/usesDevice) [schema:object](https://schema.org/object) |
 
 #### Approximate equivalences
-* `schema:object` ~ `sosa:hasFeatureOfInterest` ~ `disco:analysisUnit` ~ `dats:isAbout`
 * `disco:universe` ~ `ssne:hasUltimateFeatureOfInterest`
+* `schema:object` ~ `sosa:hasFeatureOfInterest` ~ `disco:analysisUnit` ~ `dats:isAbout`
 * `schema:instrument` ~ `sosa:madeBySensor` (also `schema:usesDevice` for medical applications)
 * `schema:variableMeasured` ~ `sosa:observedProperty` ~ `qb:concept` ~ `disco:variable`
 * `schema:measurementTechnique` ~ `sosa:usedProcedure` ~ `dats:producedBy`
