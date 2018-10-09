@@ -38,6 +38,8 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 
 ![DCAT + SSN + DISCO profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
 
+**res:** is a new namespace for research dataset metadata
+
 #### Equivalent properties
 * sosa:observedProperty ~ qb:concept ~ disco:variable
 * sosa:hasFeatureOfInterest ~ disco:analysisUnit
