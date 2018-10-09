@@ -36,9 +36,10 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 * disco:analysisUnit
 
 #### Equivalences
-* sosa:observedProperty ~ qb:concept ~ disco:variable
-* sosa:hasFeatureOfInterest ~ disco:analysisUnit
+* sosa:hasFeatureOfInterest ~ disco:analysisUnit ~ schema:object ~ dats:isAbout
 * ssne:hasUltimateFeatureOfInterest ~ disco:universe
+* sosa:observedProperty ~ qb:concept ~ disco:variable ~ schema:variableMeasured
+* sosa:usedProcedure ~ schema:measurementTechnique ~ dats:producedBy
 
 ### Strawman proposal - DCAT augmented with properties from [SOSA/SSN](https://w3c.github.io/sdw/proposals/ssn-extensions/), [QB](https://www.w3.org/TR/vocab-data-cube/), [DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-statistics/disco-spec/master/discovery.html)
 
@@ -50,12 +51,13 @@ From [DDI DISCO](https://htmlpreview.github.io/?https://raw.github.com/linked-st
 
 From [DATS](http://www.github.com/biocaddie/WG3-MetadataSpecifications)
 * [isAbout](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
+* [producedBy](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
 * [types](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
 * [dimensions](https://github.com/biocaddie/WG3-MetadataSpecifications/blob/master/json-schemas/dataset_schema.json)
 
 From [schema.org](https://schema.org/docs/schemas.html)
-* [pending:variableMeasured](https://pending.schema.org/variableMeasured)
-* [pending:measurementTechnique](https://schema.org/measurementTechnique) 
+* [schema:variableMeasured](https://pending.schema.org/variableMeasured)
+* [schema:measurementTechnique](https://schema.org/measurementTechnique) 
 * [schema:instrument](https://schema.org/instrument)
 * [schema:usesDevice](http://schema.org/usesDevice)
 * [schema:object](https://schema.org/object)
