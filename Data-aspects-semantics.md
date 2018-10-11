@@ -36,7 +36,7 @@ Note: the additional properties correspond with slots within the more specialize
 
 ### Strawman proposal - DCAT augmented for research data
 
-![DCAT research profile](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/UML/Research%20dataset%20profile.png)
+![DCAT research profile](https://raw.githubusercontent.com/w3c/dxwg/dcat-profile-research-data/dcat/UML/Research%20dataset%20profile.png)
 
 **res:** is a new namespace for research dataset metadata
 
