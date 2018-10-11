@@ -7,7 +7,7 @@ This page is for proposals related to the [data aspects & semantics milestone](h
 > Related issues:
 > [#60](https://github.com/w3c/dxwg/issues/60) , [#83](https://github.com/w3c/dxwg/issues/83) , [#119](https://github.com/w3c/dxwg/issues/119) , [#121](https://github.com/w3c/dxwg/issues/121) , [#123](https://github.com/w3c/dxwg/issues/123) , [#168](https://github.com/w3c/dxwg/issues/168) 
 
-DCAT supports the indication of dataset semantics through 
+Basic DCAT supports the indication of dataset semantics through 
 * [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
 * [dcat:theme](https://w3c.github.io/dxwg/dcat/#Property:dataset_theme) - which uses a `skos:Concept` from a controlled vocabulary
 * [dct:subject](http://www.dublincore.org/documents/dcmi-terms/#terms-subject) - intended to be used with a link to a value in a controlled vocabulary
