@@ -5,7 +5,7 @@ This page is for proposals related to the [data aspects & semantics milestone](h
 > Related Use Case: [ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
 >
 > Related issues:
-> [#60](https://github.com/w3c/dxwg/issues/60) , [#83](https://github.com/w3c/dxwg/issues/83) , [#119](https://github.com/w3c/dxwg/issues/119) , [#121](https://github.com/w3c/dxwg/issues/121) , [#123](https://github.com/w3c/dxwg/issues/123) , [#168](https://github.com/w3c/dxwg/issues/168) 
+> [#60](https://github.com/w3c/dxwg/issues/60) , [#83](https://github.com/w3c/dxwg/issues/83) , [Summary statistics [RSS] #84](https://github.com/w3c/dxwg/issues/84) , [#119](https://github.com/w3c/dxwg/issues/119) , [#121](https://github.com/w3c/dxwg/issues/121) , [#123](https://github.com/w3c/dxwg/issues/123) , [#168](https://github.com/w3c/dxwg/issues/168) 
 
 Basic DCAT supports the indication of dataset semantics through 
 * [dcat:keyword](https://w3c.github.io/dxwg/dcat/#Property:dataset_keyword) - which has a literal value
