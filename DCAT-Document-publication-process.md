@@ -23,6 +23,8 @@ Before doing this, use the [W3C HTML validator](https://validator.w3.org/) on th
 
 This [link](https://www.w3.org/pubrules/?url=https%3A%2F%2Fwww.w3.org%2FTR%2F2018%2FWD-vocab-dcat-2-20181011%2F&profile=WD&validation=simple-validation&noRecTrack=false&informativeOnly=false&echidnaReady=false&patentPolicy=pp2004) provides an example on the output of the Pubrules tool, showing different types of problems on the target document. 
 
+To use the pubrules tool effectively, render the document's HTML using the ReSpec export function (top-right button) and host that somewhere then validate that, rather than pre-rendered HTML + JavaScript.
+
 ## Status of a Document section
 If the document being published is not the first Public Working Draft (PWD), the Status of a Document section needs to include text specifying the differences between the previous PWD and this new version. In order to faciliate this task, and also to include a link to the difference between the two documents, you can use the W3C HTMLDiff tool.
 
