@@ -19,3 +19,4 @@ If the document being published is not the first Public Working Draft (PWD), the
 ## Useful resources
 
 [Respec wiki](https://github.com/w3c/respec/wiki)
+[W3C HTMLDiff](https://services.w3.org/htmldiff)
