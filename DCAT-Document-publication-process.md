@@ -15,3 +15,7 @@ The document contains a number of classes of links, organised by characteristic 
 
 ## Status of a Document section
 If the document being published is not the first Public Working Draft (PWD), the Status of a Document section needs to include text specifying the differences between the previous PWD and this new version. 
+
+## Useful resources
+
+[Respec wiki](https://github.com/w3c/respec/wiki)
