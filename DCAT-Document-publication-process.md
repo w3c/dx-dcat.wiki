@@ -13,9 +13,13 @@ The document contains a number of classes of links, organised by characteristic 
 1. Links to files of various types, such as examples, alignment suggestions, profiles or normative dcat rdf such as [dcat.ttl](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/rdf/dcat.ttl).  For readability/consistency purposes - to stay instep with the text of the WD - these need to be changed to point at static snapshots of the files.  This can be done by creating a persistent (static) branch of the repository and linking to those copies.  Alternatively these could be stored on the W3 webserver.  In either case the master branch will need to be updated to point at the correct place.
 1. Links to directories in github such as the [DXWG Code Repository](https://github.com/w3c/dxwg/tree/gh-pages/dcat/examples).  If files are held in a static branch, then these can be linked to the same static branch.  If the static rdf files are held on the W3 webserver then the approach is TBD.
 
+Use the W3C's [link checker tool](https://validator.w3.org/checklink) to test all links (internal and external) on the page.
+
 ## Use of Pubrules tool
 
 The W3C Pubrules tool checks an html document for publication, providing Errors, Warnings or Advice messages with, in most cases, further pointers on how to resolve the issues.
+
+Before doing this, use the [W3C HTML validator](https://validator.w3.org/) on the page and address errors.
 
 This [link](https://www.w3.org/pubrules/?url=https%3A%2F%2Fwww.w3.org%2FTR%2F2018%2FWD-vocab-dcat-2-20181011%2F&profile=WD&validation=simple-validation&noRecTrack=false&informativeOnly=false&echidnaReady=false&patentPolicy=pp2004) provides an example on the output of the Pubrules tool, showing different types of problems on the target document. 
 
