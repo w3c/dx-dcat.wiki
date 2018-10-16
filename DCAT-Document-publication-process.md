@@ -14,9 +14,11 @@ The document contains a number of classes of links, organised by characteristic 
 1. Links to directories in github such as the [DXWG Code Repository](https://github.com/w3c/dxwg/tree/gh-pages/dcat/examples).  If files are held in a static branch, then these can be linked to the same static branch.  If the static rdf files are held on the W3 webserver then the approach is TBD.
 
 ## Status of a Document section
-If the document being published is not the first Public Working Draft (PWD), the Status of a Document section needs to include text specifying the differences between the previous PWD and this new version. 
+If the document being published is not the first Public Working Draft (PWD), the Status of a Document section needs to include text specifying the differences between the previous PWD and this new version. In order to faciliate this task, and also to include a link to the difference between the two documents, you can use the W3C HTMLDiff tool.
+
+As an example, [here](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FTR%2F2018%2FWD-vocab-dcat-2-20180508%2F&doc2=https%3A%2F%2Fwww.w3.org%2FTR%2F2018%2FWD-vocab-dcat-2-20181011%2F#Class:Resource) you can see the difference between DCAT Revision FPWD vs DCAT Revision SPWD.
 
 ## Useful resources
 
-[Respec wiki](https://github.com/w3c/respec/wiki)
-[W3C HTMLDiff](https://services.w3.org/htmldiff)
+- [Respec wiki](https://github.com/w3c/respec/wiki)
+- [W3C HTMLDiff](https://services.w3.org/htmldiff)
