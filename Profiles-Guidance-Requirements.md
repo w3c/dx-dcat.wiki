@@ -1,7 +1,7 @@
 This page is the collaborative document in which Requirements for the [Profiles Guidance Document](https://w3c.github.io/dxwg/profiles/) are being ordered for placement within it.
 
 ## Guidance Document headings
-Headings within the [https://w3c.github.io/dxwg/profiles/](document).
+Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/profiles/).
 ### Introduction
 #### Definitions 
 #### What is a profile? 
