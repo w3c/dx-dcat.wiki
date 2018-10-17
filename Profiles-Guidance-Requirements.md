@@ -19,6 +19,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 ## Profile publication
 ## Administrative and descriptive metadata
 ## The Profiles ontology
+* [Issue 73](../issues/73): Profiles listing
 ## Examples of application
 ### Existing profiles
 ### Examples of new profiles
@@ -30,5 +31,4 @@ These requirements are all those labeled *plenary-approved* within all of those 
 * [These Requirements as Issues](https://github.com/w3c/dxwg/issues?q=is%3Aissue+is%3Aopen+label%3Aprofile-guidance+label%3Arequirement+label%3Aplenary-approved+sort%3Acreated-asc)
 
 The Requirements are:
-* [Issue 73](../issues/73): Profiles listing
 * [Issue 255](../issues/255): There needs to be a property in the profile where the rules for the descriptive content can be provided. This would apply to the entire profile.
