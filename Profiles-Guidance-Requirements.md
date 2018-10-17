@@ -2,20 +2,20 @@ This page is the collaborative document in which Requirements for the [Profiles 
 
 # Guidance Document headings
 Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/profiles/).
-### Introduction
-#### Definitions 
-#### What is a profile? 
-#### Related work 
-### Profile publication
-### Administrative and descriptive metadata
-### The Profiles ontology
-### Examples of application
-#### Existing profiles
-#### Examples of new profiles
-### Security and Privacy
-### Appendicies
+## Introduction
+### Definitions 
+### What is a profile? 
+### Related work 
+## Profile publication
+## Administrative and descriptive metadata
+## The Profiles ontology
+## Examples of application
+### Existing profiles
+### Examples of new profiles
+## Security and Privacy
+## Appendicies
 
-## Un-ordered Requirements
+# Un-ordered Requirements
 These requirements are all those labeled *plenary-approved* within all of those labeled *requirement* within *profile-guidance*. To see this list within the Issue tracker use this link:
 * [These Requirements as Issues](https://github.com/w3c/dxwg/issues?q=is%3Aissue+is%3Aopen+label%3Aprofile-guidance+label%3Arequirement+label%3Aplenary-approved+sort%3Acreated-asc)
 
