@@ -41,11 +41,12 @@ Note: the additional properties correspond with slots within the more specialize
 **res:** is a new namespace for research dataset metadata
 
 ### Other concerns
-- from **DDI**
+from **DDI**
 * collectionFrequency (different to accrualPeriodicity)
 * summary statistics ...
 * questionaire is a kind of sensor or instrument
-- from **Geospatial**
+
+from **Geospatial**
 * spatial resolution
 * spatial aggregation level
 
