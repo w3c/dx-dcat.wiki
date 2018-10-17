@@ -32,6 +32,7 @@ As an example, [here](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3
 
 ## Useful resources
 
-- [Respec wiki](https://github.com/w3c/respec/wiki)
+- [W3C Respec wiki](https://github.com/w3c/respec/wiki)
 - [W3C HTMLDiff](https://services.w3.org/htmldiff)
-- [Pubrules tool](https://www.w3.org/pubrules/)
+- [W3C Pubrules tool](https://www.w3.org/pubrules/)
+- [W3C Link checker tool](https://validator.w3.org/checklink)
