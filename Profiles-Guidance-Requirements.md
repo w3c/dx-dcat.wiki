@@ -5,6 +5,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 ## Introduction
 ### Definitions 
 ### What is a profile? 
+* [Issue 275](../issues/275): Profiles are "named collections of properties" or metadata terms (if not RDF)
 ### Related work 
 ## Profile publication
 ## Administrative and descriptive metadata
@@ -23,7 +24,6 @@ The Requirements are:
 * [Issue 73](../issues/73): Profiles listing
 * [Issue 255](../issues/255): There needs to be a property in the profile where the rules for the descriptive content can be provided. This would apply to the entire profile.
 * [Issue 268](../issues/268): A vocabulary or data model can be a profile of several other vocabularies or data models at once
-* [Issue 275](../issues/275): Profiles are "named collections of properties" or metadata terms (if not RDF)
 * [Issue 276](../issues/276): Profiles may provide rules on cardinality of terms (including “recommended”)
 * [Issue 277](../issues/277): Profiles may provide rules governing value validity 
 * [Issue 278](../issues/278): Profiles may express dependencies between elements of the vocabulary (if A then not B, etc.)
