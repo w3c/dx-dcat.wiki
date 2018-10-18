@@ -17,6 +17,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 * [Issue 283](../issues/283): Profiles can have human-readable definitions of terms and input instructions
 ### Related work 
 ## Profile publication
+What is the intention of this heading? Is it to describe canonical publication of profiles? If so, is this a Profiles Ontology thing? If not, which Requirements live here?
 ## Administrative and descriptive metadata
 ## The Profiles ontology
 * [Issue 73](../issues/73): Profiles listing
