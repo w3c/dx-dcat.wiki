@@ -26,7 +26,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 * [Issue 279](../issues/279): Profiles may be written in or may link to a document or schema in a validation language (ShEx, SHACL, XMLschema)
 * [Issue 280](../issues/280): Profiles should be able to indicate what external standards are expected to be applied/have been applied to the data provided
 
-## Profiles constraint languages (proposed)
+## Profiles constraint language(s) (proposed)
 * [Issue 276](../issues/276): Profiles may provide rules on cardinality of terms (including “recommended”)
 * [Issue 277](../issues/277): Profiles may provide rules governing value validity 
 * [Issue 281](../issues/281): Profiles can have what is needed to drive forms for data input or for user display.
