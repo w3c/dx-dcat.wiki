@@ -22,7 +22,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 * [Issue 73](../issues/73): Profiles listing
 * [Issue 268](../issues/268): A vocabulary or data model can be a profile of several other vocabularies or data models at once
 * [Issue 275](../issues/275): Profiles are "named collections of properties" or metadata terms (if not RDF)
-
+## Profiles constraint languages (proposed)
 
 ## Examples of application
 ### Existing profiles
