@@ -12,7 +12,7 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 * [Issue 278](../issues/278): Profiles may express dependencies between elements of the vocabulary (if A then not B, etc.)
 * [Issue 279](../issues/279): Profiles may be written in or may link to a document or schema in a validation language (ShEx, SHACL, XMLschema)
 * [Issue 280](../issues/280): Profiles should be able to indicate what external standards are expected to be applied/have been applied to the data provided
-* [Issue 281](../issues/281): Profiles can have what is needed to drive forms for data input or for user display.
+* [Issue 281](../issues/281): Profiles can have what is needed to drive forms for data input or for user display
 * [Issue 282](../issues/282): Profiles may provide lists of values to pick from in order to populate data elements
 * [Issue 283](../issues/283): Profiles can have human-readable definitions of terms and input instructions
 ### Related work 
@@ -29,6 +29,9 @@ Headings within the [Profiles Guidance Document](https://w3c.github.io/dxwg/prof
 ## Profiles constraint languages (proposed)
 * [Issue 276](../issues/276): Profiles may provide rules on cardinality of terms (including “recommended”)
 * [Issue 277](../issues/277): Profiles may provide rules governing value validity 
+* [Issue 281](../issues/281): Profiles can have what is needed to drive forms for data input or for user display.
+* [Issue 282](../issues/282): Profiles may provide lists of values to pick from in order to populate data elements
+* [Issue 283](../issues/283): Profiles can have human-readable definitions of terms and input instructions
 
 ## Examples of application
 ### Existing profiles
