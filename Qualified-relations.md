@@ -73,7 +73,7 @@ Standard PROV-O qualified terms to relate entities are `prov:qualifiedDerivation
 - members of a series, including sequential or relative positions within the series
 - spatio-temporal and topological relationships
 
-To satisfy this, a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` is proposed in DCAT, along with `dcat:hadRole`, and used following this example: 
+To satisfy this, a new property `dcat:qualifiedRelation` and class `dcat:QualifiedRelationship` could be introduced in DCAT, along with `dcat:hadRole`, and used following this example: 
 ```
 ex:Test987
   a dcat:Dataset ; 
