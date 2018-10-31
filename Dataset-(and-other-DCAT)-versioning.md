@@ -12,4 +12,4 @@ together with related use cases
 + [Identification of versioned datasets and subsets](https://www.w3.org/TR/dcat-ucr#ID44)
 + [Annotating changes that do not change information content](https://www.w3.org/TR/dcat-ucr#ID50)
 
-Work done during the requirements discovery and discussions can be found [here](https://docs.google.com/spreadsheets/d/1csCcOEWF4Rh-ghIjxaqKQ4qryfjiQlIpvV6_aFDJn5k/edit#gid=113335154) and [here](https://www.w3.org/2017/dxwg/wiki/General_versioning_considerations)
+Work done during the requirements discovery and discussions can be found [here](https://docs.google.com/spreadsheets/d/1csCcOEWF4Rh-ghIjxaqKQ4qryfjiQlIpvV6_aFDJn5k/edit#gid=113335154) and [here](https://www.w3.org/2017/dxwg/wiki/General_versioning_considerations).  In addition, techniques that use Prov-O are described at [Tracking versions with PAV](https://practicalprovenance.wordpress.com/2016/05/07/tracking-versions-with-pav/) (linked from the DXWG home page).
