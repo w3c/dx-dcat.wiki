@@ -1,6 +1,6 @@
 ## Research Dataset Discovery
 
-This page is for proposals related to the [data aspects & semantics milestone](https://github.com/w3c/dxwg/milestone/7).
+This page is for proposals related to the data aspects & semantics requirements for the DCAT revision.
 
 > Related Use Case: [Dataset aspects [RDSAT] ID7](https://www.w3.org/TR/dcat-ucr/#ID7)
 >
