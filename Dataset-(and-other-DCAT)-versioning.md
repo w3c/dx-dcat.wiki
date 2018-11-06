@@ -1,3 +1,5 @@
+_Currently a work in progress_
+
 This page is for discussion and proposals related to the Dataset versioning topic. The [requirements that need to be addressed](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Arequirement+label%3Aversion+) include
 
 + [Issue #93](https://github.com/w3c/dxwg/issues/93) - Version subject
