@@ -27,17 +27,27 @@ A closely related topic to versioning has to do with identification, particularl
 Looking at the requirements as recorded above (and through them into the relevent use cases as recorded in the UCR), we have five distinct requirements, each of which addresses distinct aspects of versioning. If we look at these one at time:
 
 ##  [Issue #93](https://github.com/w3c/dxwg/issues/93) - Version subject
-This can be summarised as _"What aspects of the DCAT backbone can be subject to versioning?"_ As the discussion in DWBP makes clear, there are many examples of practice where datasets and distributions can have multiple versions. New versions of datasets can come about simply because more information has been gathered over time (or simply by publisher choice), while new versions of distributions would arise from the same processes but could also arise from correction of an error in generating a distribution.  [It's also within the publishers gift to see these activities as giving rise to different independent instances of datasets or distributions. DCAT can trivially support that kind of process if that's how the publisher wants to do it, but that's not the presumption of these requirements we aim to address, nor of DWBP]
+This can be summarised as _"What aspects of the DCAT backbone can be subject to versioning?"_ As the discussion in DWBP makes clear, there are many examples of practice where datasets and distributions can have multiple versions. New versions of datasets can come about simply because more information has been gathered over time (or simply by publisher choice), while new versions of distributions would arise from the same processes but could also arise from correction of an error in generating a distribution.  [It's also within the publishers gift to see these activities as giving rise to different independent instances of datasets or distributions. DCAT can trivially support that kind of process if that's how the publisher wants to do it, but that's not the presumption of these requirements we have been asked to address, nor of DWBP.] 
+
+Beyond the obvious candidates for versioning (`dcat:Dataset` and `dcat:Distibution`) the other aspects we need to decide upon are probably
+* `dcat:Resource` (essentially adding `dcat:DataService` as well)
+* `dcat:Catalog` - which may be stretching it a bit - Views?
+
 
 ## [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition
-Summarised as _Guidance on what conditions (both type and severity) lead to new versions, and why? (e.g. change management for consumers)_
+This can be summarised as _Guidance on what conditions (both type and severity) lead to new versions, and why? (e.g. change management for consumers)_  Again, DWBP provides a useful story on this, and the implementation report [here](https://w3c.github.io/dwbp/dwbp-implementation-report.html) provides multiple examples of where versioning has been used in different ways to achieve different ends. 
+
+We could meeting this requirement by providing (links to) some examples.  It would be important to show that there are multiple 'right' answers to this, depending on intentions of publishers, predilections of consumers and the nature of the information and data being exchanged - we need to ensure that readers understand that this can be designed in different ways for different ends rather than assuming that our example set is exhaustive.
+
+In terms of solution, there are a number of choices to how this could be done - in particular, the discussion in the section of the [Qualified Relations](https://github.com/w3c/dxwg/wiki/Qualified-relations) wiki page on related datasets is relevant here.
 
 ## [Issue #89](https://github.com/w3c/dxwg/issues/89) - Version delta
-Summarised as _Provide a way to explain what has changed between versions_
-
-## [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier
- _Provide a means to identify a version of a dataset_
+Summarised as _Provide a way to explain what has changed between versions_  There are a number of choices to how this could be done. A key question is to decide what we expect to spell out in the core vocabulary and what can be usefully seen as a use of profiles. (Qualified relations may play a role here too).
 
 ## [Issue #91](https://github.com/w3c/dxwg/issues/91) - Version release date
- _Versions should have relevant dates associated with them_
+ _Versions should have relevant dates associated with them_  To my reading, many (possibly all) of the potentially versionable classes already have some form of date associated with 'release'.  We will need to check once we have decided on which core aspects have versioning, and have some working examples
+
+## [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier
+ _Provide a means to identify a version of a dataset_  Clearly this links to the requirements for identifiers, particularly those derived from the use case at [Modelling identifiers and making them actionable](https://www.w3.org/TR/dcat-ucr/#ID11) such as [RDID](https://github.com/w3c/dxwg/issues/53).
+
 
