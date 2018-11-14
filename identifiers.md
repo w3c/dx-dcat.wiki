@@ -1,0 +1,208 @@
+# Identifiers
+
+[ Still in progress]
+
+## Requirements 
+From the use case Use Case [5.11 Modeling identifiers and making them actionable [ID11]](https://www.w3.org/TR/dcat-ucr/#ID11)
+- effective use accross platform
+- actionable independently from the platforms
+  -  Identifier can be encode as HTTP URIs, which seems to be the most effective way of making them actionable
+  - otherwise "the type" can help, so that a common identifier type registry would ensure interoperability. 
+ - Distinguishing primary and secondary identifiers
+
+## Issues 
+- [Dereferenceable identifiers [RDID]](https://github.com/w3c/dxwg/issues/53)
+- [Identifier type [RIDT]](https://github.com/w3c/dxwg/issues/68)
+- [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
+
+## Proposal 1
+This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP.
+
+Compatibility with  Google  Schema identifier can be addressed proposing  proper mappings.
+ 
+### Representing primary identifier for a dataset 
+We assume a dataset have a primary HTTP deferenceable ID.
+Example
+```
+<https://example.org/id> a dcat:Dataset;
+	...
+.
+```
+If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
+
+Example:
+```
+<https://example.org/proxyid> a dcat:Dataset;
+	dct:identifier  "id"^^type
+```
+ 'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
+
+***Question***: where/ how the most commont type for identifier scheme are defined? 
+
+### Representing secondary not HTTP dereferenceable identifier 
+
+Using ADMS Identifies 
+
+Example
+```
+<https://example.org/id> a dcat:Dataset;
+	...
+	adms:identifier <https://example.org/sid>
+
+<https://example.org/sid> rdf:type adms:Identifier ; 
+ # the actual id
+	 skos:notation "PA 1-060-815"^^ex:USCO ;
+ # Human readable schema agency 
+	 adms:schemaAgency "US Copyright Office" ; 
+ # machine readable schema agency
+	 dct:creator <https://www.copyright.gov/>
+	 dcterms:issued "2001-09-12"^^xsd:date . 
+```
+
+**Some guidelines for the most common identifier schemas should be suggested in order to avoid fancy distinct representations for the same ids**.
+
+For example, when representing doi    
+```
+<http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
+  a  adms:Identifier  ;
+  skos:notation  "doi:10.1109/5.771073"^^xsd:string  ;
+  adms:schemeAgency "International DOI Foundation" .
+.
+```
+or 
+```
+<http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
+  a  adms:Identifier  ;
+  skos:notation  "10.1109/5.771073"^^dcat:doi  ;
+  adms:schemeAgency "International DOI Foundation" .
+.
+```
+
+### Representing  HTTP dereferenceable secondary identifier 
+Option 1: Using ADMS Identifies 
+```
+<https://example.org/id> a dcat:Dataset;
+	...
+	adms:identifier <https://example.org/doi>
+
+<https://example.org/sid> rdf:type adms:Identifier ; 
+ skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
+ # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set 
+ skos:notation  "10.1109/5.771073"^^dcat:doi  ;
+adms:schemeAgency "International DOI Foundation" .
+
+```
+
+Option 2:  using owl:sameAs
+
+```
+<https://example.org/id> a dcat:Dataset;
+	...
+	owl:sameAs <https://doi.org/10.1109/5.771073>
+
+```
+- It does not say much about the  schema agency.
+- does make sense to use owl:sameAs when the id is not returning owl/rdf? That is commonly done, but I am not sure we should recomend it.
+
+
+ # Definition and third parties examples with ADMS
+
+In ADMS this is expressed using the  `adms:Identifier`  class with the following properties:
+
+-   the identifier is represented as [skos:notation](https://www.w3.org/TR/vocab-adms/#skos_notation), **datatyped with the identifier scheme (including the version number if appropriate**);
+-  the agency that manages the identifier is set using
+	-   [dcterms:creator](https://www.w3.org/TR/vocab-adms/#dcterms_creator) to link to a class that represents the agency 
+	-   [adms:schemaAgency](https://www.w3.org/TR/vocab-adms/#adms_schemaAgency) to provide the name of the agency as a literal;
+-   date on which the identifier was issued is represented with further properties such as  [dcterms:issued](https://www.w3.org/TR/vocab-adms/#dcterms_issued)  .
+
+An important point to note is that properties of  `adms:Identifier`  are properties of the Identifier, not the resource that it identifies or the agency that issued it.
+
+### Example from [Phil Archer,  Marios Meimaris,  Agisilaos Papantoniou, Registered Organization Vocabulary, W3C Working Group Note 01 August 2013](https://www.w3.org/TR/vocab-regorg/)  
+ ```
+1 <http://business.data.gov.uk/id/company/04285910>
+2 	a rov:RegisteredOrganization ;
+3 		... ....
+9 		adms:identifier <http://example.com/id/oc04285910> ;
+10 		org:registeredSite <http://example.com/id/rs04285910> .
+
+# The actual registration
+11 <http://example.com/id/li04285910> a adms:Identifier ;
+  # textual identifier
+12 		skos:notation "04285910"^^ex:idType ;
+13 		adms:schemaAgency "UK Companies House" ;
+14 		dcterms:issued "2001-09-12"^^xsd:date .
+
+# A supplementary identifier (Open Corporates)
+15 <http://example.com/id/oc04285910> a adms:Identifier ;
+16 		skos:notation "http://opencorporates.com/companies/gb/04285910"^^ex:OCid ;
+17 		dcterms:issued "2010-10-21T15:09:59Z"^^xsd:dateTime ;
+18 		dcterms:modified "2012-04-26T15:16:44Z"^^xsd:dateTime ;
+19 		dcterms:creator <http://opencorporates.com/companies/gb/07444723> .
+```
+### Example from [DCAT-AP-IT](https://docs.italia.it/italia/daf/linee-guida-cataloghi-dati-dcat-ap-it/it/stabile/identificativo-alternativo_esempi.html)
+```
+<http://dati.gov.it/resource/Dataset/ContrattiSPC_agid>
+         a                dcatapit:Dataset , dcat:Dataset ;
+         dct:identifier   "agid:D.1" ;
+         # Secondary identifier
+         adms:identifier  <http://dati.gov.it/resource/Identifier/ContrattiSPC_agid_altroID> ;
+
+```
+### Example  in DXWG  GitHub space [csiro-dap-examples.ttl ](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/examples/csiro-dap-examples.ttl)
+```
+dap:atnf-P366-2003SEPT
+  rdf:type dcat:Dataset ;
+ ...
+  dct:description "Parkes multibeam high-latitude pulsar survey" ;
+  dct:identifier "https://doi.org/10.4225/08/598dc08d07bb7"^^xsd:anyURI ;
+  dct:identifier "ivo://au.csiro.atnf/P366-2003SEPT"^^xsd:anyURI ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:modified "2017-07-30T08:55:55Z"^^xsd:dateTime ;
+  dct:relation [
+      dct:identifier "PH0090_0011.sf" ;
+    ] ;
+  dct:relation [
+      dct:identifier "PH0090_0021.sf" ;
+    ] ;
+  dct:relation [
+      dct:identifier "PH0090_0031.sf" ;
+    ] ;
+  dct:rights [
+      rdf:type dct:RightsStatement ;
+      rdfs:comment "All Rights (including copyright) CSIRO 2017." ;
+    ] ;
+  dct:temporal [
+      rdf:type dct:PeriodOfTime ;
+      rdf:type time:ProperInterval ;
+      time:hasBeginning [
+          rdf:type time:Instant ;
+          time:inXSDDate "2003-09-01"^^xsd:date ;
+        ] ;
+      time:hasEnd [
+          rdf:type time:Instant ;
+          time:inXSDDate "2003-12-31"^^xsd:date ;
+        ] ;
+    ] ;
+  dct:title "Parkes observations for project P366 semester 2003SEPT" ;
+  dcat:contactPoint dap:MartaBurgay-vcard ;
+  dcat:keyword "pulsar" ;
+  dcat:landingPage <https://data.csiro.au/dap/landingpage?pid=csiro:P366-2003SEPT> ;
+  dcat:theme <http://registry.it.csiro.au/def/keyword/anzsrc/astronomical-and-space-sciences-not-elsewhere-classified> ;
+  prov:wasGeneratedBy dap:P366 ;
+.
+
+dap:doi-P366-2003SEPT
+  rdf:type adms:Identifier ;
+  dct:creator <https://researchdata.ands.org.au/> ;
+  skos:notation "10.4225/08/598dc08d07bb7" ;
+  adms:schemeAgency "International DOI Foundation" ;
+.
+```
+
+## [DCAT-AP  guidelines] https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates
+
+
+
+# Example with https://schema.org/identifier
+
+
