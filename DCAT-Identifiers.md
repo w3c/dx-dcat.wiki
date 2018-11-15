@@ -28,6 +28,7 @@ Compatibility with  Google  Schema identifier can be addressed proposing proper 
 We assume a dataset has a primary HTTP dereferenceable ID.
 
 An example in the catalogue where the dataset is first published
+Example 1: 
 ```
 <https://example.org/id> a dcat:Dataset;
         
@@ -38,16 +39,18 @@ An example in the catalogue where the dataset is first published
 ```
 If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
 
-Example:
+Example 2:
 ```
 <https://example.org/proxyid> a dcat:Dataset;
 	dct:identifier  "id"^^type
 ```
  'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
 
-***Questions***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
+***Questions 1***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
 
 An example in the catalogue which has harvested  the dataset 
+
+Example 3:
 ```
 <https://othercatalog.org/id> a dcat:Dataset;
         # dct:identifier shouldn't be changed by harvesters
@@ -63,7 +66,7 @@ An example in the catalogue which has harvested  the dataset
 
 Using ADMS Identifies 
 
-Example
+Example 4:
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
@@ -82,6 +85,8 @@ Example
 **Some guidelines for the most common identifier schemas should be suggested in order to avoid unneccessarily fancy distinct representations for the same ids**.
 
 For example, checking real RDF fragments, DOIs are represented quite differently
+
+Example 5:
     
 ```
 <http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
@@ -91,6 +96,8 @@ For example, checking real RDF fragments, DOIs are represented quite differently
 .
 ```
 or 
+
+Example 6:
 ```
 <http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
    a  adms:Identifier  ;
@@ -127,7 +134,7 @@ Option 2:  using owl:sameAs
 
 
  # Further material 
-##Definition and third parties examples with ADMS
+## Definition and third parties examples with ADMS
 
 In ADMS this is expressed using the `adms:Identifier` class with the following properties:
 
