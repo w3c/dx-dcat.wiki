@@ -5,7 +5,7 @@
 From the use case Use Case [5.11 Modeling identifiers and making them actionable [ID11]](https://www.w3.org/TR/dcat-ucr/#ID11)
 - effective use accross platform
 - actionable independently from the platforms
-  - the dentifier can be encode as HTTP URIs, which seems to be the most effective way of making them actionable
+  - the dentifier can be encoded as HTTP URIs, which seems to be the most effective way of making them actionable
   - otherwise "the type" can help so that a common identifier type registry would ensure interoperability. 
  - Distinguishing primary and secondary identifiers
 
