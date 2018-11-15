@@ -36,6 +36,16 @@ An example in the catalogue where the dataset is first published
 
 .
 ```
+If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
+
+Example:
+```
+<https://example.org/proxyid> a dcat:Dataset;
+	dct:identifier  "id"^^type
+```
+ 'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
+
+***Questions***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
 
 An example in the catalogue which has harvested  the dataset 
 ```
@@ -47,16 +57,7 @@ An example in the catalogue which has harvested  the dataset
 .
 ```
 
-If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
 
-Example:
-```
-<https://example.org/proxyid> a dcat:Dataset;
-	dct:identifier  "id"^^type
-```
- 'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
-
-***Questions***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
@@ -78,22 +79,23 @@ Example
 	 dcterms:issued "2001-09-12"^^xsd:date . 
 ```
 
-**Some guidelines for the most common identifier schemas should be suggested in order to avoid fancy distinct representations for the same ids**.
+**Some guidelines for the most common identifier schemas should be suggested in order to avoid unneccessarily fancy distinct representations for the same ids**.
 
-For example, when representing DOI    
+For example, checking real RDF fragments, DOIs are represented quite differently
+    
 ```
 <http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
-  a  adms:Identifier  ;
-  skos:notation  "doi:10.1109/5.771073"^^xsd:string  ;
-  adms:schemeAgency "International DOI Foundation" .
+   a  adms:Identifier  ;
+   skos:notation  "doi:10.1109/5.771073"^^xsd:string  ;
+   adms:schemeAgency "International DOI Foundation" .
 .
 ```
 or 
 ```
 <http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
-  a  adms:Identifier  ;
-  skos:notation  "10.1109/5.771073"^^dcat:doi  ;
-  adms:schemeAgency "International DOI Foundation" .
+   a  adms:Identifier  ;
+   skos:notation  "10.1109/5.771073"^^dcat:doi  ;
+   adms:schemeAgency "International DOI Foundation" .
 .
 ```
 
@@ -105,10 +107,10 @@ Option 1: Using ADMS Identifies
 	adms:identifier <https://example.org/doi>
 
 <https://example.org/sid> rdf:type adms:Identifier ; 
- skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
- # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
- skos:notation  "10.1109/5.771073"^^dcat:doi  ;
-adms:schemeAgency "International DOI Foundation" .
+   skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
+   # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
+   skos:notation  "10.1109/5.771073"^^dcat:doi  ;
+ adms:schemeAgency "International DOI Foundation" .
 
 ```
 
@@ -120,11 +122,12 @@ Option 2:  using owl:sameAs
 	owl:sameAs <https://doi.org/10.1109/5.771073>
 
 ```
-- It does not say much about the schema agency.
-- does make sense to use owl:sameAs when the id is not returning owl/rdf? That is commonly done, but I am not sure we should recommend it.
+- option 2 does not say much about the schema agency.
+- does make sense to use owl:sameAs when the id is not returning owl/rdf?  I am not sure we should recommend it.
 
 
- # Definition and third parties examples with ADMS
+ # Further material 
+##Definition and third parties examples with ADMS
 
 In ADMS this is expressed using the `adms:Identifier` class with the following properties:
 
@@ -219,6 +222,6 @@ dap:doi-P366-2003SEPT
 ```
 
 
-# Example with https://schema.org/identifier
+## Example with https://schema.org/identifier
 ... To do ?!...
 
