@@ -31,7 +31,7 @@ An example in the catalogue where the dataset is first published
 ```
 <https://example.org/id> a dcat:Dataset;
         
-	dct:identifier "https://example.org/id"^xsd:anyUri
+	dct:identifier "https://example.org/id"^^xsd:anyURI
  ...
 
 .
@@ -41,7 +41,7 @@ An example in the catalogue which has harvested  the dataset
 ```
 <https://othercatalog.org/id> a dcat:Dataset;
         # dct:identifier shouldn't be changed by harvesters
-	dct:identifier "https://example.org/id"^xsd:anyUri
+	dct:identifier "https://example.org/id"^^xsd:anyURI
  ...
 
 .
@@ -106,7 +106,7 @@ Option 1: Using ADMS Identifies
 
 <https://example.org/sid> rdf:type adms:Identifier ; 
  skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
- # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set 
+ # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
  skos:notation  "10.1109/5.771073"^^dcat:doi  ;
 adms:schemeAgency "International DOI Foundation" .
 
