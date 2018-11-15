@@ -28,6 +28,7 @@ Compatibility with  Google  Schema identifier can be addressed proposing proper 
 We assume a dataset has a primary HTTP dereferenceable ID.
 
 An example in the catalogue where the dataset is first published
+
 Example 1: 
 ```
 <https://example.org/id> a dcat:Dataset;
