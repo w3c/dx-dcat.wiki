@@ -15,18 +15,38 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 - [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
 
 ## Proposal 1
-This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. Part of this solution is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates)  
+This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. 
 
+Part of this solution is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
+- Assign a stable identifier to the dataset in the catalogue where the dataset is first published. This should be the primary identifier of the dataset. Include this identifier as the value of dct:identifier.
+- In the case of duplicates, other locally minted identifiers or external identifiers, like Datacite, DOI, ELI etc., will be assigned to the dataset. As long as they are globally unique and stable, these identifiers should be included as values to adms:identifier.
+- Harvesting systems should not delete or change the value of adms:identifier and only use it to compare harvested metadata to detect duplicates.
+ 
 Compatibility with  Google  Schema identifier can be addressed proposing proper mappings.
  
 ### Representing the primary identifier for a dataset 
 We assume a dataset has a primary HTTP dereferenceable ID.
-Example
+
+An example in the catalogue where the dataset is first published
 ```
 <https://example.org/id> a dcat:Dataset;
-	...
+        
+	dct:identifier "https://example.org/id"^xsd:anyUri
+ ...
+
 .
 ```
+
+An example in the catalogue which has harvested  the dataset 
+```
+<https://othercatalog.org/id> a dcat:Dataset;
+        # dct:identifier shouldn't be changed by harvesters
+	dct:identifier "https://example.org/id"^xsd:anyUri
+ ...
+
+.
+```
+
 If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
 
 Example:
@@ -36,7 +56,7 @@ Example:
 ```
  'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
 
-***Question***: where/how the most common types for identifier scheme are defined? 
+***Questions***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
@@ -106,7 +126,7 @@ Option 2:  using owl:sameAs
 
  # Definition and third parties examples with ADMS
 
-In ADMS this is expressed using the  `adms:Identifier` class with the following properties:
+In ADMS this is expressed using the `adms:Identifier` class with the following properties:
 
 -   the identifier is represented as [skos:notation](https://www.w3.org/TR/vocab-adms/#skos_notation), **datatyped with the identifier scheme (including the version number if appropriate**);
 -  the agency that manages the identifier is set using
