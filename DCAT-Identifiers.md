@@ -25,11 +25,10 @@ Part of this proposal is inspired by the Recommendation available in [dcat ap gu
 Compatibility with  Google  Schema identifier can be addressed proposing proper mappings.
  
 ### Representing the primary identifier for a dataset 
-We assume a dataset has a primary HTTP dereferenceable ID.
+A stable primary identifier is set by using dct:identifier. 
 
-An example in the catalogue where the dataset is first published
+Example 1: An example of HTTP dereferenceable ID used  in the catalogue where the dataset is first published
 
-Example 1: 
 ```
 <https://example.org/id> a dcat:Dataset;
         
@@ -38,20 +37,22 @@ Example 1:
 
 .
 ```
-If it hasn't an HTTP dereferenceable ID, it must have at least have a proxy dereferenceable URI as in the following example
+If the dataset hasn't an HTTP dereferenceable ID, it must have at least have a proxy dereferenceable URI as in the following example
 
 Example 2:
 ```
 <https://example.org/proxyid> a dcat:Dataset;
 	dct:identifier  "id"^^type
 ```
- 'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
+ 'type' can be any [RDF recognized datatype IRIs](https://www.w3.org/TR/rdf11-concepts/#dfn-recognized-datatype-iris)  or it can also be custom [OWL datatype](https://www.w3.org/TR/owl2-syntax/#Datatype_Definitions) specified for indicating identifier scheme.
 
-***Questions 1***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
+***Questions 1***: where/how the most common types for identifier scheme (DOI, ISSN, ect) are defined? 
 
-An example in the catalogue which has harvested the dataset 
+***Question 2***: should we find a way to associate to the type a way to resolve the id?
 
-Example 3:
+
+
+Example 3: An example in the catalogue which has harvested the dataset 
 ```
 <https://othercatalog.org/id> a dcat:Dataset;
         # dct:identifier shouldn't be changed by harvesters
@@ -65,7 +66,7 @@ Example 3:
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
-Using ADMS Identifies 
+we specifiy secondary identifier by adms:identifier
 
 Example 4:
 ```
@@ -83,29 +84,30 @@ Example 4:
 	 dcterms:issued "2001-09-12"^^xsd:date . 
 ```
 
-**Some guidelines for the most common identifier schemas should be suggested in order to avoid unneccessarily fancy distinct representations for the same ids**.
+**Some guidelines for the most common identifier schemas should be suggested in order to avoid unneccessarily fancy distinct representations for the same ids.  Specific datatypes can be considered to foster harmonization.**.
 
-For example, checking real RDF fragments, DOIs are represented quite differently
+For example, checking real RDF fragments, DOIs are represented quite differently see examples below.
 
-Example 5:
+Example 5: from  [DCAT-AP-IT guidelines](https://docs.italia.it/italia/daf/linee-guida-cataloghi-dati-dcat-ap-it/it/stabile/identificativo-alternativo_esempi.html)
     
 ```
-<http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
-   a  adms:Identifier  ;
-   skos:notation  "doi:10.1109/5.771073"^^xsd:string  ;
-   adms:schemeAgency "International DOI Foundation" .
-.
+<hhttp://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
+     a               adms:Identifier ;
+     skos:notation   "doi:10.1109/5.771073";
+  
 ```
 or 
 
-Example 6:
+Example 6: From [csiro-dap-examples.ttl ](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/examples/csiro-dap-examples.ttl)
 ```
-<http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
-   a  adms:Identifier  ;
-   skos:notation  "10.1109/5.771073"^^dcat:doi  ;
-   adms:schemeAgency "International DOI Foundation" .
+dap:doi-P366-2003SEPT
+  rdf:type adms:Identifier ;
+  dct:creator <https://researchdata.ands.org.au/> ;
+  skos:notation "10.4225/08/598dc08d07bb7" ;
+  adms:schemeAgency "International DOI Foundation" ;
 .
 ```
+
 
 ### Representing  HTTP dereferenceable secondary identifier 
 Option 1: Using ADMS Identifies 
@@ -122,15 +124,13 @@ Option 1: Using ADMS Identifies
 
 ```
 
-Option 2:  using owl:sameAs
-
+when the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be consider 
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
 	owl:sameAs <https://doi.org/10.1109/5.771073>
 
 ```
-- option 2 does not say much about the schema agency.
 - does make sense to use owl:sameAs when the id is not returning owl/rdf?  I am not sure we should recommend it.
 
 
