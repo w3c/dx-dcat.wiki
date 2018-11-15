@@ -112,9 +112,9 @@ Option 1: Using ADMS Identifies
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
-	adms:identifier <https://example.org/doi>
+	adms:identifier <https://example.org/iddoi>
 
-<https://example.org/sid> rdf:type adms:Identifier ; 
+<https://example.org/iddoi> rdf:type adms:Identifier ; 
    skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
    # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
    skos:notation  "10.1109/5.771073"^^dcat:doi  ;
