@@ -5,8 +5,8 @@
 From the use case Use Case [5.11 Modeling identifiers and making them actionable [ID11]](https://www.w3.org/TR/dcat-ucr/#ID11)
 - effective use accross platform
 - actionable independently from the platforms
-  -  Identifier can be encode as HTTP URIs, which seems to be the most effective way of making them actionable
-  - otherwise "the type" can help, so that a common identifier type registry would ensure interoperability. 
+  - the dentifier can be encode as HTTP URIs, which seems to be the most effective way of making them actionable
+  - otherwise "the type" can help so that a common identifier type registry would ensure interoperability. 
  - Distinguishing primary and secondary identifiers
 
 ## Issues 
@@ -15,12 +15,12 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 - [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
 
 ## Proposal 1
-This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP.
+This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. Part of this solution is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates)  
 
-Compatibility with  Google  Schema identifier can be addressed proposing  proper mappings.
+Compatibility with  Google  Schema identifier can be addressed proposing proper mappings.
  
-### Representing primary identifier for a dataset 
-We assume a dataset have a primary HTTP deferenceable ID.
+### Representing the primary identifier for a dataset 
+We assume a dataset has a primary HTTP dereferenceable ID.
 Example
 ```
 <https://example.org/id> a dcat:Dataset;
@@ -36,7 +36,7 @@ Example:
 ```
  'type' can be any RDF dataType or it can also be further specified for indicating identifier scheme.
 
-***Question***: where/ how the most commont type for identifier scheme are defined? 
+***Question***: where/how the most common types for identifier scheme are defined? 
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
@@ -53,14 +53,14 @@ Example
 	 skos:notation "PA 1-060-815"^^ex:USCO ;
  # Human readable schema agency 
 	 adms:schemaAgency "US Copyright Office" ; 
- # machine readable schema agency
+ # machine readable schema agency 
 	 dct:creator <https://www.copyright.gov/>
 	 dcterms:issued "2001-09-12"^^xsd:date . 
 ```
 
 **Some guidelines for the most common identifier schemas should be suggested in order to avoid fancy distinct representations for the same ids**.
 
-For example, when representing doi    
+For example, when representing DOI    
 ```
 <http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
   a  adms:Identifier  ;
@@ -100,13 +100,13 @@ Option 2:  using owl:sameAs
 	owl:sameAs <https://doi.org/10.1109/5.771073>
 
 ```
-- It does not say much about the  schema agency.
-- does make sense to use owl:sameAs when the id is not returning owl/rdf? That is commonly done, but I am not sure we should recomend it.
+- It does not say much about the schema agency.
+- does make sense to use owl:sameAs when the id is not returning owl/rdf? That is commonly done, but I am not sure we should recommend it.
 
 
  # Definition and third parties examples with ADMS
 
-In ADMS this is expressed using the  `adms:Identifier`  class with the following properties:
+In ADMS this is expressed using the  `adms:Identifier` class with the following properties:
 
 -   the identifier is represented as [skos:notation](https://www.w3.org/TR/vocab-adms/#skos_notation), **datatyped with the identifier scheme (including the version number if appropriate**);
 -  the agency that manages the identifier is set using
@@ -198,10 +198,7 @@ dap:doi-P366-2003SEPT
 .
 ```
 
-## [DCAT-AP  guidelines] https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates
-
-
 
 # Example with https://schema.org/identifier
-
+... To do ?!...
 
