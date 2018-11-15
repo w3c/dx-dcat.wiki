@@ -5,7 +5,7 @@
 From the use case Use Case [5.11 Modeling identifiers and making them actionable [ID11]](https://www.w3.org/TR/dcat-ucr/#ID11)
 - effective use accross platform
 - actionable independently from the platforms
-  - the dentifier can be encoded as HTTP URIs, which seems to be the most effective way of making them actionable
+  - the identifier can be encoded as HTTP URIs, which seems to be the most effective way of making them actionable
   - otherwise "the type" can help so that a common identifier type registry would ensure interoperability. 
  - Distinguishing primary and secondary identifiers
 
@@ -15,7 +15,7 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 - [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
 
 ## Proposal 1
-This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. 
+This proposal relies on dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. 
 
 Part of this proposal is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
 - Assign a stable identifier to the dataset in the catalogue where the dataset is first published. This should be the primary identifier of the dataset. Include this identifier as the value of dct:identifier.
@@ -37,7 +37,7 @@ Example 1:
 
 .
 ```
-If  it doesn't, it must have at least have a proxy dereferenceable URI as in the following example
+If it hasn't an HTTP dereferenceable ID, it must have at least have a proxy dereferenceable URI as in the following example
 
 Example 2:
 ```
@@ -48,7 +48,7 @@ Example 2:
 
 ***Questions 1***: where/how the most common types for identifier scheme are defined? should we find a way to associate to the type a way to resolve the id?
 
-An example in the catalogue which has harvested  the dataset 
+An example in the catalogue which has harvested the dataset 
 
 Example 3:
 ```
