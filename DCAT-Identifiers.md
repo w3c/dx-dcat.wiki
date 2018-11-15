@@ -17,7 +17,7 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 ## Proposal 1
 This proposal  relies on  dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. 
 
-Part of this solution is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
+Part of this proposal is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
 - Assign a stable identifier to the dataset in the catalogue where the dataset is first published. This should be the primary identifier of the dataset. Include this identifier as the value of dct:identifier.
 - In the case of duplicates, other locally minted identifiers or external identifiers, like Datacite, DOI, ELI etc., will be assigned to the dataset. As long as they are globally unique and stable, these identifiers should be included as values to adms:identifier.
 - Harvesting systems should not delete or change the value of adms:identifier and only use it to compare harvested metadata to detect duplicates.
