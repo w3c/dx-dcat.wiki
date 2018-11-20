@@ -47,9 +47,14 @@ ex:DS987
     prov:agent <https://www.ala.org.au/> ;
     dcat:hadRole <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>
   ] ;
+  prov:qualifiedAttribution [
+    a prov:Attribution ;
+    prov:agent <https://www.education.gov.au/> ;
+    dcat:hadRole <http://registry.it.csiro.au/def/isotc211/CI_RoleCode/_funder>
+  ] ;
 .    
 ```
-In this example the value of `dcat:hadRole` is taken from the [INSPIRE list of responsible party roles](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole)
+In this example the values of `dcat:hadRole` are taken from the [INSPIRE list of responsible party roles](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) and the [ISO 19115 CI_RoleCodes](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
 
 Some **controlled vocabularies of agent roles** are available, including
 
