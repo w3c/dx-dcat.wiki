@@ -50,7 +50,7 @@ ex:DS987
   prov:qualifiedAttribution [
     a prov:Attribution ;
     prov:agent <https://www.education.gov.au/> ;
-    dcat:hadRole <http://registry.it.csiro.au/def/isotc211/CI_RoleCode/_funder>
+    dcat:hadRole <http://registry.it.csiro.au/def/isotc211/CI_RoleCode/funder>
   ] ;
 .    
 ```
