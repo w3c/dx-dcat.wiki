@@ -50,11 +50,11 @@ ex:DS987
   prov:qualifiedAttribution [
     a prov:Attribution ;
     prov:agent <https://www.education.gov.au/> ;
-    dcat:hadRole <http://registry.it.csiro.au/def/isotc211/CI_RoleCode/funder>
+    dcat:hadRole <http://id.loc.gov/vocabulary/relators/fnd>
   ] ;
 .    
 ```
-In this example the values of `dcat:hadRole` are taken from the [INSPIRE list of responsible party roles](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) and the [ISO 19115 CI_RoleCodes](http://registry.it.csiro.au/def/isotc211/CI_RoleCode)
+In this example the values of `dcat:hadRole` are taken from the [INSPIRE list of responsible party roles](https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole) and the [MARC Relators](http://id.loc.gov/vocabulary/relators)
 
 Some **controlled vocabularies of agent roles** are available, including
 
