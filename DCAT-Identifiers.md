@@ -21,6 +21,7 @@ Part of this proposal is inspired by the Recommendation available in [dcat ap gu
 - Assign a stable identifier to the dataset in the catalogue where the dataset is first published. This should be the primary identifier of the dataset. Include this identifier as the value of dct:identifier.
 - In the case of duplicates, other locally minted identifiers or external identifiers, like Datacite, DOI, ELI etc., will be assigned to the dataset. As long as they are globally unique and stable, these identifiers should be included as values to adms:identifier.
 - Harvesting systems should not delete or change the value of adms:identifier and only use it to compare harvested metadata to detect duplicates.
+
  
 Compatibility with Google Schema identifier can be addressed proposing proper mappings.
  
@@ -30,11 +31,9 @@ A stable primary identifier is set by using dct:identifier.
 Example 1: An example of HTTP dereferenceable ID used  in the catalogue where the dataset is first published
 
 ```
-<https://example.org/id> a dcat:Dataset;
-        
+<https://example.org/id> a dcat:Dataset;      
 	dct:identifier "https://example.org/id"^^xsd:anyURI
  ...
-
 .
 ```
 If the dataset hasn't an HTTP dereferenceable ID, it must have at least have a proxy dereferenceable URI as in the following example
@@ -46,9 +45,9 @@ Example 2:
 ```
  'type' can be any [RDF recognized datatype IRIs](https://www.w3.org/TR/rdf11-concepts/#dfn-recognized-datatype-iris)  or it can also be custom [OWL datatype](https://www.w3.org/TR/owl2-syntax/#Datatype_Definitions) specified for indicating identifier scheme.
 
-***Questions 1***: where/how the most common types for identifier scheme (DOI, ISSN, ect) are defined? 
+***Questions 1***: where/how the most common types for identifier scheme (DOI, ISSN, ect) are defined? Is there any existing list or xsd types we might refer to? or should we define them from scratch? 
 
-***Question 2***: should we find a way to associate to the type a way to resolve the id?
+***Question 2***: should we find a way to associate to the type a way to resolve the id? 
 
 
 
@@ -58,11 +57,8 @@ Example 3: An example in the catalogue that has harvested the dataset
         # dct:identifier shouldn't be changed by harvesters
 	dct:identifier "https://example.org/id"^^xsd:anyURI
  ...
-
 .
 ```
-
-
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
@@ -113,6 +109,8 @@ dap:doi-P366-2003SEPT
 
 ### Representing  HTTP dereferenceable secondary identifier 
 Option 1: Using ADMS Identifies 
+
+Example 7:
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
@@ -123,9 +121,18 @@ Option 1: Using ADMS Identifies
    skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
    # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
    skos:notation  "10.1109/5.771073"^^dcat:doi  ;
-   adms:schemeAgency "International DOI Foundation" .
+   # the authority/agency defining the identifier scheme
+   adms:schemeAgency "International DOI Foundation" ;
+   # the authority responsible for assigning and maintaining identifiers using that scheme 
+   dct:creator  ex:IEEEXeplore .
+ 
+ex:IEEEXeplore a dct:Agent;
+    rdfs:label "IEEE Xplore Digital Library";
+    foaf:homepage <https://ieeexplore.ieee.org/> .
 
 ```
+we use adms:schemeAgency and  dct:creator to distingush between the authority that defined the identifier scheme (DOI foundation), and the authority responsible for assigning and maintaining identifiers using that scheme (IEEE) (see [Stephen Richard's suggestion](https://github.com/w3c/dxwg/issues/53#issuecomment-439096413))
+
 
 when the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be consider 
 ```
@@ -148,7 +155,7 @@ In ADMS this is expressed using the `adms:Identifier` class with the following p
 	-   [adms:schemaAgency](https://www.w3.org/TR/vocab-adms/#adms_schemaAgency) to provide the name of the agency as a literal;
 -   date on which the identifier was issued is represented with further properties such as  [dcterms:issued](https://www.w3.org/TR/vocab-adms/#dcterms_issued)  .
 
-An important point to note is that properties of  `adms:Identifier`  are properties of the Identifier, not the resource that it identifies or the agency that issued it.
+An important point to note is that properties of `adms:Identifier` are properties of the Identifier, not the resource that it identifies or the agency that issued it.
 
 ### Example from [Phil Archer,  Marios Meimaris,  Agisilaos Papantoniou, Registered Organization Vocabulary, W3C Working Group Note 01 August 2013](https://www.w3.org/TR/vocab-regorg/)  
  ```
