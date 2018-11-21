@@ -15,14 +15,14 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 - [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
 
 ## Proposal 1
-This proposal relies on dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT AP. 
+This proposal relies on dct:identifier and adms:identifier as the former is included in DCAT 1, and the latter is already included in different DCAT APs. 
 
 Part of this proposal is inspired by the Recommendation available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
 - Assign a stable identifier to the dataset in the catalogue where the dataset is first published. This should be the primary identifier of the dataset. Include this identifier as the value of dct:identifier.
 - In the case of duplicates, other locally minted identifiers or external identifiers, like Datacite, DOI, ELI etc., will be assigned to the dataset. As long as they are globally unique and stable, these identifiers should be included as values to adms:identifier.
 - Harvesting systems should not delete or change the value of adms:identifier and only use it to compare harvested metadata to detect duplicates.
  
-Compatibility with  Google  Schema identifier can be addressed proposing proper mappings.
+Compatibility with Google Schema identifier can be addressed proposing proper mappings.
  
 ### Representing the primary identifier for a dataset 
 A stable primary identifier is set by using dct:identifier. 
@@ -52,7 +52,7 @@ Example 2:
 
 
 
-Example 3: An example in the catalogue which has harvested the dataset 
+Example 3: An example in the catalogue that has harvested the dataset 
 ```
 <https://othercatalog.org/id> a dcat:Dataset;
         # dct:identifier shouldn't be changed by harvesters
@@ -84,7 +84,7 @@ Example 4:
 	 dcterms:issued "2001-09-12"^^xsd:date . 
 ```
 
-**Some guidelines for the most common identifier schemas should be suggested in order to avoid unneccessarily fancy distinct representations for the same ids.  Specific datatypes can be considered to foster harmonization.**.
+**Some guidelines for the most common identifier schemas should be suggested in order to avoid unnecessarily fancy distinct representations for the same ids.  Specific datatypes can be considered to foster harmonization.**.
 
 For example, checking real RDF fragments, DOIs are represented quite differently see examples below.
 
@@ -114,13 +114,14 @@ Option 1: Using ADMS Identifies
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
+        # Secondary ID
 	adms:identifier <https://example.org/iddoi>
 
 <https://example.org/iddoi> rdf:type adms:Identifier ; 
    skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
    # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
    skos:notation  "10.1109/5.771073"^^dcat:doi  ;
- adms:schemeAgency "International DOI Foundation" .
+   adms:schemeAgency "International DOI Foundation" .
 
 ```
 
@@ -134,7 +135,7 @@ when the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be 
 - does make sense to use owl:sameAs when the id is not returning owl/rdf?  I am not sure we should recommend it.
 
 
- # Further material 
+# Further material 
 ## Definition and third parties examples with ADMS
 
 In ADMS this is expressed using the `adms:Identifier` class with the following properties:
