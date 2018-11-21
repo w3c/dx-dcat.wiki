@@ -3,7 +3,7 @@
 
 ## Requirements 
 From the use case Use Case [5.11 Modeling identifiers and making them actionable [ID11]](https://www.w3.org/TR/dcat-ucr/#ID11)
-- effective use accross platform
+- effective use across platform
 - actionable independently from the platforms
   - the identifier can be encoded as HTTP URIs, which seems to be the most effective way of making them actionable
   - otherwise "the type" can help so that a common identifier type registry would ensure interoperability. 
@@ -66,7 +66,7 @@ Example 3: An example in the catalogue that has harvested the dataset
 
 ### Representing secondary not HTTP dereferenceable identifier 
 
-we specifiy secondary identifier by adms:identifier
+we specify secondary identifier by adms:identifier
 
 Example 4:
 ```
@@ -91,14 +91,16 @@ For example, checking real RDF fragments, DOIs are represented quite differently
 Example 5: from  [DCAT-AP-IT guidelines](https://docs.italia.it/italia/daf/linee-guida-cataloghi-dati-dcat-ap-it/it/stabile/identificativo-alternativo_esempi.html)
     
 ```
-<hhttp://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
+<http://dati.gov.it/resource/AltroIdentificativo/altroidentificativoDataset1>
      a               adms:Identifier ;
      skos:notation   "doi:10.1109/5.771073";
+     ...
+ .
   
 ```
 or 
 
-Example 6: From [csiro-dap-examples.ttl ](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/examples/csiro-dap-examples.ttl)
+Example 6: from [csiro-dap-examples.ttl ](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/examples/csiro-dap-examples.ttl)
 ```
 dap:doi-P366-2003SEPT
   rdf:type adms:Identifier ;
