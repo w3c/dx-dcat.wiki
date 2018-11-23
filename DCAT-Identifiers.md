@@ -121,11 +121,17 @@ Example 7:
    skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
    # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
    skos:notation  "10.1109/5.771073"^^dcat:doi  ;
-   # the authority/agency defining the identifier scheme
+   # the authority/agency defining the identifier scheme, used if the agency has no URI
    adms:schemeAgency "International DOI Foundation" ;
    # the authority responsible for assigning and maintaining identifiers using that scheme 
-   dct:creator  ex:IEEEXeplore .
- 
+   dct:creator  ex:InternationalDOIFundation;
+   # not clear if XXX:XXXXXX will be dct:publisher or  dcat:idMantainer/dcat:IdAuthority
+   XXX:XXXXXX ex:IEEEXeplore.
+
+ex:InternationalDOIFundation a dct:Agent;
+    rdfs:label "International DOI Foundation";
+    foaf:homepage <https://www.doi.org/> .
+
 ex:IEEEXeplore a dct:Agent;
     rdfs:label "IEEE Xplore Digital Library";
     foaf:homepage <https://ieeexplore.ieee.org/> .
