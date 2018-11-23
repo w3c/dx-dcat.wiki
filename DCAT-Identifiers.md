@@ -45,7 +45,7 @@ Example 2:
 ```
  'type' can be any [RDF recognized datatype IRIs](https://www.w3.org/TR/rdf11-concepts/#dfn-recognized-datatype-iris)  or it can also be custom [OWL datatype](https://www.w3.org/TR/owl2-syntax/#Datatype_Definitions) specified for indicating identifier scheme.
 
-***Questions 1***: where/how the most common types for identifier scheme (DOI, ISSN, ect) are defined? Is there any existing list or xsd types we might refer to? or should we define them from scratch? 
+ Common types for identifier scheme (DOI, ISSN, ect) are defined in  [DataCite schema](https://schema.datacite.org/meta/kernel-4.1/include/datacite-relatedIdentifierType-v4.xsd) and [FAIRsharing Registry](https://fairsharing.org/standards/?q=&selected_facets=type_exact:identifier%20schema). 
 
 ***Question 2***: should we find a way to associate to the type a way to resolve the id? 
 
