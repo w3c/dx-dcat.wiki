@@ -70,7 +70,14 @@ Some **controlled vocabularies of agent roles** are available, including
 
 Generic relationships between datasets can be encoded using `dct:relation` (see [Property: resource relation](https://w3c.github.io/dxwg/dcat/#Property:resource_relation)). 
 
-Standard specializations (sub-properties) of `dct:relation` available from [Dublin Core](http://www.dublincore.org/documents/dcmi-terms/#section-2) are: `dct:hasPart` (and its DCAT sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`. Entity-entity relations available from [PROV-O](https://www.w3.org/TR/prov-o/#prov-o-at-a-glance) are: `prov:wasInfluencedBy`, `prov:wasDerivedFrom`, `prov:hadRevision`, `prov:alternateOf`, `prov:wasQuotedFrom`, `prov:hadPrimarySource`, `prov:specializationOf`, `prov:hadMember`. The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) has two properties related to specific sub-setting arrangements:  `qb:slice` for lower dimensional subsets; `qb:observation` for a single item from a dataset . 
+Standard specializations (sub-properties) of `dct:relation` are available from [Dublin Core](http://www.dublincore.org/documents/dcmi-terms/#section-2) [PROV-O](https://www.w3.org/TR/prov-o/#prov-o-at-a-glance). The [W3C Data cube vocabulary](https://www.w3.org/TR/vocab-data-cube/) also has two properties related to specific sub-setting arrangements:  `qb:slice` for lower dimensional subsets; `qb:observation` for a single item from a dataset . 
+
+<!--
+`dct:hasPart` (and its DCAT sub-properties `dcat:distribution`, `dcat:service`, `dcat:catalog` ), `dct:isPartOf`, `dct:conformsTo`, `dct:isFormatOf`, `dct:hasFormat`, `dct:isVersionOf`, `dct:hasVersion`, `dct:replaces`, `dct:isReplacedBy`, `dct:references`, `dct:isReferencedBy`, `dct:requires`, `dct:isRequiredBy`
+-->
+<!-- 
+`prov:wasInfluencedBy`, `prov:wasDerivedFrom`, `prov:hadRevision`, `prov:alternateOf`, `prov:wasQuotedFrom`, `prov:hadPrimarySource`, `prov:specializationOf`, `prov:hadMember`
+-->
 
 ![dct:relation sub-properties](https://raw.githubusercontent.com/w3c/dxwg/gh-pages/dcat/images/relation-sub-properties.png)
 
