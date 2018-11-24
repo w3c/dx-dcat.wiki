@@ -123,24 +123,18 @@ Example 7:
    skos:notation  "10.1109/5.771073"^^dcat:doi  ;
    # the authority/agency defining the identifier scheme, used if the agency has no URI
    adms:schemeAgency "International DOI Foundation" ;
-   # the authority responsible for assigning and maintaining identifiers using that scheme 
-   dct:creator  ex:InternationalDOIFundation;
-   # not clear if XXX:XXXXXX will be dct:publisher or  dcat:idMantainer/dcat:IdAuthority
-   XXX:XXXXXX ex:IEEEXeplore.
+   # the authority/agency defining the identifier scheme, used if the agency has URI
+   dct:creator  ex:InternationalDOIFundation.
 
 ex:InternationalDOIFundation a dct:Agent;
     rdfs:label "International DOI Foundation";
     foaf:homepage <https://www.doi.org/> .
 
-ex:IEEEXeplore a dct:Agent;
-    rdfs:label "IEEE Xplore Digital Library";
-    foaf:homepage <https://ieeexplore.ieee.org/> .
-
 ```
-we use adms:schemeAgency and  dct:creator to distingush between the authority that defined the identifier scheme (DOI foundation), and the authority responsible for assigning and maintaining identifiers using that scheme (IEEE) (see [Stephen Richard's suggestion](https://github.com/w3c/dxwg/issues/53#issuecomment-439096413))
+DCAT uses adms:schemeAgency and dct:creator to represent the authority that defines the identifier scheme (e.g., DOI foundation in the example), adms:schemeAgency is used when the authority has no URI associated. DCAT does not represent the authority responsible for assigning and maintaining identifiers using that scheme (e.g., IEEE ) as naming the registrant goes against the philosophy of DOI  where the sub-spaces are abstracted from the organisation that registers them, with the advantage that DOIs don't change when the organisation changes or the responsibility for that sub-space is handed over to someone else. 
 
 
-when the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be consider 
+When the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be consider 
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
