@@ -13,8 +13,8 @@ For those who are not familiar with DQV, the DQV can relate any items with diffe
 Each type of quality statement can be related to one or more quality dimensions, namely, quality characteristics relevant to the consumer. The practice to see the quality as a multi-dimensional space is consolidated in the field of quality management, it is a sort of pattern which helps in splitting the quality management into addressable chunks.
 DQV does not define a normative list of quality dimensions. Starting from use cases included in the [DWBP Use Cases & Requirements document](http://www.w3.org/TR/2015/NOTE-dwbp-ucr-20150224/), DQV offers the quality dimensions proposed in [ISO 25012](http://iso25000.com/index.php/en/iso-25000-standards/iso-250123) and [Zaveri et al.](https://content.iospress.com/articles/semantic-web/sw175) as two possible starting points. It also provides an [RDF representation](https://www.w3.org/2016/05/ldqd) for the quality dimensions and categories defined in the latter. Ultimately, implementers will need to choose themselves the collection of quality dimensions that best fits their needs.
  
- # Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57))  
-## The group selected  the proposal 1 as arranged in the DCAT document,  see Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)
+# Providing a hook for **quality** information (issue [#57](https://github.com/w3c/dxwg/issues/57))  
+## The group selected  the proposal 1 as arranged in the DCAT document, see Section [Providing quality information](https://w3c.github.io/dxwg/dcat/#quality-example1)
 
 ### Proposal 1: To reuse DQV  for describing the quality-related information of DCAT Datasets and Distributions.
 
