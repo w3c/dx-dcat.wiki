@@ -22,7 +22,6 @@ Part of this proposal is inspired by the Recommendation available in [dcat ap gu
 - In the case of duplicates, other locally minted identifiers or external identifiers, like Datacite, DOI, ELI etc., will be assigned to the dataset. As long as they are globally unique and stable, these identifiers should be included as values to adms:identifier.
 - Harvesting systems should not delete or change the value of adms:identifier and only use it to compare harvested metadata to detect duplicates.
 
- 
 Compatibility with Google Schema identifier can be addressed proposing proper mappings.
  
 ### Representing the primary identifier for a dataset 
@@ -36,7 +35,7 @@ Example 1: An example of HTTP dereferenceable ID used  in the catalogue where th
  ...
 .
 ```
-If the dataset hasn't an HTTP dereferenceable ID, it must have at least have a proxy dereferenceable URI as in the following example
+If the dataset hasn't an HTTP dereferenceable ID, it must have at least a proxy dereferenceable URI as in the following example
 
 Example 2:
 ```
@@ -45,11 +44,18 @@ Example 2:
 ```
  'type' can be any [RDF recognized datatype IRIs](https://www.w3.org/TR/rdf11-concepts/#dfn-recognized-datatype-iris)  or it can also be custom [OWL datatype](https://www.w3.org/TR/owl2-syntax/#Datatype_Definitions) specified for indicating identifier scheme.
 
- Common types for identifier scheme (DOI, ISSN, ect) are defined in  [DataCite schema](https://schema.datacite.org/meta/kernel-4.1/include/datacite-relatedIdentifierType-v4.xsd) and [FAIRsharing Registry](https://fairsharing.org/standards/?q=&selected_facets=type_exact:identifier%20schema). 
+If a registered URI type is used ([following RFC-3986](https://tools.ietf.org/html/rfc3986#section-3.1)), the identifier scheme is part of the URI; thus indicating a separate identifier scheme in 'type' is redundant. For example,  DOI is registered as a namespace in the ['info' URI scheme](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml) ([see faq #11](https://www.doi.org/faq.html)), so it would appear that to formally encode a DOI as an rfc 3986 URI, see below. 
 
-***Question 2***: should we find a way to associate to the type a way to resolve the id? 
+Example 2.1:
+```
+<https://example.org/proxyid> a dcat:Dataset;
+	dct:identifier  "info:doi/10.1109/5.771073"^^xsd:anyURI
+```
 
+Otherwise common types for identifier scheme (arXiv, ect) are defined in  [DataCite schema](https://schema.datacite.org/meta/kernel-4.1/include/datacite-relatedIdentifierType-v4.xsd) and [FAIRsharing Registry](https://fairsharing.org/standards/?q=&selected_facets=type_exact:identifier%20schema). 
+ 
 
+***Question 2***: should we find a way to associate to the type a way to resolve the id?  
 
 Example 3: An example in the catalogue that has harvested the dataset 
 ```
@@ -60,9 +66,9 @@ Example 3: An example in the catalogue that has harvested the dataset
 .
 ```
 
-### Representing secondary not HTTP dereferenceable identifier 
+### Representing a secondary (not HTTP dereferenceable) identifier 
 
-we specify secondary identifier by adms:identifier
+DCAT specifies secondary identifiers by adms:identifier
 
 Example 4:
 ```
@@ -120,7 +126,7 @@ Example 7:
 <https://example.org/iddoi> rdf:type adms:Identifier ; 
    skos:notation "https://doi.org/10.1109/5.771073"^^xsd:anyURI; 
    # reading https://www.w3.org/TR/skos-reference/#notations more than one skos:notation can be set, 
-   skos:notation  "10.1109/5.771073"^^dcat:doi  ;
+   skos:notation "info:doi/10.1109/5.771073"^^xsd:anyURI  ;
    # the authority/agency defining the identifier scheme, used if the agency has no URI
    adms:schemeAgency "International DOI Foundation" ;
    # the authority/agency defining the identifier scheme, used if the agency has URI
@@ -134,7 +140,7 @@ ex:InternationalDOIFundation a dct:Agent;
 DCAT uses adms:schemeAgency and dct:creator to represent the authority that defines the identifier scheme (e.g., DOI foundation in the example), adms:schemeAgency is used when the authority has no URI associated. DCAT does not represent the authority responsible for assigning and maintaining identifiers using that scheme (e.g., IEEE ) as naming the registrant goes against the philosophy of DOI  where the sub-spaces are abstracted from the organisation that registers them, with the advantage that DOIs don't change when the organisation changes or the responsibility for that sub-space is handed over to someone else. 
 
 
-When the HTTP  dereferenceable ID  returns rdf/owl, the use owl:sameAs might be consider 
+When the HTTP dereferenceable ID returns rdf/owl, the use owl:sameAs might be consider 
 ```
 <https://example.org/id> a dcat:Dataset;
 	...
