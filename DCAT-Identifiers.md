@@ -15,7 +15,7 @@ From the use case Use Case [5.11 Modeling identifiers and making them actionable
 - [Identifier type [RIDT]](https://github.com/w3c/dxwg/issues/68)
 - [Primary and alternative identifier [RIDALT]](https://github.com/w3c/dxwg/issues/67)
 
-##  Proposal 2 (revises proposal 1) 
+##  Proposal 2 (It revises and reassembles proposal 1) 
 DCAT dataset should rely on HTTP URIs, which is an effective way of making identifiers actionable.
  
 Primary and secondary identifiers can be specified following the indications available in [dcat ap guidelines](https://joinup.ec.europa.eu/release/dcat-ap-how-manage-duplicates), which recommends
