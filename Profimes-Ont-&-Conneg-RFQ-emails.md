@@ -4,7 +4,7 @@ Dear XX,
 
 The W3C's Dataset eXchange Working Group (DXWG) [1] has published a First Public Working Draft of The Profiles Ontology [2]. The Profiles Ontology is an RDF vocabulary to describe profiles of (one or more) standards for information resources.
 
-The DWX was originally charged with proving a Guidance document about profile creation and another about negotiating for information over the Internet, based on profiles. This Ontology was not an anticipated output of the DXWG but has been created to allow for formal -semantic - descriptions of the components of profiles and for relations between profiles and standards as opposed to best practice profile construction which the Guidance document will contain. A more complete description of the ontology is given below.
+The DXWG is chartered to provide a guidance document on publishing application profiles of vocabularies and a recommendation for content negotiation by application profile. This ontology was not an anticipated output of the DXWG but has been created to allow for formal semantic descriptions of the components of profiles and for relations between profiles and standards. A more complete description of the ontology is given below.
 
 We would greatly appreciate your feedback on this ontology. In reviewing the draft, it might be helpful for you to keep in mind the "Use Cases and Requirements" document that we are working to [3]. We would find it most helpful to get feedback on the following lines:
 
