@@ -34,11 +34,9 @@ The Profiles Ontology (PROF) is a small RDF vocabulary to describe profiles of (
 
 Dear XX,
 
-The W3C's Dataset eXchange Working Group (DXWG) [1] has published a First Public Working Draft of Content Negotiation by Profile [2]. This document describes how Internet clients may negotiate for content provided by servers according to profiles and is an extension to the Internet Engineering Taskforce, Internet Draft submission "Negotiating Profiles in HTTP" [3]. A more complete description of the document is below.
+The W3C's Dataset eXchange Working Group (DXWG) [1] is chartered to provide a guidance document on publishing application profiles of vocabularies and a recommendation for content negotiation by application profile. The WG has published a First Public Working Draft of the latter, titled Content Negotiation by Profile [2]. That document describes how Internet clients may negotiate for content provided by servers according to profiles. Note that it is an extension to the Internet Engineering Taskforce Internet Draft submission "Negotiating Profiles in HTTP" [3]. A more complete description of the document is below.
 
-The DWX was originally charged with proving a Guidance document about profile creation and another about negotiating for information over the Internet, based on profiles. In addition, the DXWG is producing an ontology for describing profiles [4].
-
-We would greatly appreciate your feedback on this document. In reviewing the draft, it might be helpful for you to keep in mind the "Use Cases and Requirements" document that we are working to [5]. We would find it most helpful to get feedback on the following lines:
+We would greatly appreciate your feedback on this document. In reviewing the draft, it might be helpful for you to keep in mind the "Use Cases and Requirements" document that we are working to [4]. We would find it most helpful to get feedback on the following lines:
 
 1. Do you agree with the publication's overall intention to extend the ways profile negotiation may occur beyond just HTTP, as that is covered in [3]?
 2. Are there any areas where we could improve what we have done? [please illustrate]
@@ -56,8 +54,7 @@ Nicholas, Lars & Rob (on behalf of the W3C DXWG)
 [1] https://www.w3.org/2017/dxwg/charter
 [2] https://www.w3.org/TR/2018/WD-dx-prof-conneg-20181211/
 [3] https://profilenegotiation.github.io/I-D-Accept--Schema/I-D-accept-schema
-[4] https://www.w3.org/TR/2018/WD-dx-prof-20181211/
-[5] https://www.w3.org/TR/dcat-ucr/
+[4] https://www.w3.org/TR/dcat-ucr/
 
 Content Negotiation by Profile - description
 --------------------------------------------
