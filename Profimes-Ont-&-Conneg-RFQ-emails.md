@@ -40,8 +40,7 @@ We would greatly appreciate your feedback on this document. In reviewing the dra
 
 1. Do you agree with the publication's overall intention to extend the ways profile negotiation may occur beyond just HTTP, as that is covered in [3]?
 2. Are there any areas where we could improve what we have done? [please illustrate]
-3. Are there any areas where you think the proposal/modelling is wrong or could lead us into describing profiles that are unhelpful? [please give examples and reasons]
-4. Are there other use cases for formal profile descriptions that we have not considered? [please illustrate]
+3. Are there any areas where you think the proposal/approach is wrong or could lead us into describing interactions that are unhelpful? [please give examples and reasons]
 
 Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance.
 
@@ -58,4 +57,4 @@ Nicholas, Lars & Rob (on behalf of the W3C DXWG)
 
 Content Negotiation by Profile - description
 --------------------------------------------
-This document describes how Internet clients may negotiate for content provided by servers according to profiles. This is distinct from negotiating by Media Type or Language: the profile is expected to specify the content of information returned, which may be a subset of the information the responding server has about the requested resource, and may be structured in a specific way to meet interoperability requirements of a community of practice. 
+This document describes how Internet clients may negotiate for content provided by servers according to profiles. This is distinct from negotiating by Media Type or Language: the profile is expected to specify the structure of the content of information returned, e. g. which RDF vocabularies or which XML elements are used. This may be a subset of the information the responding server has about the requested resource, and may be structured in a specific way to meet interoperability requirements of a community of practice. 
