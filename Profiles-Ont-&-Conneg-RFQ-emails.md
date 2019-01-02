@@ -21,9 +21,9 @@ Thank you,
 
 Nicholas (on behalf of the W3C DXWG)
 
-[1] https://www.w3.org/2017/dxwg/charter
-[2] https://www.w3.org/TR/2018/WD-dx-prof-20181218/
-[3] https://www.w3.org/TR/dcat-ucr/
+[1] https://www.w3.org/2017/dxwg/charter  
+[2] https://www.w3.org/TR/2018/WD-dx-prof-20181218/  
+[3] https://www.w3.org/TR/dcat-ucr/  
 
 The Profiles Ontology - description
 -----------------------------------
@@ -50,10 +50,10 @@ Thank you,
 
 Nicholas, Lars & Rob (on behalf of the W3C DXWG)
 
-[1] https://www.w3.org/2017/dxwg/charter
-[2] https://www.w3.org/TR/2018/WD-dx-prof-conneg-20181218/
-[3] https://profilenegotiation.github.io/I-D-Accept--Schema/I-D-accept-schema
-[4] https://www.w3.org/TR/dcat-ucr/
+[1] https://www.w3.org/2017/dxwg/charter  
+[2] https://www.w3.org/TR/2018/WD-dx-prof-conneg-20181218/  
+[3] https://profilenegotiation.github.io/I-D-Accept--Schema/I-D-accept-schema  
+[4] https://www.w3.org/TR/dcat-ucr/  
 
 Content Negotiation by Profile - description
 --------------------------------------------
