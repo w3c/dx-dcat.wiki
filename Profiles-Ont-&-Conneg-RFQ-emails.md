@@ -15,7 +15,7 @@ We would greatly appreciate your feedback on this ontology. In reviewing the dra
 
 Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that those can inform our next working draft.
 
-Please send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-description') or through email at public-dxwg-comments@w3.org<mailto:public-dxwg-comments@w3.org>. 
+Please send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-description') or through email at public-dxwg-comments@w3.org. 
 
 Thank you,
 
@@ -44,7 +44,7 @@ We would greatly appreciate your feedback on this document. In reviewing the dra
 
 Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that those can inform our next working draft.
 
-Please, send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-negotiation') or through email at public-dxwg-comments@w3.org<mailto:public-dxwg-comments@w3.org>.
+Please, send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-negotiation') or through email at public-dxwg-comments@w3.org.
 
 Thank you,
 
