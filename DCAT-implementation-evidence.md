@@ -2,11 +2,11 @@ Evidence of implementation of elements added to DCAT in 2019 revision
 
 | New element | implementation |
 | -- | -- |
-| `dct:conformsTo` |   |
-| `dct:creator` |   |
-| `dct:hasPart` |   |
-| `dct:relation` |   |
-| `dct:type` |   |
+| `dct:conformsTo` | DCAT-AP, GeoDCAT-AP, [DataCite+DCAT-AP](https://ec-jrc.github.io/datacite-to-dcat-ap/)  |
+| `dct:creator` | GeoDCAT-AP, [DataCite+DCAT-AP](https://ec-jrc.github.io/datacite-to-dcat-ap/)  |
+| `dct:hasPart` | GeoDCAT-AP  |
+| `dct:relation` |  GeoDCAT-AP, [DataCite+DCAT-AP](https://ec-jrc.github.io/datacite-to-dcat-ap/) |
+| `dct:type` | GeoDCAT-AP, [DataCite+DCAT-AP](https://ec-jrc.github.io/datacite-to-dcat-ap/)  |
 | `dcat:Resource` | _abstract superclass_ - not implemented directly |
 | `dcat:DataService` |   |
 | `dcat:DataDistributionService` |  [1] |
@@ -19,7 +19,7 @@ Evidence of implementation of elements added to DCAT in 2019 revision
 | `dcat:qualifiedRelation` |   |
 | `dcat:hadRole` |   |
 | `prov:qualifiedAttribution` |   |
-| `prov:wasGeneratedBy` |   |
+| `prov:wasGeneratedBy` | GeoDCAT-AP, DataCite+DCAT-AP  |
 
 [1] Three similar implementations where the classes are used to indicate that Linked Data API and SPARQL delivery of a `dcat:Dataset` are `dcat:DataDistributionService` instances:  
 http://linked.data.gov.au/dataset/gnaf.ttl,  
