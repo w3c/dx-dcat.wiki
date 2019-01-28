@@ -13,9 +13,9 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:modified |  ||
 | dcat:accessURL |  ||
 | adms:supportedSchema |  ||
-| **ASSET** | **VOCABULARY**|**BASE SPECIFICATION**, **PROFILE** |
+| **ASSET** | **VOCABULARY**| **PROFILE** |
 | dct:title |  ||
-| dct:description | | dct.description |
+| dct:description | ||
 | skos:altLabel |  ||
 | dct:issued |  ||
 | dct:modified |  ||
@@ -31,7 +31,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:prev |  ||
 | adms:last |  ||
 | adms:next |  ||
-| dct:relation | | dct:relation |
+| dct:relation | ||
 | adms:status |  ||
 | adms:interoperabilityLevel |  ||
 | dct:type |  ||
@@ -45,13 +45,9 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:spatial |  ||
 | dcat:theme |  ||
 |  | ~ voaf:usedBy   | prof:hasProfile |
-|  | ~ voaf:reliesOn | prof:profileOf  |
-| |voaf:metadataVoc|?|
-| |voaf:extends|?|
-| |voaf:specializes|?|
-| |voaf:generalizes|?|
-| |voaf:hasEquivalencesWith|?|
-| |voaf:hasDisjunctionsWith|?|
+|  | ~ voaf:reliesOn | prof:isProfileOf  |
+| | |?|
+| | |?|
 | | |?|
 | | |?|
 | | |?|
@@ -59,7 +55,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:issued |  ||
 | dct:modified |  ||
 | dct:title |  ||
-| dct:description | |dct:description |
+| dct:description | ||
 | dcat:accessURL | |prof:hasArtifact |
 | dcat:downloadURL ||  |
 | dct:publisher |  ||
