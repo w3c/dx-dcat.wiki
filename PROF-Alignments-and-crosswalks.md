@@ -65,3 +65,12 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:status |  ||
 | adms:representationTechnique || ~ dct:conformsTo |
 | | | prof:resourceRole |
+
+
+Classes in **bold**
+## PROF -> [DCAT (rev)](https://www.w3.org/TR/vocab-dcat-2/)
+| PROF | DCAT (rev) |
+|---------|---------------------|----------------------------------------------------|
+| **Profile** |**Dataset** (rdfs:subClassOf, via **adms:Asset**)|
+| **Resource Descriptor** |**Distribution** (rdfs:subClassOf, via **adms:AssetDistribution**)|
+| **Resource Role** ||
