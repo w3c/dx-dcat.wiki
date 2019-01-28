@@ -5,7 +5,7 @@ This page is for proposals related to the [alignments and crosswalks milestone](
 NB: The alignments shown in the table include only the main ADMS classes. 
 
 | ADMS |VOAF |PROF |
-|------------------------------|----------------------------------------------------|
+|---------|---------------------|----------------------------------------------------|
 | **ASSET REPOSITORY** |  ||
 | dct:title |  ||
 | dct:description |  ||
@@ -15,7 +15,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:supportedSchema |  ||
 | **ASSET** | **VOCABULARY**|**BASE SPECIFICATION**, **PROFILE** |
 | dct:title |  ||
-| dct:description | dct.description ||
+| dct:description | | dct.description |
 | skos:altLabel |  ||
 | dct:issued |  ||
 | dct:modified |  ||
@@ -24,20 +24,20 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:versionNotes |  ||
 | dcat:landingPage |  ||
 | dct:publisher |  ||
-| dcat:distribution | prof:hasResource ||
+| dcat:distribution | | prof:hasResource |
 | adms:includeAsset |  ||
 | adms:sample |  ||
 | adms:translation |  ||
 | adms:prev |  ||
 | adms:last |  ||
 | adms:next |  ||
-| dct:relation | dct:relation ||
+| dct:relation | | dct:relation |
 | adms:status |  ||
 | adms:interoperabilityLevel |  ||
 | dct:type |  ||
 | dct:language |  ||
 | dct:temporal |  ||
-| amds:identifier | ~prof:token ||
+| amds:identifier | | ~prof:token |
 | dcat:landingPage |  ||
 | wdrs:describedby |  ||
 | foaf:page |  ||
@@ -46,7 +46,6 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dcat:theme |  ||
 |  || prof:hasProfile |
 |  || prof:profileOf |
-|  |  ||
 | **ASSET DISTRIBUTION** | - |**RESOURCE DESCRIPTOR** |
 | dct:issued |  ||
 | dct:modified |  ||
