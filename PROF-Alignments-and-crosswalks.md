@@ -15,7 +15,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:supportedSchema |  ||
 | **ASSET** | **VOCABULARY**| **PROFILE** |
 | dct:title |  ||
-| dct:description | | dct.description |
+| dct:description | ||
 | skos:altLabel |  ||
 | dct:issued |  ||
 | dct:modified |  ||
@@ -45,7 +45,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:spatial |  ||
 | dcat:theme |  ||
 |  | ~ voaf:usedBy   | prof:hasProfile |
-|  | ~ voaf:reliesOn | prof:profileOf  |
+|  | ~ voaf:reliesOn | prof:isProfileOf  |
 | | |?|
 | | |?|
 | | |?|
@@ -55,7 +55,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:issued |  ||
 | dct:modified |  ||
 | dct:title |  ||
-| dct:description | |dct:description |
+| dct:description | ||
 | dcat:accessURL | |prof:hasArtifact |
 | dcat:downloadURL ||  |
 | dct:publisher |  ||
