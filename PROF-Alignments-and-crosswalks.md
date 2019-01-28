@@ -73,4 +73,4 @@ Classes in **bold**
 |---------|---------------------|
 | **Profile** |**Dataset** (rdfs:subClassOf, via **adms:Asset**)|
 | **Resource Descriptor** |**Distribution** (rdfs:subClassOf, via **adms:AssetDistribution**)|
-| **Resource Role** ||
+| **Resource Role** |-|
