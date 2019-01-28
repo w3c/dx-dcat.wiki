@@ -37,7 +37,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:type |  ||
 | dct:language |  ||
 | dct:temporal |  ||
-| amds:identifier | | ~prof:token |
+| amds:identifier | | ~prof:token  *rdfs:subPropertyOf* |
 | dcat:landingPage |  ||
 | wdrs:describedby |  ||
 | foaf:page |  ||
