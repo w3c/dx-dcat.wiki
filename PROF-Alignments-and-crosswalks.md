@@ -44,8 +44,13 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dcat:contactPoint |  ||
 | dct:spatial |  ||
 | dcat:theme |  ||
-|  || prof:hasProfile |
-|  || prof:profileOf |
+|  | ~ voaf:usedBy   | prof:hasProfile |
+|  | ~ voaf:reliesOn | prof:profileOf  |
+| | |?|
+| | |?|
+| | |?|
+| | |?|
+| | |?|
 | **ASSET DISTRIBUTION** | - |**RESOURCE DESCRIPTOR** |
 | dct:issued |  ||
 | dct:modified |  ||
