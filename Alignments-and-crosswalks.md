@@ -4,7 +4,7 @@ This page is for proposals related to the [alignments and crosswalks milestone](
 
 NB: The alignments shown in the table include only the main ADMS classes. 
 
-| ADMS | ProfileDesc |
+| ADMS | PROF |
 |------------------------------|----------------------------------------------------|
 | **ASSET REPOSITORY** |  |
 | dct:title |  |
@@ -13,7 +13,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:modified |  |
 | dcat:accessURL |  |
 | adms:supportedSchema |  |
-| **ASSET** | **BASE SPECIFICATION**, **IMPLEMENTATION PROFILE** |
+| **ASSET** | **BASE SPECIFICATION**, **PROFILE** |
 | dct:title |  |
 | dct:description | dct.description |
 | skos:altLabel |  |
@@ -24,7 +24,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | adms:versionNotes |  |
 | dcat:landingPage |  |
 | dct:publisher |  |
-| dcat:distribution | prof:resource |
+| dcat:distribution | prof:hasResource |
 | adms:includeAsset |  |
 | adms:sample |  |
 | adms:translation |  |
@@ -47,12 +47,12 @@ NB: The alignments shown in the table include only the main ADMS classes.
 |  | prof:hasProfile |
 |  | prof:profileOf |
 |  |  |
-| **ASSET DISTRIBUTION** | **IMPLEMENTATION RESOURCE DESCRIPTOR** |
+| **ASSET DISTRIBUTION** | **RESOURCE DESCRIPTOR** |
 | dct:issued |  |
 | dct:modified |  |
 | dct:title |  |
 | dct:description | dct:description |
-| dcat:accessURL |  |
+| dcat:accessURL | prof:hasArtifact |
 | dcat:downloadURL |  |
 | dct:publisher |  |
 | dct:format | dct:format |
