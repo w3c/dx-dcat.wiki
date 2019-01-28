@@ -1,6 +1,6 @@
 This page is for proposals related to the [alignments and crosswalks milestone](https://github.com/w3c/dxwg/milestone/4). See these [constituent issues](https://github.com/w3c/dxwg/issues?q=is%3Aissue+label%3Aalignment)
 
-# PROF - VOAF - ADMS alignment
+# PROF - [VOAF](http://purl.org/vocommons/voaf) - [ADMS](https://www.w3.org/TR/vocab-adms/) alignment
 
 NB: The alignments shown in the table include only the main ADMS classes. 
 
