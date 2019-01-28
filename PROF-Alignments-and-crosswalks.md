@@ -13,7 +13,7 @@ NB: The alignments shown in the table include only the main ADMS classes.
 | dct:modified |  ||
 | dcat:accessURL |  ||
 | adms:supportedSchema |  ||
-| **ASSET** | **VOCABULARY**|**BASE SPECIFICATION**, **PROFILE** |
+| **ASSET** | **VOCABULARY**| **PROFILE** |
 | dct:title |  ||
 | dct:description | | dct.description |
 | skos:altLabel |  ||
