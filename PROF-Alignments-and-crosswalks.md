@@ -41,3 +41,8 @@ Classes in **bold**
 | **Resource Descriptor** |  **Entity** | rdf:subClassOf | 
 | hasResource | hadMember | *had* v. *has* issue | 
 | **Resource Role** | **Entity** | rdf:subClassOf |
+
+## PROF -> [VANN](http://vocab.org/vann/) alignment
+| PROF | VANN | Mapping |
+|--|--|--|
+| hasToken | preferredNamespacePrefix | owl:equivalentProperty ? |
