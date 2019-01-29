@@ -14,7 +14,6 @@ Classes in **bold**
 
 ## PROF -> [ADMS](https://www.w3.org/TR/vocab-adms/) alignment
 
-NB: The alignments shown in the table include only the main ADMS classes. 
 | PROF | ADMS | Mapping |
 |---|---|---|
 | **Profile** | **Asset** | rdf:subClassOf | 
