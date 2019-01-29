@@ -5,7 +5,7 @@ Classes in **bold**
 ## PROF -> [DCAT (rev)](https://www.w3.org/TR/vocab-dcat-2/) alignment
 | PROF | DCAT (rev) | Mapping |
 |---|---|---|
-| **Profile** |**Resource** | rdfs:subClassOf, via **adms:Asset** |
+| **Profile** |**Resource** ? **Dataset** | rdfs:subClassOf, via **adms:Asset** |
 | hasResource | distribution | owl:equivalentProperty |
 | hasRole | hadRole | *had* v. *has* issue | 
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
