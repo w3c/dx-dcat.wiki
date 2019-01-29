@@ -4,7 +4,7 @@ Classes in **bold**
 
 ## PROF -> [DCAT (rev)](https://www.w3.org/TR/vocab-dcat-2/)
 | PROF | DCAT (rev) | Mapping |
-|---------|---------------------|
+|---|---|---|
 | **Profile** |**Dataset** | rdfs:subClassOf, via **adms:Asset** |
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
 | **Resource Role** | - | - |
