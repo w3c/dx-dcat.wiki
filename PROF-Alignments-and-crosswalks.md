@@ -19,7 +19,7 @@ Classes in **bold**
 |---|---|---|
 | **Profile** | **Asset** | rdf:subClassOf | 
 | hasResource | dcat:distribution | owl:equivalentProperty |
-| token | identifier | soon to be a rdfs:subPropertyOf |
+| token | identifier | rdfs:subPropertyOf (proposed) |
 | **Resource Descriptor** | **Asset Distribution** | rdf:subClassOf | 
 | hasArtifact | dcat:accessURL | owl:equivalentProperty |
 | dct:format | dct:format | owl:sameAs |
@@ -35,7 +35,7 @@ Classes in **bold**
 | PROF | PROV | Mapping |
 |--|--|--|
 | **Profile** | **Entity** | rdf:subClassOf |
-| isProfileOf | reliesOn | rdfs:subPropertyOf |
+| isProfileOf | wasDerivedFrom| rdfs:subPropertyOf (proposed) |
 | hasRole | wasGeneratedBy/qualifiedAssociation/hadRole | *had* v. *has* issue | 
 | **Resource Descriptor** |  **Entity** | rdf:subClassOf | 
 | hasResource | hadMember | *had* v. *has* issue | 
