@@ -6,9 +6,9 @@ Classes in **bold**
 | PROF | DCAT (rev) | Mapping |
 |---|---|---|
 | **Profile** |**Dataset** | rdfs:subClassOf, via **adms:Asset** |
-| prof:hasResource | dcat:distribution | owl:equivalentProperty |
+| hasResource | distribution | owl:equivalentProperty |
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
-| prof:hasArtifact | dcat:accessURL | owl:equivalentProperty |
+| hasArtifact | accessURL | owl:equivalentProperty |
 | dct:format | dct:format | owl:sameAs |
 | **Resource Role** | - | - |
 
@@ -17,15 +17,15 @@ Classes in **bold**
 | PROF | ADMS | Mapping |
 |---|---|---|
 | **Profile** | **Asset** | rdf:subClassOf | 
-| prof:hasResource | dcat:distribution | owl:equivalentProperty |
-| prof:token | adms:identifier | soon to be a rdfs:subPropertyOf |
+| hasResource | dcat:distribution | owl:equivalentProperty |
+| token | identifier | soon to be a rdfs:subPropertyOf |
 | **Resource Descriptor** | **Asset Distribution** | rdf:subClassOf | 
-| prof:hasArtifact | dcat:accessURL | owl:equivalentProperty |
+| hasArtifact | dcat:accessURL | owl:equivalentProperty |
 | dct:format | dct:format | owl:sameAs |
-| dct:conformsTo | adms:representationTechnique | ? |
+| dct:conformsTo | representationTechnique | ? |
 
 ## PROF -> [VOAF](http://purl.org/vocommons/voaf) alignment
 | PROF | VOAF | Mapping |
 |--|--|--|
 | **Profile** | **Vocabulary** | rdf:subClassOf | but only if the PROF thing is RDF |
-| prof:isProfileOf | voaf:reliesOn | rdfs:subPropertyOf |
+| isProfileOf | reliesOn | rdfs:subPropertyOf |
