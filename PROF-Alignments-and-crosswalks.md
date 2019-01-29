@@ -36,7 +36,7 @@ Classes in **bold**
 |--|--|--|
 | **Profile** | **Entity** | rdf:subClassOf |
 | isProfileOf | wasDerivedFrom| rdfs:subPropertyOf (proposed) |
-| hasRole | wasGeneratedBy/qualifiedAssociation/hadRole | *had* v. *has* issue | 
+| hasRole | wasGeneratedBy/ qualifiedAssociation/ hadRole | *had* v. *has* issue | 
 | **Resource Descriptor** |  **Entity** | rdf:subClassOf | 
 | hasResource | hadMember | *had* v. *has* issue | 
 | **Resource Role** | **Entity** | rdf:subClassOf |
