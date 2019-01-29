@@ -6,11 +6,12 @@ Classes in **bold**
 | PROF | DCAT (rev) | Mapping |
 |---|---|---|
 | **Profile** |**Resource** ? **Dataset** | rdfs:subClassOf, via **adms:Asset** |
-| hasResource | distribution | owl:equivalentProperty |
+| hasResource | distribution | owl:equivalentProperty ? rdfs:subPropertyOf |
 | hasRole | hadRole | *had* v. *has* issue | 
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
 | hasArtifact | accessURL | owl:equivalentProperty |
-| dct:format | dct:format | owl:sameAs |
+| dct:format | dct:format | same property |
+| dct:conformsTo | dct:conformsTo | same property |
 | **Resource Role** | **Role** | rdfs:subClassOf |
 
 ## PROF -> [ADMS](https://www.w3.org/TR/vocab-adms/) alignment
