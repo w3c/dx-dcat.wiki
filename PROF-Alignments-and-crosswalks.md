@@ -6,14 +6,17 @@ Classes in **bold**
 | PROF | DCAT (rev) | Mapping |
 |---|---|---|
 | **Profile** |**Dataset** | rdfs:subClassOf, via **adms:Asset** |
+| prof:hasResource | dcat:distribution | owl:equivalentProperty |
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
+| prof:hasArtifact | dcat:accessURL | owl:equivalentProperty |
+| dct:format | dct:format | owl:sameAs |
 | **Resource Role** | - | - |
 
 ## PROF -> [ADMS](https://www.w3.org/TR/vocab-adms/) alignment
 
 NB: The alignments shown in the table include only the main ADMS classes. 
 | PROF | ADMS | Mapping |
-|--|--|--|
+|---|---|---|
 | **Profile** | **Asset** | rdf:subClassOf | 
 | prof:hasResource | dcat:distribution | owl:equivalentProperty |
 | prof:token | adms:identifier | soon to be a rdfs:subPropertyOf |
