@@ -2,15 +2,16 @@ This page is for proposals related to the [alignments and crosswalks milestone](
 
 Classes in **bold**
 
-## PROF -> [DCAT (rev)](https://www.w3.org/TR/vocab-dcat-2/)
+## PROF -> [DCAT (rev)](https://www.w3.org/TR/vocab-dcat-2/) alignment
 | PROF | DCAT (rev) | Mapping |
 |---|---|---|
 | **Profile** |**Dataset** | rdfs:subClassOf, via **adms:Asset** |
 | hasResource | distribution | owl:equivalentProperty |
+| hasRole | hadRole | *had* v. *has* issue | 
 | **Resource Descriptor** | **Distribution** | rdfs:subClassOf, via **adms:AssetDistribution** |
 | hasArtifact | accessURL | owl:equivalentProperty |
 | dct:format | dct:format | owl:sameAs |
-| **Resource Role** | - | - |
+| **Resource Role** | **Role** | rdfs:subClassOf |
 
 ## PROF -> [ADMS](https://www.w3.org/TR/vocab-adms/) alignment
 
@@ -27,5 +28,15 @@ Classes in **bold**
 ## PROF -> [VOAF](http://purl.org/vocommons/voaf) alignment
 | PROF | VOAF | Mapping |
 |--|--|--|
-| **Profile** | **Vocabulary** | rdf:subClassOf | but only if the PROF thing is RDF |
+| **Profile** | **Vocabulary** | rdf:subClassOf, but only if the PROF thing is RDF |
 | isProfileOf | reliesOn | rdfs:subPropertyOf |
+
+## PROF -> [PROV](https://www.w3.org/TR/prov-o/) alignment
+| PROF | PROV | Mapping |
+|--|--|--|
+| **Profile** | **Entity** | rdf:subClassOf |
+| isProfileOf | reliesOn | rdfs:subPropertyOf |
+| hasRole | wasGeneratedBy/qualifiedAssociation/hadRole | *had* v. *has* issue | 
+| **Resource Descriptor** |  **Entity** | rdf:subClassOf | 
+| hasResource | hadMember | *had* v. *has* issue | 
+| **Resource Role** | **Entity** | rdf:subClassOf |
