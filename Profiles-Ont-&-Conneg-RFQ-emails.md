@@ -13,7 +13,7 @@ We would greatly appreciate your feedback on this ontology. In reviewing the dra
 3. Are there any areas where you think the proposal/modelling is wrong or could lead us into describing profiles that are unhelpful? [please give examples and reasons]
 4. Are there other use cases for formal profile descriptions that we have not considered? [please illustrate]
 
-Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that those can inform our next working draft.
+Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that they can inform our next working draft.
 
 Please send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-description') or through email at public-dxwg-comments@w3.org. 
 
@@ -42,7 +42,7 @@ We would greatly appreciate your feedback on this document. In reviewing the dra
 2. Are there any areas where we could improve what we have done? [please illustrate]
 3. Are there any areas where you think the proposal/approach is wrong or could lead us into describing interactions that are unhelpful? [please give examples and reasons]
 
-Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that those can inform our next working draft.
+Please also feel free to make any other comments and suggestions regarding the draft. Note that positive comments or general assent to the work's design are very welcome, as these provide evidence of community acceptance. We would like to receive comments on this draft by January 31, 2019, so that they can inform our next working draft.
 
 Please, send comments through GitHub issues (https://github.com/w3c/dxwg/issues - tag 'profile-negotiation') or through email at public-dxwg-comments@w3.org.
 
