@@ -46,3 +46,15 @@ Classes in **bold**
 | PROF | VANN | Mapping |
 |--|--|--|
 | hasToken | preferredNamespacePrefix | owl:equivalentProperty ? |
+
+## PROF -> [Dublin Core Terms](http://purl.org/dc/terms/) alignment
+| PROF | DCT| Mapping |
+|--|--|--|
+| **dct:Standard** | **dct:Standard** | owl:sameAs | 
+| dct:format | dct:format | owl:sameAs |
+| dct:conformsTo | dct:conformsTo| owl:sameAs |
+
+## PROF -> [SKOS](https://www.w3.org/TR/skos-reference/) alignment
+| PROF | SKOS | Mapping |
+|--|--|--|
+| **ResourceRole** | **Concept** | rdfs:subClassOf | 
