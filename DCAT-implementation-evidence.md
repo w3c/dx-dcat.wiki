@@ -29,6 +29,6 @@ http://linked.data.gov.au/dataset/geofabric.ttl
 [2] ***incomplete***: descriptions of the three SPARQL services in [1] as per the [SPARQL Service description spec](https://www.w3.org/TR/sparql11-service-description/).
 
 ## Instructions to report DCAT revised implementations
-(**Please ignore this section, which is an attempt to exemplify possible instructions for collecting the DCAT implementations**)
+(**Please ignore this section, the following instructions are not final, they are an attempt to exemplify possible instructions for collecting the DCAT implementations, which need to be revised. **)
 
- For any catalog or dataset implementing the DCAT revised, please sent an email at public-dxwg-comments@w3.org, specifying the location of your implementation ( file and/or SPARQL endpoint URI) as well as any piece of information required to query it.
+ For any catalog or dataset implementing the DCAT revised, please send an email at public-dxwg-comments@w3.org, specifying the location of your implementation ( file and/or SPARQL endpoint URI) as well as any piece of information required to query it.
