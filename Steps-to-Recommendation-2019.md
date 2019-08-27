@@ -9,6 +9,7 @@ This gives steps and dates and requirements to arrive at Recommendation status b
 * WG must be satisfied that all substantial issues have been resolved
 * WG vote poll should run from September 17 to September 24, with final decision at September 24 meeting
 * Minor editorial changes (typos, etc.) can continue until mid-November, but no substantial changes of content can be done after September 24
+1. Participants should raise any major concerns as soon as possible, before the start of the WG vote poll
 # Exclusion period
 1. October 3 (actual publication of the CR) marks the obligatory [60 day exclusion period](https://www.w3.org/Consortium/Patent-Policy-20040205/#sec-exclusion-with)
 # Implementation report
