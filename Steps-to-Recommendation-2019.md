@@ -1,4 +1,4 @@
-This gives steps and dates and requirements to arrive at Recommendation status by the end of 2019.
+This gives steps and dates and requirements to arrive at Recommendation status by the [end of 2019](https://w3c.github.io/spec-releases/milestones/?rec=2019-12-19&noFPWD=true).
 
 # Document Preparation
 
