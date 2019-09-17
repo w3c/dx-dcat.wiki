@@ -1,0 +1,40 @@
+Reference: [w3c/transitions](https://github.com/w3c/transitions)
+
+# Document title, URLs, estimated publication date
+Data Catalog Vocabulary (DCAT) - Version 2
+current ED : https://w3c.github.io/dxwg/dcat/
+current WD : https://www.w3.org/TR/vocab-dcat-2
+
+# Abstract
+https://www.w3.org/TR/vocab-dcat-2/#abstract
+
+# Status
+https://www.w3.org/TR/vocab-dcat-2/#sotd
+
+# Link to group's decision to request transition
+[TODO: eg minutes, CfC in GitHub, email]
+
+# Changes
+See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#sotd
+
+# Requirements satisfied
+https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  (24 closed, 19 open/deferred to future work)
+
+# Dependencies met (or not)
+None(?)
+
+# Wide Review
+[TODO: list of issues? email thread?]
+
+# Issues addressed
+Github is being used for issue tracking (even if original issue came via email). Of non-editorial issues, [105](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+is%3Aclosed+-label%3Aeditorial) have been closed, while 77 remain open
+
+# Formal Objections
+None
+
+# Implementation
+[TODO: any preliminary implementation information? exit criteria? minimum CR duration?]
+
+# Patent disclosures
+https://www.w3.org/2004/01/pp-impl/99375/status
+
