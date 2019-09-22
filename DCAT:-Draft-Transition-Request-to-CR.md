@@ -24,7 +24,7 @@ https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also 
 None(?)
 
 # Wide Review
-[TODO: list of issues? email thread?]
+Comments from wide review were received via the comments mailing list https://lists.w3.org/Archives/Public/public-dxwg-comments/ or as github issues tagged as feedback - [here](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+label%3Afeedback) which also tracks responses and discussion.  Where the feedback couldn't be addressed within the time available (and with agreement with the correspondent), the issue has been marked for future work.
 
 # Issues addressed
 Github is being used for issue tracking (even if original issue came via email). Of non-editorial issues, [105](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+is%3Aclosed+-label%3Aeditorial) have been closed, while 77 remain open
