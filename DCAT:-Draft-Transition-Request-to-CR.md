@@ -33,7 +33,7 @@ Github is being used for issue tracking (even if original issue came via email).
 None
 
 # Implementation
-[TODO: any preliminary implementation information? exit criteria? minimum CR duration?]
+Implementation of DCAT 2 will be evidenced by showing use of the new properties/classes (or terms with equivalent meaning) in implementations of catalogs.  This information gathering is already under way, and gathered in a temporary working document at https://docs.google.com/spreadsheets/d/10-UIgM1xLQXNsaSgU6xRsPlsYo3jABreVNwjzciGPKM/edit#gid=1108132380
 
 # Patent disclosures
 https://www.w3.org/2004/01/pp-impl/99375/status
