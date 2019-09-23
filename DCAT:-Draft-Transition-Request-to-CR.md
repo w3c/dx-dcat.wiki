@@ -15,7 +15,7 @@ https://www.w3.org/TR/vocab-dcat-2/#sotd
 [TODO: eg minutes, CfC in GitHub, email]
 
 # Changes
-See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#sotd
+See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#changes
 
 # Requirements satisfied
 https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  (24 closed, 19 open/deferred to future work)
