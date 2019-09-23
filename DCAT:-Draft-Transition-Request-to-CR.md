@@ -50,6 +50,9 @@ None
 # Implementation
 Implementation of DCAT 2 will be evidenced by showing use of the new properties/classes (or terms with equivalent meaning) in implementations of catalogs.  This information gathering is already under way, and gathered in a temporary working document at https://docs.google.com/spreadsheets/d/10-UIgM1xLQXNsaSgU6xRsPlsYo3jABreVNwjzciGPKM/edit#gid=1108132380
 
+# Exit criteria:
+The exist criteria will focusing on v2 new features that replicate features that were included in application profiles of v1 as a way of remedying missing and necessary elements.  The exit criteria also include recent commitments by organisations such as EC Joinup to adopt the DCAT v2 model in their work - see  https://joinup.ec.europa.eu/solution/abr-specification-registry-registries/document/specification-registry-registries-version-meeting-september
+
 # Patent disclosures
 https://www.w3.org/2004/01/pp-impl/99375/status
 
