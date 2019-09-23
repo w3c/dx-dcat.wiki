@@ -24,6 +24,21 @@ https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also 
 No dependencies on new or modified standards or other WG deliverables. Process dependencies on other groups or organisations for feedback or wider review covered in appropriate section below.
 
 # Wide Review
+
+The wide review commenced at the end of May 2019 and included direct approaches to the Chairs of the following groups:
+* W3C SHACL Community Group
+* Research Data Alliance
+* W3C Privacy Interest Group
+* W3C ODRL Community Group
+* EC ISA/Joinup programme
+* W3C Schema.org Community Group
+* W3C Internationalization Working Group
+* W3C ShEx Community Group
+
+This was associated with a W3C blog post about the DCAT version 2 work, contextualising it with the wider objectives of the DXWG working group - https://www.w3.org/blog/2019/06/dataset-exchange-working-group-is-making-progress/
+
+The wide review did not discover any significant issues, though the Privacy Interest Group were keen to ensure that privacy and scope to remove personally-identifiable information from catalogues was considered in any primer that DXWG developed.  The Internationalization Working Group added the DCAT proposal to their Review Radar
+
 Comments from wide review were received via the comments mailing list https://lists.w3.org/Archives/Public/public-dxwg-comments/ or as github issues tagged as feedback - [here](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+label%3Afeedback) which also tracks responses and discussion.  Where the feedback couldn't be addressed within the time available (and with agreement with the correspondent), the issue has been marked for future work.
 
 # Issues addressed
