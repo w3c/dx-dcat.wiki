@@ -36,6 +36,9 @@ None
 # Implementation
 [TODO: any preliminary implementation information? exit criteria? minimum CR duration?]
 
+# Exit Criteria
+By the end of CR we will have provided a new recommendations, supported by ongoing work with IETF, describing content negotiation by profile, and at least 2 independent implementations of one approach to this.
+
 # Patent disclosures
 https://www.w3.org/2004/01/pp-impl/99375/status
 
