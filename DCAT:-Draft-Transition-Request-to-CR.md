@@ -16,6 +16,28 @@ https://w3c.github.io/dxwg/dcat/?specStatus=CR;crEnd=2019-10-31;publishDate=2019
 [TODO: eg minutes, CfC in GitHub, email]
 
 # Changes
+
+Diff
+  https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FTR%2Fvocab-dcat-2%2F&doc2=https%3A%2F%2Flabs.w3.org%2Fspec-generator%2F%3Ftype%3Drespec%26url%3Dhttps%3A%2F%2Fw3c.github.io%2Fdxwg%2Fdcat%2F%3FspecStatus%3DCR%3BshortName%3Dvocab-dcat-2
+
+* Namespaces sorted in normative/non-normative sets
+
+* Marked at risk:
+ - Catalog: dcat:service, dcat:catalog
+ - Cataloged Resource: dcat:qualifiedRelation, prov:qualifiedAttribution
+ - Dataset dcat:spatialResolutionInMeters, dcat:temporalResolution, prov:wasGeneratedBy
+ - Distribution odrl:hasPolicy, dcat:accessService, dcat:packageFormat
+ - Data Service dct:accessRights
+ - Relationship dcat:Relationship, dcat:hadRole
+ - Role dcat:Role
+ - Period of Time dcat:startDate, dcat:endDate
+ - Location dcat:bbox, dcat:centroid 
+
+* Removed Location w3cgeo:lat, w3cgeo:long, w3cgeo:alt
+
+* various minor clarifications, such as Cataloged Resource odrl:hasPolicy
+
+
 See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#changes
 
 # Requirements satisfied
