@@ -1,10 +1,11 @@
 Reference: [w3c/transitions](https://github.com/w3c/transitions)
 
 # Document title, URLs, estimated publication date
+
 Data Catalog Vocabulary (DCAT) - Version 2
-current ED : https://w3c.github.io/dxwg/dcat/
-current WD : https://www.w3.org/TR/vocab-dcat-2
-Proposed: https://w3c.github.io/dxwg/dcat/?specStatus=CR;crEnd=2019-10-31;publishDate=2019-10-03
+* current ED : https://w3c.github.io/dxwg/dcat/
+* current WD : https://www.w3.org/TR/vocab-dcat-2
+* Proposed: https://w3c.github.io/dxwg/dcat/?specStatus=CR;crEnd=2019-10-31;publishDate=2019-10-03
 
 # Abstract
 https://www.w3.org/TR/vocab-dcat-2/#abstract
@@ -13,7 +14,8 @@ https://www.w3.org/TR/vocab-dcat-2/#abstract
 https://w3c.github.io/dxwg/dcat/?specStatus=CR;crEnd=2019-10-31;publishDate=2019-10-03#sotd
 
 # Link to group's decision to request transition
-[TODO: eg minutes, CfC in GitHub, email]
+
+https://www.w3.org/2019/09/24-dxwg-minutes.html#item01
 
 # Changes
 
