@@ -25,7 +25,7 @@ This spec is dependent on alignment with this IETF document:
 Indicating and Negotiating Profiles in HTTP. L. Svensson; R. Verborgh. 2019-07-11. IETF Internet Draft. URL: https://profilenegotiation.github.io/I-D-Profile-Negotiation/I-D-Profile-Negotiation
 
 # Wide Review
-[TODO: list of issues? email thread?]
+There was sent out a [request for comments on the 2PWD](https://lists.w3.org/Archives/Public/public-dxwg-comments/2019May/0002.html). Following that, we had responses on the comments list and outside Github comments from at least [Kam](https://github.com/w3c/dxwg/issues/785) [Hay](https://github.com/w3c/dxwg/issues/835) [Fung](https://lists.w3.org/Archives/Public/public-dxwg-comments/2018Aug/0002.html), [Erik Wilde](https://github.com/w3c/dxwg/issues/501#issuecomment-522503214), [Herbert van der Sompel](https://github.com/w3c/dxwg/issues/501#issuecomment-522523315), [Andreas Kuckartz](https://github.com/w3c/dxwg/issues/290#issuecomment-466656384) and [Gregg Kellogg](https://github.com/w3c/dxwg/issues/662), the last one being resolved on the [mailing list](https://lists.w3.org/Archives/Public/public-dxwg-comments/2019Apr/0001.html). Following a [request from Nick](https://lists.w3.org/Archives/Public/public-dxwg-wg/2019Sep/att-0907/00-part), we also had feedback from [CKAN](https://lists.w3.org/Archives/Public/public-dxwg-wg/2019Sep/att-0908/00-part) [developers](https://lists.w3.org/Archives/Public/public-dxwg-wg/2019Sep/att-0910/00-part).
 
 # Issues addressed
 Github is being used for issue tracking (even if original issue came via email). Of non-editorial issues, [19 open, 78 closed](https://github.com/w3c/dxwg/issues?q=is%3Aissue+is%3Aopen+label%3Aprofile-negotiation)
