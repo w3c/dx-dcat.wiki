@@ -40,7 +40,7 @@ Diff
 See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#changes
 
 # Requirements satisfied
-https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  ([21 closed](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3), [17 open/deferred to future work](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3))
+https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  ([21](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3) closed, [17](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3) open/deferred to future work)
 
 # Dependencies met (or not)
 No dependencies on new or modified standards or other WG deliverables. Process dependencies on other groups or organisations for feedback or wider review covered in appropriate section below.
@@ -64,7 +64,7 @@ The wide review did not discover any significant issues, though the Privacy Inte
 Comments from wide review were received via the comments mailing list https://lists.w3.org/Archives/Public/public-dxwg-comments/ or as github issues tagged as feedback - [here](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+label%3Afeedback) which also tracks responses and discussion.  Where the feedback couldn't be addressed within the time available (and with agreement with the correspondent), the issue has been marked for future work.
 
 # Issues addressed
-Github is being used for issue tracking (even if original issue came via email). Of non-editorial issues, [105](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+is%3Aclosed+-label%3Aeditorial) have been closed, while 77 remain open
+Github is being used for issue tracking (even if original issue came via email). Of non-editorial issues, [110](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+is%3Aclosed+-label%3Aeditorial) have been closed, while [74](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Adcat+is%3Aopen+-label%3Aeditorial) remain open
 
 # Formal Objections
 None
