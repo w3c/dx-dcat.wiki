@@ -40,7 +40,7 @@ Diff
 See https://w3c.github.io/dxwg/dcat/#motivation.  DCAT version 2 represents a (backward compatible) revision of the existing 2014 DCAT (http://www.w3.org/TR/2014/REC-vocab-dcat-20140116/). A summary of the broad changes is included in https://www.w3.org/TR/vocab-dcat-2/#changes
 
 # Requirements satisfied
-https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  (24 closed, 19 open/deferred to future work)
+https://www.w3.org/TR/2019/NOTE-dcat-ucr-20190117/.  DCAT Requirements are also represented in [github](https://github.com/w3c/dxwg) labelled as 'requirement' and 'DCAT'.  ([21 closed](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3), [17 open/deferred to future work](https://github.com/w3c/dxwg/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Adcat+label%3Arequirement+project%3Aw3c%2Fdxwg%2F3))
 
 # Dependencies met (or not)
 No dependencies on new or modified standards or other WG deliverables. Process dependencies on other groups or organisations for feedback or wider review covered in appropriate section below.
