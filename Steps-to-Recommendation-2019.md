@@ -13,7 +13,20 @@ This gives steps and dates and requirements to arrive at Recommendation status b
 # Exclusion period
 1. October 3 (actual publication of the CR) marks the obligatory [60 day exclusion period](https://www.w3.org/Consortium/Patent-Policy-20040205/#sec-exclusion-with)
 # Implementation report
-1. October 31 - [implementation report](https://www.w3.org/wiki/ImplementationReport) is due
+1. October 29 - [implementation report](https://www.w3.org/wiki/ImplementationReport) is due
+# Proposed Recommendation Document Preparation
+* Any pending changes must be addressed by October 29 at the latest. Minor editorial changes (typos, etc.) can continue until November 12
+* October 29 is reasonably the last date for the WG to begin review of the final document
+* October 29 review must drop the ''features at risk'' that didn't make it, if any
+* WG must be satisfied that all issues have been resolved
+* WG vote poll should run from October 29 to November 5, with final decision at November 5 meeting
+
+# Proposed Recommendation
+
+* November 7 is the last date to send the transition request to the Director
+* November 14 is the last publication date for the document as a Proposed Recommendation. This starts a 28 days review period for the Advisory Committee at large.
+* December 12 is the last day for the advisory committee to add their comments
+* December 13, assuming no comments/issues are pending,  the transition request to Recommendation is submitted to the Director
 
 
 
