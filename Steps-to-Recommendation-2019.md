@@ -10,12 +10,16 @@ This gives steps and dates and requirements to arrive at Recommendation status b
 * WG vote poll should run from September 17 to September 24, with final decision at September 24 meeting
 * Minor editorial changes (typos, etc.) can continue until mid-November, but no substantial changes of content can be done after September 24
 1. Participants should raise any major concerns as soon as possible, before the start of the WG vote poll
+
 # Exclusion period
-1. October 3 (actual publication of the CR) marks the obligatory [60 day exclusion period](https://www.w3.org/Consortium/Patent-Policy-20040205/#sec-exclusion-with)
+1. October 3 (actual publication of the CR) marks the obligatory [60 day exclusion period](https://www.w3.org/Consortium/Patent-Policy-20170801/#sec-exclusion-with)
+
 # Implementation report
 1. October 29 - [implementation report](https://www.w3.org/wiki/ImplementationReport) is due
+
 # Proposed Recommendation Document Preparation
-* Any pending changes must be addressed by October 29 at the latest. Minor editorial changes (typos, etc.) can continue until November 12
+
+* Any pending changes must be addressed by October 29 at the latest, including reconsideration for https://github.com/w3c/dxwg/issues/959. Minor editorial changes (typos, etc.) can continue until November 12
 * October 29 is reasonably the last date for the WG to begin review of the final document
 * October 29 review must drop the ''features at risk'' that didn't make it, if any
 * WG must be satisfied that all issues have been resolved
