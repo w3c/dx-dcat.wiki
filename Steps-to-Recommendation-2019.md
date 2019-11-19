@@ -28,9 +28,9 @@ This gives steps and dates and requirements to arrive at Recommendation status b
 # Proposed Recommendation
 
 * November 7 is the last date to send the transition request to the Director
-* November 14 is the last publication date for the document as a Proposed Recommendation. This starts a 28 days review period for the Advisory Committee at large.
-* December 12 is the last day for the advisory committee to add their comments
-* December 13, assuming no comments/issues are pending,  the transition request to Recommendation is submitted to the Director
+* November 19 is the publication date for the document as a Proposed Recommendation. This starts a 28 days review period for the Advisory Committee at large.
+* January 7 is the last day for the advisory committee to add their comments
+* January 8, assuming no comments/issues are pending,  the transition request to Recommendation is submitted to the Director
 
 
 
