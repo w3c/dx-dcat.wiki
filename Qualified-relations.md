@@ -32,7 +32,7 @@ Examples of qualified relationships in existing W3C vocabularies include:
 
 The code for these applications is currently in 
 * [DCAT qualified relations extension](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/rdf/dcat-qualrel.ttl)
-* [Relation examples](https://github.com/w3c/dxwg/blob/dcat-issue79-simon/dcat/examples/relation-examples.ttl)
+* [Relation examples](https://github.com/w3c/dxwg/blob/gh-pages/dcat/examples/relation-examples.ttl)
 
 ## Agent roles
 
