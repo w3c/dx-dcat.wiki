@@ -1,6 +1,5 @@
-This page collects preparatory material for group discussion about Versioning. It is work in progress, and it does not describe an official view of the group. 
+This page collects preparatory material for group discussion about [Versioning](https://github.com/w3c/dxwg/projects/9). It is work in progress, and it does not describe an official view of the group. 
 
-Project on github: [https://github.com/w3c/dxwg/projects/9](https://github.com/w3c/dxwg/projects/9)
 ## Overview  of existing vocabularies
 A short compendium of existing vocabularies in respect to Versioning.  
 
