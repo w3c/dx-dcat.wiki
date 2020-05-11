@@ -1,7 +1,9 @@
 
+
 This page collects preparatory material for group discussion about [Versioning](https://github.com/w3c/dxwg/projects/9). It is work in progress, and it does not describe an official view of the group. 
 
-[Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/_edit) provides a discussion of the issues about Versioning, though we might need to refresh it a little.
+[Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/_edit) provides a discussion of the issues about Versioning, which might need some refresh.
+
 ## Overview  of existing vocabularies
 A short compendium of existing vocabularies in respect to Versioning.  
 
@@ -9,16 +11,16 @@ The pros and cons are a starting point to help the group in comparing existing s
 
 ### DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
-- [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links  a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
+- [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
 - [dcterms:replaces](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces) links a related resource that is supplanted, displaced, or superseded by the described resource. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isReplacedBy](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy).
 
-All the above are **subproperty** of
+All the above are **sub-property** of
 
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2felements%2f1.1%2frelation)  (http://purl.org/dc/elements/1.1/relation)
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2fterms%2frelation)  (http://purl.org/dc/terms/relation)
 
 **Pros and Cons**:
-- (Pros) DCTERM is a prominent, long-lasting and lagerly adopted, and used extended. 
+- (Pros) DCTERM is a prominent, long-lasting and largely adopted, and used extended. 
 - **(Cons) dcterms:hasVersion seems not to distinguish between adaptation and version in the sense of "new release".  As result,  the mapping of dcterms in prov, define it as  super property of prov:wasRevisionOf as it can be other than a revision (e.g., "West Side Story" is a version (adaptation) of "Romeo and Juliet")**.  
 
 
@@ -37,21 +39,21 @@ PROV provides the following terms to express information pertaining to Versionin
 
 ### PAV
 Resources:
-- Ciccarese, P., Soiland-reyes, S., Belhajjame, K., Gray, A.J.G., Goble, C., Clark, T.: PAV ontology : provenance , authoring and versioning. 1–22 (2013).
+- Ciccarese, P., Soiland-reyes, S., Belhajjame, K., Gray, A.J.G., Goble, C., Clark, T.: PAV ontology : provenance, authoring and versioning. 1–22 (2013).
 - [https://pav-ontology.github.io/pav/](https://pav-ontology.github.io/pav/)
 
-PAV somehow distingushes between long-living unversioned  resources and more specific "versioned resources".
+PAV somehow distinguishes between long-living unversioned  resources and more specific "versioned resources".
 
 **For versioned resources,**  PAV provides the following properties:
-- [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) indicates the previous version of a resource in a lineage. For instance a news article updated to correct factual information would point to the previous version of the article with [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) . If however the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339).
-- [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) indicates a versioned resource has an earlier version.  It is a superproperty of  [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459)  SHOULD be used if the earlier version is the direct ancestor of this version. [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) **is transitive,** so it should not be necessary to repeat the earlier versions of an earlier version. A chain of previous versions can be declared using the subproperty [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459), implying that the previous previous version is also an earlier version. It might however still be useful to declare an earlier version explicitly, for instance because it is an earlier version of high relevance or because the complete chain of [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) is not available.
-- [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339) indicates derivation from a different resource. Derivation conserns itself with derived knowledge. If this resource has the same content as the other resource, but has simply been transcribed to fit a different model (like XML -> RDF or SQL -> CVS), use pav:importedFrom. If a resource was simply retrieved, use pav:retrievedFrom. If the content has however been further refined or modified, pav:derivedFrom should be used.
+- [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) indicates the previous version of a resource in a lineage. For instance, a news article updated to correct factual information would point to the previous version of the article with [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) . If however, the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339).
+- [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) indicates a versioned resource has an earlier version.  It is a superproperty of  [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459)  SHOULD be used if the earlier version is the direct ancestor of this version. [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) **is transitive,** so it should not be necessary to repeat the earlier versions of an earlier version. A chain of previous versions can be declared using the subproperty [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459), implying that the previous version is also an earlier version. It might however still be useful to declare an earlier version explicitly, for instance, because it is an earlier version of high relevance or because of the complete chain of [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) is not available.
+- [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339) indicates derivation from a different resource. Derivation concerns itself with derived knowledge. If this resource has the same content as the other resource, but has simply been transcribed to fit a different model (like XML -> RDF or SQL -> CVS), use pav:importedFrom. If a resource was simply retrieved, use pav:retrievedFrom. If the content has however been further refined or modified, pav:derivedFrom should be used.
 - pav:version to provide a resource with a version number.
 
 
 **![](https://lh4.googleusercontent.com/a3q1V59QoR9jaerrWewFp_80OO6sWzV1NGPoa3ohCg7qQizswZx88oFDMOMyce705Og_2-J3mwZNp8zvZpE6Ke0BWbOPvuXQlJGwFZWjhU6sm1X8sLqY72pj_QBlqWevo6YsBVqS)**
 
-For instance a news article updated to correct factual information would point to the previous version of the article with pav:previousVersion. If however the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using pav:derivedFrom. pav:previousVersion  is normally used in a functional way, although PAV does not formally restrict this. Earlier versions which are not direct ancestors of this resource may instead be provided using the superproperty pav:hasEarlierVersion. A version number of this resource can be provided using the data property pav:version. To indicate that this version is a snapshot of a more general, non-versioned resource, e.g. "Weather Today" vs. "Weather Today on 2013-12-07", see pav:hasVersion. Note that it might be confusing to indicate pav:previousVersion from a resource that also has pav:hasVersion or pav:hasCurrentVersion relations, as such resources are intended to be a long-living and "unversioned", while pav:previousVersion is intended for use between permalink-like "snapshots" arranged in a linear history
+For instance a news article updated to correct factual information would point to the previous version of the article with pav:previousVersion. If however the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using pav:derivedFrom. pav:previousVersion  is normally used in a functional way, although PAV does not formally restrict this. Earlier versions that are not direct ancestors of this resource may instead be provided using the superproperty pav:hasEarlierVersion. A version number of this resource can be provided using the data property pav:version. To indicate that this version is a snapshot of a more general, non-versioned resource, e.g. "Weather Today" vs. "Weather Today on 2013-12-07", see pav:hasVersion. Note that it might be confusing to indicate pav:previousVersion from a resource that also has pav:hasVersion or pav:hasCurrentVersion relations, as such resources are intended to be a long-living and "unversioned", while pav:previousVersion is intended for use between permalink-like "snapshots" arranged in a linear history
 
 **For unversioned long-living resources**,  PAV provides the following properties:- 
 
@@ -80,11 +82,11 @@ This property is normally used in a functional way, although PAV does not formal
 
 **Pros and cons**:
 -   (pros) It considers and relates with Prov and DCterms
--   (pros/cons) It ideally divides longliving and unversioned resources from versioning resources. pav:hasVersion, pav:hasCurrentVersion relates the unversioned res to the versioned, and are sub properties of dcterms:hasVersion.  Not sure that division makes full-sense.
--   (cons) It is not very clear the distinction between the PAV properties (pav:previousVersion, pav:derivedFrom) and the PROV’s counterparts. What does PAV properties add to PROV’s? Also PAV has no qualified counterparts. 
--  (???) PAV provides  different kind of roles for contributors whcih are embedded in specific properties (e.g. pav:authoredBy, pav:curatedBy). I wonder if these roles  can conflict with roles provided by other metadata standards, as at some extend the roles are community dependent.
+-   (pros/cons) It ideally divides long-living and unversioned resources from versioning resources. pav:hasVersion, pav:hasCurrentVersion relates the unversioned res to the versioned, and are sub-properties of dcterms:hasVersion.  Not sure that division makes full-sense.
+-   (cons) It is not very clear the distinction between the PAV properties (pav:previousVersion, pav:derivedFrom) and the PROV’s counterparts. What do PAV properties add to PROV’s? Also, PAV has no qualified counterparts. 
+-  (???) PAV provides a different kind of roles for contributors which are embedded in specific properties (e.g. pav:authoredBy, pav:curatedBy). I wonder if these roles can conflict with roles provided by other metadata standards, as at some extend the roles are community-dependent.
 -   (cons) due to the previous assumption. It ignores the dcterms:replaces, which links A related resource that is supplanted, displaced, or superseded by the described resource.
--   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the replations and defining the equivalence or subproperies to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes some parts and not other form PAV might result in a quite confusing picture fore readers..
+-   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the relations and defining the equivalence or sub-properties to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes from PAV some parts and not other might result in a quite confusing picture fore readers.
 
 ### ADMS
 ADMS provides these terms to express information pertaining to Versioning:
@@ -98,12 +100,30 @@ ADMS provides these terms to express information pertaining to Versioning:
 -   (Pros) It is offered in the W3C family, that implies the same stability that we have for DCAT
 -   (Pros) DCAT already use some terms of ADMS for identifies
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
--   (Cons) it does not relates with dctems, and prov for the part related to versioning
+-   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
   
 
 ### Datacite:
 
 DataCite Metadata Working Group: DataCite Metadata Schema Documentation for the Publication and Citation of Research Data. Version 4.3. (2019). [https://schema.datacite.org/meta/kernel-4.3/](https://schema.datacite.org/meta/kernel-4.3/)
+DataCite  provides these terms to express information pertaining to Versioning:
+
+- HasVersion:  indicates A has a version (B). The registered resource such as a software package or code repository has a versioned instance (indicates A has the instance B) e.g. it may be used to relate an un-versioned code repository to one of its specific software versions.
+- IsVersionOf: indicates A is a version of B.  The registered resource is an instance of a target resource (indicates that A is an instance of B) e.g. it may be used to relate a specific version of a software package to its software code repository. 
+- IsNewVersionOf: indicates A is a new edition of B, where the new edition has been modified or updated.
+- IsPreviousVersionOf: indicates A is a previous edition of B.
+
+Other terms might be relevant .
+- IsVariantFormOf 
+- IsOriginalFormOf
+- IsObsoletedBy 
+- Obsoletes
+
+**Pros and cons**:
+- (pros)  it somehow relates to DCTERM and PAV though I haven't found explicit mapping ( same relation names implies same semantics?)
+- (cons) XML,  not in RDF
+- (cons) no mapping with prov
+- 
 
 
 ### Mappings DCTerms - Prov
@@ -152,30 +172,30 @@ The term dcterms:isReplacedBy would produce a similar mapping, inverting the rol
 DCAT 2 already acknowledges that 
 - Versioning can be applied to any of the first-class citizens DCAT resources including Catalogs, Datasets, Distributions. 
 - The notion of version is very much related to the community practices, data management policy and the workflows in place. It is up to data providers to decide when and why a new version should be released. For this reason, DCAT refrains from providing definitions or rules about when changes in a resource should turn in a new release of it.
-- Versioning may be understood as involving relationships between datasets, which is supported by the  [`dcat:qualifiedRelation`](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)  and described in  [§ 13.2 Relationships between datasets and other resources](https://www.w3.org/TR/vocab-dcat-2/#qualified-relationship). The class  [`dcat:Relationship`](https://www.w3.org/TR/vocab-dcat-2/#Class:Relationship)  supports providing information about the relationship, and could be extended for versioning information.  
+- Versioning may be understood as involving relationships between datasets, which is supported by the  [`dcat:qualifiedRelation`](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)  and described in  [§ 13.2 Relationships between datasets and other resources](https://www.w3.org/TR/vocab-dcat-2/#qualified-relationship). The class  [`dcat:Relationship`](https://www.w3.org/TR/vocab-dcat-2/#Class:Relationship)  supports providing information about the relationship and could be extended for versioning information.  
 
 Ideally, DCAT 3  might want to consider further desiderata, for example
 -  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. 
-- **Desiderata 2**: Both unqualified and qualify relations might be required for versioning.  The idea could be unqualified relations provide a quick way to assert minimal facts about versioning, while qualified relation allows a more extensive descriptions inducing n-ary relations.
--  **Desiderata 3**:  DCAT 3 should provides feasable "mechanics" (possibly, the simplest implementable with in SPARQL or OWL reasoning) for answering to the following competency questions:
-	 -  Is X the more updated version of Y?
+- **Desiderata 2**: Both unqualified and qualify relations might be required for versioning.  The idea could be unqualified relations provide a quick way to assert minimal facts about versioning, while qualified relation allows more extensive descriptions inducing n-ary relations.
+-  **Desiderata 3**:  DCAT 3 should provide feasible "mechanics" (possibly, the simplest implementable within SPARQL or OWL reasoning?!?) to answer to the following competency questions:
+	 - Is X the more updated version of Y?
 	 - What is the latest version of Y? Is X the most updated version of Y?
-	 -  What is the difference between version X1 and X2? 
+	 - What is the difference between version X1 and X2? 
 
 
 ## Design solutions to explore
 We might want to discuss and build upon distinct technical solutions:
 
-**Soultion A**: To use PAV as it is. Though,  there are many cons to discuss and overcome.
+**Solution A**: To use PAV as it is. Though,  there are many cons to discuss and overcome.
 
-**Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and hamonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, and tries to save the best from each approach. 
+**Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and hamonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, in case we want to include terms for versioning in the normative part of DCAT and it also might save the best from each approach. 
     
-**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterparts as a starting point and complement them with light guidelines references about how to use the semanticversioning, diff of versions, ect. 
+**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterparts as a starting point and complement them with light guidelines references about how to use the semantic versioning, diff of versions, ect. 
 
 Anyway, in order to meet desiderata 1, we should complement exiting mappings and relate the adopted solution with other vocabularies. 
 
     
-For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job as domain and community dependent  already written in DCAT2. Perhaps some general suggestion might be provided relying on DWBP.
+For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job as domain and community dependent already written in DCAT2. Perhaps some general suggestions might be provided relying on DWBP.
 
  For [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier - Depending on the vocabulary chosen we  can adopt  owl:versionInfo or  pav:version, for expressing string in line with  the semantic versioning.
 
