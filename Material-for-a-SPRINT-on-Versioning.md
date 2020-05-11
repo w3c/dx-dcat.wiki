@@ -4,7 +4,7 @@ This page collects preparatory material for group discussion about [Versioning](
 A short compendium of existing vocabularies in respect to Versioning.  
 
 ### DCTerms
-DCTerms provides the following terms:
+DCTerms provides the following terms to express information pertaining to Versioning:
 - [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links  a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
 - [dcterms:replaces](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces) links a related resource that is supplanted, displaced, or superseded by the described resource. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isReplacedBy](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy).
 
@@ -14,7 +14,7 @@ All the above are **subproperty** of
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2fterms%2frelation)  (http://purl.org/dc/terms/relation)
 
 ### PROV
-PROV provides the following terms:
+PROV provides the following terms to express information pertaining to Versioning:
 -   [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) indicates a revision, which is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. Revision is a particular case of derivation.
 	-  It is a **subproperty** of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom),  the **inverse of** prov:hadRevision;
 	- it can be qualified with by means of [prov:Revision](https://www.w3.org/TR/prov-o/#Revision) and [prov:qualifiedRevision](https://www.w3.org/TR/prov-o/#qualifiedRevision)  
@@ -77,7 +77,7 @@ This property is normally used in a functional way, although PAV does not formal
 -   (cons) It is not a “standard”. Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the replations and defining the equivalence or subproperies to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes some parts and not other form PAV might result in a quite confusing picture fore readers..
 
 ### ADMS
-
+ADMS provides these terms to express information pertaining to Versioning:
 -  [adms:prev](https://www.w3.org/TR/vocab-adms/#adms-prev): A link to the previous version of the Asset, sub property of [xhv:prev](http://www.w3.org/1999/xhtml/vocab#prev), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:next](https://www.w3.org/TR/vocab-adms/#adms-next): A link to the next version of the Asset, subproperty of [xhv:next](http://www.w3.org/1999/xhtml/vocab#next), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:last](https://www.w3.org/TR/vocab-adms/#adms-last):  A link to the current or latest version of the Asset, subproperty of [xhv:last](http://www.w3.org/1999/xhtml/vocab#last), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
@@ -142,7 +142,7 @@ DCAT 2 already acknowledges that
 - The notion of version is very much related to the community practices, data management policy and the workflows in place. It is up to data providers to decide when and why a new version should be released. For this reason, DCAT refrains from providing definitions or rules about when changes in a resource should turn in a new release of it.
 - Versioning may be understood as involving relationships between datasets, which is supported by the  [`dcat:qualifiedRelation`](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)  and described in  [§ 13.2 Relationships between datasets and other resources](https://www.w3.org/TR/vocab-dcat-2/#qualified-relationship). The class  [`dcat:Relationship`](https://www.w3.org/TR/vocab-dcat-2/#Class:Relationship)  supports providing information about the relationship, and could be extended for versioning information.  
 
-Ideally, DCAT 3  might want to consider further desiderata
+Ideally, DCAT 3  might want to consider further desiderata, for example
 -  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. 
 - **Desiderata 2**: Both unqualified and qualify relations might be required for versioning. 
 
