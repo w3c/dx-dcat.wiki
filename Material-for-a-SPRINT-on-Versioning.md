@@ -1,7 +1,11 @@
+
 This page collects preparatory material for group discussion about [Versioning](https://github.com/w3c/dxwg/projects/9). It is work in progress, and it does not describe an official view of the group. 
 
+[Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/_edit) provides a discussion of the issues about Versioning, though we might need to refresh it a little.
 ## Overview  of existing vocabularies
 A short compendium of existing vocabularies in respect to Versioning.  
+
+The pros and cons are a starting point to help the group in comparing existing solutions, and to understand if there is one specific vocabulary that can be adopted for modeling versioning or we need to provide new terms in DCAT.
 
 ### DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
@@ -13,6 +17,12 @@ All the above are **subproperty** of
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2felements%2f1.1%2frelation)  (http://purl.org/dc/elements/1.1/relation)
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2fterms%2frelation)  (http://purl.org/dc/terms/relation)
 
+**Pros and Cons**:
+- (Pros) DCTERM is a prominent, long-lasting and lagerly adopted, and used extended. 
+- **(Cons) dcterms:hasVersion seems not to distinguish between adaptation and version in the sense of "new release".  As result,  the mapping of dcterms in prov, define it as  super property of prov:wasRevisionOf as it can be other than a revision (e.g., "West Side Story" is a version (adaptation) of "Romeo and Juliet")**.  
+
+
+
 ### PROV
 PROV provides the following terms to express information pertaining to Versioning:
 -   [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) indicates a revision, which is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. Revision is a particular case of derivation.
@@ -23,7 +33,7 @@ PROV provides the following terms to express information pertaining to Versionin
 -   (Pros) Prov is a well-known w3c rec;
 -   (Pros) prov offers  [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) , which is also qualified by using  [prov:Revision](https://www.w3.org/TR/prov-o/#Revision) and    [prov:qualifiedRevision](https://www.w3.org/TR/prov-o/#qualifiedRevision).  It is coherently defined as a sub relation of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom), which is a sub properties of [prov:qualifiedInfluence](https://www.w3.org/TR/prov-o/#qualifiedInfluence);
 -  (Pros) A non normative mapping with Dcterms exist;
--   (???) How prov:wasRevisionOf is fitting with dcat:Relationships?
+-   (???) Perhaps we need to discuss how prov:wasRevisionOf  fits with dcat:Relationships?
 
 ### PAV
 Resources:
@@ -74,7 +84,7 @@ This property is normally used in a functional way, although PAV does not formal
 -   (cons) It is not very clear the distinction between the PAV properties (pav:previousVersion, pav:derivedFrom) and the PROV’s counterparts. What does PAV properties add to PROV’s? Also PAV has no qualified counterparts. 
 -  (???) PAV provides  different kind of roles for contributors whcih are embedded in specific properties (e.g. pav:authoredBy, pav:curatedBy). I wonder if these roles  can conflict with roles provided by other metadata standards, as at some extend the roles are community dependent.
 -   (cons) due to the previous assumption. It ignores the dcterms:replaces, which links A related resource that is supplanted, displaced, or superseded by the described resource.
--   (cons) It is not a “standard”. Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the replations and defining the equivalence or subproperies to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes some parts and not other form PAV might result in a quite confusing picture fore readers..
+-   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the replations and defining the equivalence or subproperies to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes some parts and not other form PAV might result in a quite confusing picture fore readers..
 
 ### ADMS
 ADMS provides these terms to express information pertaining to Versioning:
@@ -85,7 +95,7 @@ ADMS provides these terms to express information pertaining to Versioning:
 
 **Pros and cons**:
 -   (Pros) it is simple, it provides adms:versionNotes, which might provide a base for meeting  [Issue #89](https://github.com/w3c/dxwg/issues/89) 
--   (Pros) I t is offered in the W3C family, that implies the same stability that we have for DCAT
+-   (Pros) It is offered in the W3C family, that implies the same stability that we have for DCAT
 -   (Pros) DCAT already use some terms of ADMS for identifies
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
 -   (Cons) it does not relates with dctems, and prov for the part related to versioning
@@ -136,6 +146,8 @@ There is a relation between two resources when the former replaces or displaces 
 The term dcterms:isReplacedBy would produce a similar mapping, inverting the roles of document and document2.
 
 
+
+ 
 # Design Considerations
 DCAT 2 already acknowledges that 
 - Versioning can be applied to any of the first-class citizens DCAT resources including Catalogs, Datasets, Distributions. 
@@ -144,20 +156,26 @@ DCAT 2 already acknowledges that
 
 Ideally, DCAT 3  might want to consider further desiderata, for example
 -  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. 
-- **Desiderata 2**: Both unqualified and qualify relations might be required for versioning. 
+- **Desiderata 2**: Both unqualified and qualify relations might be required for versioning.  The idea could be unqualified relations provide a quick way to assert minimal facts about versioning, while qualified relation allows a more extensive descriptions inducing n-ary relations.
+-  **Desiderata 3**:  DCAT 3 should provides feasable "mechanics" (possibly, the simplest implementable with in SPARQL or OWL reasoning) for answering to the following competency questions:
+	 -  Is X the more updated version of Y?
+	 - What is the latest version of Y? Is X the most updated version of Y?
+	 -  What is the difference between version X1 and X2? 
+
 
 ## Design solutions to explore
 We might want to discuss and build upon distinct technical solutions:
 
-**Soultion A**: To use PAV as it is. Though, it is not a "standard".  
+**Soultion A**: To use PAV as it is. Though,  there are many cons to discuss and overcome.
 
-**Solution B**: To solve the issue about terms from vocabularies that are not standard or stable enough,  DCAT could mint terms from existing vocabularies and hamonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes.
+**Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and hamonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, and tries to save the best from each approach. 
     
-**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom,)
+**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterparts as a starting point and complement them with light guidelines references about how to use the semanticversioning, diff of versions, ect. 
 
-Anyway, in order to meet desiderata 1, we should complement exiting mappings and relate the proposed solution with other vocabularies. 
+Anyway, in order to meet desiderata 1, we should complement exiting mappings and relate the adopted solution with other vocabularies. 
+
     
-For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job 
+For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job as domain and community dependent  already written in DCAT2. Perhaps some general suggestion might be provided relying on DWBP.
 
- For [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier - Depending on the vocabulary chosen we  can adopt  owl:versionInfo or  pav:version, for expressing string in line with  the semantic versioniong.
+ For [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier - Depending on the vocabulary chosen we  can adopt  owl:versionInfo or  pav:version, for expressing string in line with  the semantic versioning.
 
