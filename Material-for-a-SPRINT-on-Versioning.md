@@ -9,6 +9,242 @@ A short compendium of existing vocabularies in respect to Versioning.
 
 The pros and cons are a starting point to help the group in comparing existing solutions, and to understand if there is one specific vocabulary that can be adopted for modeling versioning or we need to provide new terms in DCAT.
 
+### Summary table
+
+The following table lists terms from relevant vocabularies, tentatively grouped by versioning aspects. Terms on the same row are not necessary equivalent or linked via a super-/sub-property relationship; rather, they provide different options for describing a versioning aspect. Moreover, the listed versioning aspects are just tentative, and meant for discussion - including whether they should be actually considered as related to "versioning" (e.g., the "derivation" aspect may not fit into this category, as it is very generic, and it covers also cases that are usually not considered in scope with versioning).
+
+<table>
+<thead>
+<tr>
+<th>Versioning aspect</th>
+<th>OWL</th>
+<th>DCTERMS</th>
+<th>PROV-O</th>
+<th>PAV</th>
+<th>ADMS</th>
+<th>FRBR (TBD)</th>
+<th>DataCite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Version information</td>
+<td><a href="https://www.w3.org/TR/owl-ref/#versionInfo-def"><code>owl:versionInfo</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://pav-ontology.github.io/pav/#d4e869"><code>pav:version</code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-versionnotes"><code>adms:versionNotes</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Version</code></td>
+</tr>
+<tr>
+<td rowspan="10">Resource status / lifecycle</td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-status"><code>adms:status</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/dateAccepted"><code>dcterms:dateAccepted</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Accepted</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/available"><code>dcterms:available</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Available</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/dateCopyrighted"><code>dcterms:dateCopyrighted</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Copyrighted</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/created"><code>dcterms:created</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Created</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/dateSubmitted"><code>dcterms:dateSubmitted</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Submitted</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/modified"><code>dcterms:modified</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Updated</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/valid"><code>dcterms:valid</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Valid</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Collected</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Withdrawn</code></td>
+</tr>
+<tr>
+<td rowspan="4">Variation</td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td rowspan="4"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
+<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://www.w3.org/TR/vocab-adms/#adms-translation"><code>adms:translation</code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-translation"><code>frbr:translation</code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-translationOf"><code>frbr:translationOf</code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-alternateOf"><code>frbr:alternateOf</code></a></td>
+<td><code>IsVariantFormOf</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-alternate"><code>frbr:alternate</code></a></td>
+<td><code>IsOriginalFormOf</code></td>
+</tr>
+<tr>
+<td rowspan="6">Earlier/later versions</td>
+<td rowspan="3"><a href=""><code></code></a></td>
+<td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion"><code>dcterms:hasVersion</code></a></td>
+<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
+<td><a href="https://pav-ontology.github.io/pav/#d4e375"><code>pav:hasVersion</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>HasVersion</code></td>
+</tr>
+<tr>
+<td><a href="https://pav-ontology.github.io/pav/#d4e375"><code>pav:hasEarlierVersion</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td><a href="https://pav-ontology.github.io/pav/#d4e459"><code>pav:previousVersion</code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-prev"><code>adms:prev</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsNewVersionOf</code></td>
+</tr>
+<tr>
+<td rowspan="3"><a href=""><code></code></a></td>
+<td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf"><code>dcterms:isVersionOf</code></a></td>
+<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#hadRevision"><code>prov:hadRevision</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsVersionOf</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-next"><code>adms:next</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsPreviousVersionOf</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-last"><code>adms:last</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td rowspan="2">Supersession</td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces"><code>dcterms:replaces</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Obsoletes</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy"><code>dcterms:isReplacedBy</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsObsoletedBy</code></td>
+</tr>
+<tr>
+<td rowspan="2">Derivation</td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source"><code>dcterms:source</code></a></td>
+<td><a href="https://www.w3.org/TR/prov-o/#wasDerivedFrom"><code>prov:wasDerivedFrom</code></a></td>
+<td><a href="https://pav-ontology.github.io/pav/#d4e339"><code>pav:derivedFrom</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsDerivedFrom</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/prov-o/hadDerivation#"><code>prov:hadDerivation</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>IsSourceOf</code></td>
+</tr>
+</tbody>
+</table>
+
 ### DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
 - [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
