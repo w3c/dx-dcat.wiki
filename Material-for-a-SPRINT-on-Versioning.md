@@ -23,28 +23,37 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <th>PAV</th>
 <th>ADMS</th>
 <th>FRBR (TBD)</th>
+<th>Registry / Version</th>
 <th>DataCite</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Version information</td>
+<td rowspan="2">Version information</td>
+<td rowspan="2"><a href="https://www.w3.org/TR/owl-ref/#versionInfo-def"><code>owl:versionInfo</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://pav-ontology.github.io/pav/#d4e869"><code>pav:version</code></a></td>
 <td><a href="https://www.w3.org/TR/owl-ref/#versionInfo-def"><code>owl:versionInfo</code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href="https://pav-ontology.github.io/pav/#d4e869"><code>pav:version</code></a></td>
-<td><a href="https://www.w3.org/TR/vocab-adms/#adms-versionnotes"><code>adms:versionNotes</code></a></td>
-<td><a href=""><code></code></a></td>
-<td><code>Version</code></td>
+<td rowspan="2"><a href="https://www.w3.org/TR/owl-ref/#versionInfo-def"><code>owl:versionInfo</code></a></td>
+<td rowspan="2"><code>Version</code></td>
 </tr>
 <tr>
-<td rowspan="10">Resource status / lifecycle</td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/vocab-adms/#adms-versionnotes"><code>adms:versionNotes</code></a></td>
+<td><a href=""><code></code></a></td>
+</tr>
+<tr>
+<td rowspan="11">Resource status / lifecycle</td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://www.w3.org/TR/vocab-adms/#adms-status"><code>adms:status</code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href="http://epimorphics.com/public/vocabulary/Registry.html#status"><code>reg:status</code></a></td>
 <td><code></code></td>
 </tr>
 <tr>
@@ -54,11 +63,13 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/dateAccepted"><code>dcterms:dateAccepted</code></a></td>
 <td><code>Date/Accepted</code></td>
 </tr>
 <tr>
 <td><a href=""><code></code></a></td>
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/available"><code>dcterms:available</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
@@ -72,6 +83,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code>Date/Copyrighted</code></td>
 </tr>
 <tr>
@@ -79,6 +91,17 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/created"><code>dcterms:created</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code>Date/Created</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/issued"><code>dcterms:issued</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/issued"><code>dcterms:issued</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><code>Date/Created</code></td>
@@ -90,6 +113,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/dateSubmitted"><code>dcterms:dateSubmitted</code></a></td>
 <td><code>Date/Submitted</code></td>
 </tr>
 <tr>
@@ -97,8 +121,9 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/modified"><code>dcterms:modified</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/modified"><code>dcterms:modified</code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/modified"><code>dcterms:modified</code></a></td>
 <td><code>Date/Updated</code></td>
 </tr>
 <tr>
@@ -108,9 +133,11 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href="http://purl.org/linked-data/version#interval"><code>version:interval</code></a></td>
 <td><code>Date/Valid</code></td>
 </tr>
 <tr>
+<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
@@ -126,6 +153,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code>Date/Withdrawn</code></td>
 </tr>
 <tr>
@@ -133,63 +161,85 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td rowspan="4"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
-<td><a href=""><code></code></a></td>
+<td rowspan="4"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
 <td rowspan="2"><a href="https://www.w3.org/TR/vocab-adms/#adms-translation"><code>adms:translation</code></a></td>
 <td><a href="https://vocab.org/frbr/core#term-translation"><code>frbr:translation</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code></code></td>
 </tr>
 <tr>
-<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://vocab.org/frbr/core#term-translationOf"><code>frbr:translationOf</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code></code></td>
 </tr>
 <tr>
-<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://vocab.org/frbr/core#term-alternateOf"><code>frbr:alternateOf</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code>IsVariantFormOf</code></td>
 </tr>
 <tr>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
 <td><a href="https://vocab.org/frbr/core#term-alternate"><code>frbr:alternate</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code>IsOriginalFormOf</code></td>
 </tr>
 <tr>
-<td rowspan="6">Earlier/later versions</td>
-<td rowspan="3"><a href=""><code></code></a></td>
-<td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion"><code>dcterms:hasVersion</code></a></td>
-<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
+<td rowspan="9">Earlier/later versions</td>
+<td><a href=""><code></code></a></td>
+<td rowspan="6"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion"><code>dcterms:hasVersion</code></a></td>
+<td rowspan="6"><a href="https://www.w3.org/TR/prov-o/#hadRevision"><code>prov:hadRevision</code></a></td>
+<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion"><code>dcterms:hasVersion</code></a></td>
+<td><a href=""><code></code></a></td>
+<td rowspan="6"><a href="https://vocab.org/frbr/core#term-revision"><code>frbr:revision</code></a></td>
+<td><a href=""><code></code></a></td>
+<td rowspan="5"><code>HasVersion</code></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/prov-o/#hadRevision"><code>prov:hadRevision</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
 <td><a href="https://pav-ontology.github.io/pav/#d4e375"><code>pav:hasVersion</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td><code>HasVersion</code></td>
 </tr>
 <tr>
+<td><a href=""><code></code></a></td>
+<td><a href="https://pav-ontology.github.io/pav/#d4e359"><code>pav:hasCurrentVersion</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="http://purl.org/linked-data/version#currentVersion"><code>version:currentVersion</code></a></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
 <td><a href="https://pav-ontology.github.io/pav/#d4e375"><code>pav:hasEarlierVersion</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td><code></code></td>
 </tr>
 <tr>
+<td><a href=""><code></code></a></td>
 <td><a href="https://pav-ontology.github.io/pav/#d4e459"><code>pav:previousVersion</code></a></td>
 <td><a href="https://www.w3.org/TR/vocab-adms/#adms-prev"><code>adms:prev</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><code>IsNewVersionOf</code></td>
 </tr>
 <tr>
-<td rowspan="3"><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf"><code>dcterms:isVersionOf</code></a></td>
-<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#hadRevision"><code>prov:hadRevision</code></a></td>
+<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
+<td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-revisionOf"><code>frbr:revisionOf</code></a></td>
+<td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf"><code>dcterms:isVersionOf</code></a></td>
 <td><code>IsVersionOf</code></td>
 </tr>
 <tr>
@@ -205,23 +255,41 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><code></code></td>
 </tr>
 <tr>
-<td rowspan="2">Supersession</td>
+<td rowspan="4">Supersession</td>
+<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces"><code>dcterms:replaces</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces"><code>dcterms:replaces</code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><code>Obsoletes</code></td>
+<td rowspan="2"><code>Obsoletes</code></td>
 </tr>
 <tr>
 <td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href="http://epimorphics.com/public/vocabulary/Registry.html#predecessor"><code>reg:predecessor</code></a></td>
+</tr>
+<tr>
+<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy"><code>dcterms:isReplacedBy</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy"><code>dcterms:isReplacedBy</code></a></td>
+<td rowspan="2"><code>IsObsoletedBy</code></td>
+</tr>
+<tr>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td><code>IsObsoletedBy</code></td>
+<td><a href=""><code></code></a></td>
+<td><a href="http://epimorphics.com/public/vocabulary/Registry.html#successor"><code>reg:successor</code></a></td>
 </tr>
 <tr>
 <td rowspan="2">Derivation</td>
@@ -231,12 +299,14 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href="https://pav-ontology.github.io/pav/#d4e339"><code>pav:derivedFrom</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
 <td><code>IsDerivedFrom</code></td>
 </tr>
 <tr>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://www.w3.org/TR/prov-o/hadDerivation#"><code>prov:hadDerivation</code></a></td>
+<td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
