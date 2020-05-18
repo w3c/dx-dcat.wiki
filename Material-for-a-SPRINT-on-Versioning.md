@@ -226,7 +226,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 </tr>
 <tr>
-<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/owl-ref/#priorVersion-def"><code>owl:priorVersion</code></a></td>
 <td><a href="https://pav-ontology.github.io/pav/#d4e459"><code>pav:previousVersion</code></a></td>
 <td><a href="https://www.w3.org/TR/vocab-adms/#adms-prev"><code>adms:prev</code></a></td>
 <td><a href=""><code></code></a></td>
@@ -254,6 +254,29 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><code></code></td>
 </tr>
+
+<tr>
+<td rowspan="2">Compatibility</td>
+<td><a href="https://www.w3.org/TR/owl-ref/#backwardCompatibleWith-def"><code>owl:backwardCompatibleWith</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code></code></td>
+</tr>
+<tr>
+<td><a href="https://www.w3.org/TR/owl-ref/#incompatibleWith-def"><code>owl:incompatibleWith</code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><a href=""><code></code></a></td>
+<td><code></code></td>
+</tr>
+
 <tr>
 <td rowspan="4">Supersession</td>
 <td><a href=""><code></code></a></td>
