@@ -47,7 +47,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 </tr>
 <tr>
 <td rowspan="11">Resource status / lifecycle</td>
-<td><a href=""><code></code></a></td>
+<td><a href="https://www.w3.org/TR/owl-ref/#Deprecation"><code>owl:DeprecatedClass</code></a>, <a href="https://www.w3.org/TR/owl-ref/#Deprecation"><code>owl:DeprecatedProperty</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
