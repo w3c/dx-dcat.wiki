@@ -317,7 +317,16 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 
 ### OWL 
 
-References: https://www.w3.org/TR/owl-ref/
+References: https://www.w3.org/TR/owl-ref/#versionInfo-def
+OWL offers a set of properties for versioning.   owl:imports, owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith.  The ontology-import construct owl:imports and the ontology-versioning constructs owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith are defined in the OWL vocabulary as instances of the OWL built-in class owl:OntologyProperty. **Instances of owl:OntologyProperty must have the class owl:Ontology as their domain and range.**
+
+The only property not assuming owl:Ontology as domain is owl:versionInfo
+- [owl:versionInfo](https://www.w3.org/TR/owl-ref/#versionInfo-def): An owl:versionInfo statement generally has as its object a string giving information about this version, for example RCS/CVS keywords. This statement does not contribute to the logical meaning of the ontology other than that given by the RDF(S) model theory. **Although this property is typically used to make statements about ontologies, it may be applied to any OWL construct**. For example, one could attach an owl:versionInfo statement to an OWL class. 
+
+**Pros and cons**
+- (cons) With the exception of owl:versionInfo, the properties for versioning are meant for ontologies.
+- (pros) owl:versionInfo is a term coming from a solid rec, which is already suggested for representing versionInfo in a wider context (see for example [Data on the Web Best practices examples for versioning](https://www.w3.org/TR/dwbp/#dataVersioning) 
+
 
 ### DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
