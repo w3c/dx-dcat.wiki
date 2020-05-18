@@ -315,6 +315,10 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 </tbody>
 </table>
 
+### OWL 
+
+References: https://www.w3.org/TR/owl-ref/
+
 ### DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
 - [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
@@ -408,6 +412,13 @@ ADMS provides these terms to express information pertaining to Versioning:
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
 -   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
   
+### FRBR
+
+References: https://vocab.org/frbr/core#
+
+### Registry / Version	
+
+References: https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts
 
 ### Datacite:
 
