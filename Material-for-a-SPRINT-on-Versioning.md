@@ -448,6 +448,10 @@ ADMS provides these terms to express information pertaining to Versioning:
 
 References: https://vocab.org/frbr/core#
 
+**Pros and cons**
+- ( ) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines?
+- () 
+
 ### Registry / Version	
 
 References: https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts
