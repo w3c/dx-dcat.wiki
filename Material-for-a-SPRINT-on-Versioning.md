@@ -445,10 +445,30 @@ ADMS provides these terms to express information pertaining to Versioning:
 -   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
   
 ### FRBR
-
 References: https://vocab.org/frbr/core#
 
-**Pros and cons**
+The FRBR relies on a  conceptual model that consists of Four-level: Work, Expression, Manifestation, Item.
+Represented as four disjoint classes:
+- [frbr:Work](https://vocab.org/frbr/core#term-Work): An abstract notion of an artistic or intellectual creation. 
+- [frbr:Expression](https://vocab.org/frbr/core#term-Expression): A realization of a single work usually in a physical form.
+- [frbr:Manifestation](https://vocab.org/frbr/core#term-Manifestation): The physical embodiment of one or more expressions.
+- [frbr:Item](https://vocab.org/frbr/core#term-Item): An exemplar of a single manifestation. 
+
+Applying some versioning properties to an object implies belonging to a certain class. 
+
+Examples of properties inducing to be a [frbr:Expression](https://vocab.org/frbr/core#term-Expression)
+- [frbr:translation](https://vocab.org/frbr/core#term-translation): Having a frbr:translation implies being something that, amongst other things, is a frbr:Expression. So being a [frbr:translationOf](https://vocab.org/frbr/core#term-translationOf) which is the inverse of frbr:translation.
+- [frbr:revision](https://vocab.org/frbr/core#term-revision)  Having a frbr:revision implies being something that, amongst other things, is a frbr:Expression [frbr:revisionOf](https://vocab.org/frbr/core#term-revisionOf]
+
+Examples of properties inducing to be a [frbr:Manifestation]
+- [frbr:alternate](https://vocab.org/frbr/core#term-alternate): Having a frbr:alternate implies being something that, amongst other things, is a frbr:Manifestation. So does its inverse  [frbr:alternateOf](https://vocab.org/frbr/core#term-alternateOf)
+
+Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/frbr/core#term-Work) or a  [frbr:Expression](https://vocab.org/frbr/core#term-Expression):
+- [frbr:successor](https://vocab.org/frbr/core#term-successor): Having a frbr:successor implies being something that, amongst other things, is a frbr:Work or a frbr:Expression.
+
+
+
+** Question to think about**
 - ( ) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines?
 - () 
 
