@@ -384,7 +384,7 @@ Resources:
 - Ciccarese, P., Soiland-reyes, S., Belhajjame, K., Gray, A.J.G., Goble, C., Clark, T.: PAV ontology : provenance, authoring and versioning. 1–22 (2013).
 - [https://pav-ontology.github.io/pav/](https://pav-ontology.github.io/pav/)
 
-PAV somehow distinguishes between long-living unversioned  resources and more specific "versioned resources".
+PAV somehow distinguishes between long-living unversioned resources and more specific "versioned resources".
 
 **For versioned resources,**  PAV provides the following properties:
 - [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) indicates the previous version of a resource in a lineage. For instance, a news article updated to correct factual information would point to the previous version of the article with [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) . If however, the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339).
@@ -564,7 +564,7 @@ We might want to discuss and build upon distinct technical solutions:
 
 **Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and harmonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, in case we want to include terms for versioning in the normative part of DCAT and it also might save the best from each approach. 
     
-**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterpart as a starting point and complement them with light guidelines references about how to use the semantic versioning, diff of versions, etc. 
+**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterpart as a starting point and complement them with light guidelines references about how to use the semantic versioning (e.g., by owl:versionInfo), diff of versions ( e.g., by adms:versionNotes ) etc. 
 
 Anyway, in order to meet desiderata 1, we might consider providing mappings to relate the chosen DCAT solution with other highly adopted vocabularies. 
 
