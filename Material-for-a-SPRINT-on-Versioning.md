@@ -560,7 +560,7 @@ Ideally, DCAT 3  might want to consider further desiderata, for example
 ## 2.2 Design solutions to explore
 We might want to discuss and build upon distinct technical solutions:
 
-**Solution A**: To use PAV as it is. Though,  there are many cons to discuss and overcome.
+**Solution A**: To use PAV as it is. Though,  there are many [cons](https://github.com/w3c/dxwg/wiki/Material-for-a-SPRINT-on-Versioning#pros-and-cons-3) to discuss and overcome.
 
 **Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and hamonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, in case we want to include terms for versioning in the normative part of DCAT and it also might save the best from each approach. 
     
