@@ -545,14 +545,14 @@ The term dcterms:isReplacedBy would produce a similar mapping, inverting the rol
 ## 2.1 Desiderata
 DCAT 2 already acknowledges that 
 - Versioning can be applied to any of the first-class citizens DCAT resources including Catalogs, Datasets, Distributions. 
-- The notion of version is very much related to the community practices, data management policy and the workflows in place. It is up to data providers to decide when and why a new version should be released. For this reason, DCAT refrains from providing definitions or rules about when changes in a resource should turn in a new release of it.
+- The notion of version is very much related to the community practices, data management policy and the workflows in place. It is up to data providers to decide when and why a new version should be released. For this reason, DCAT refrains from providing definitions or rules about when changes in a resource should turn in a new release of it. 
 - Versioning may be understood as involving relationships between datasets, which is supported by the  [`dcat:qualifiedRelation`](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)  and described in  [§ 13.2 Relationships between datasets and other resources](https://www.w3.org/TR/vocab-dcat-2/#qualified-relationship). The class  [`dcat:Relationship`](https://www.w3.org/TR/vocab-dcat-2/#Class:Relationship)  supports providing information about the relationship and could be extended for versioning information.  
 
 Ideally, DCAT 3  might want to consider further desiderata, for example
 -  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. 
 - **Desiderata 2**: Both unqualified and qualify relations might be required for versioning.  The idea could be unqualified relations provide a quick way to assert minimal facts about versioning, while qualified relation allows more extensive descriptions inducing n-ary relations.
 -  **Desiderata 3**:  DCAT 3 should provide feasible "mechanics" (possibly, the simplest implementable within SPARQL or OWL reasoning?!?) to answer to the following competency questions:
-	 - Is X the more updated version of Y?
+	 - Is X a more updated version than Y?
 	 - What is the latest version of Y? Is X the most updated version of Y?
 	 - What is the difference between version X1 and X2? 
 
@@ -571,5 +571,5 @@ Anyway, in order to meet desiderata 1, we should complement exiting mappings and
     
 For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job as domain and community dependent already written in DCAT2. Perhaps some general suggestions might be provided relying on DWBP.
 
- For [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier - Depending on the vocabulary chosen we  can adopt  owl:versionInfo or  pav:version, for expressing string in line with  the semantic versioning.
+ For [Issue #92](https://github.com/w3c/dxwg/issues/92) - Version identifier - Depending on the vocabulary chosen we can adopt owl:versionInfo or  pav:version, for expressing string in line with the semantic versioning.
 
