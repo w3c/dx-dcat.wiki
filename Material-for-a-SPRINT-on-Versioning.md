@@ -566,7 +566,7 @@ We might want to discuss and build upon distinct technical solutions:
     
 **Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterpart as a starting point and complement them with light guidelines references about how to use the semantic versioning, diff of versions, etc. 
 
-Anyway, in order to meet desiderata 1, we might consider providing mappings to relate the adopted solution with other highly adopted vocabularies. 
+Anyway, in order to meet desiderata 1, we might consider providing mappings to relate the chosen DCAT solution with other highly adopted vocabularies. 
 
     
 For [Issue #90](https://github.com/w3c/dxwg/issues/90) - Version definition -   Not DCAT job as domain and community dependent already written in DCAT2. Perhaps some general suggestions might be provided relying on DWBP.
