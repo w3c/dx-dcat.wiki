@@ -551,22 +551,23 @@ DCAT 2 already acknowledges that
 - Versioning may be understood as involving relationships between datasets, which is supported by the  [`dcat:qualifiedRelation`](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)  and described in  [§ 13.2 Relationships between datasets and other resources](https://www.w3.org/TR/vocab-dcat-2/#qualified-relationship). The class  [`dcat:Relationship`](https://www.w3.org/TR/vocab-dcat-2/#Class:Relationship)  supports providing information about the relationship and could be extended for versioning information.  
 
 Ideally, DCAT 3  might want to consider further desiderata, for example
--  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. 
+-  **Desiderata 1**: DCAT should acknowledge and interoperate with vocabularies (DCTERMS, ADMS, PAV, PROV), which are already in use. Possibly providing a sort of lingua franca for versioning. 
 - **Desiderata 2**: Both unqualified and qualify relations might be required for versioning.  The idea could be unqualified relations provide a quick way to assert minimal facts about versioning, while qualified relation allows more extensive descriptions inducing n-ary relations.
 -  **Desiderata 3**:  DCAT 3 should provide feasible "mechanics" (possibly, the simplest implementable within SPARQL or OWL reasoning?!?) to answer to the following competency questions:
 	 - Is X a more updated version than Y?
 	 - What is the latest version of Y? Is X the most updated version of Y?
-	 - What is the difference between version X1 and X2? 
-
+	 - What is the difference between version X1 and X2?
+         - ...
+ 
 
 ## 2.2 Design solutions to explore
 We might want to discuss and build upon distinct technical solutions:
 
-**Solution A**: To use PAV as it is. Though,  there are many [cons](https://github.com/w3c/dxwg/wiki/Material-for-a-SPRINT-on-Versioning#pros-and-cons-3) to discuss and overcome.
+**Solution A**: To use PAV as it is. Though, there are many [cons](https://github.com/w3c/dxwg/wiki/Material-for-a-SPRINT-on-Versioning#pros-and-cons-3) to discuss and overcome.
 
-**Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and harmonize them. For example, we can created  three equivalent PAV properties in DCAT ( dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, in case we want to include terms for versioning in the normative part of DCAT and it also might save the best from each approach. 
+**Solution B**: Cherry-picking from different vocabularies. DCAT could mint terms from existing vocabularies and harmonize them. For example, we can created three equivalent PAV properties in DCAT (dcat:previousVersion, dcat:hasEarlierVersion, dcat:derivedFrom) and one dcat:versionNotes which mimics adms:versionNotes. This will solve the issue about terms from vocabularies that are not standard or stable enough, in case we want to include terms for versioning in the normative part of DCAT and it also might save the best from each approach. 
     
-**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterpart as a starting point and complement them with light guidelines references about how to use the semantic versioning (e.g., by owl:versionInfo), diff of versions ( e.g., by adms:versionNotes ) etc. 
+**Solution C:** to use Prov properties (prov:wasRevisionOf, prov:wasDerivedFrom) which have a qualified counterpart as a starting point and complement them with light guidelines references about how to use the semantic versioning (e.g., by owl:versionInfo), diff of versions ( e.g., by adms:versionNotes), etc. 
 
 Anyway, in order to meet desiderata 1, we might consider providing mappings to relate the chosen DCAT solution with other highly adopted vocabularies. 
 
