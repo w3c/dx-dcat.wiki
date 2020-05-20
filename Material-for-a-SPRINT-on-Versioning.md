@@ -377,7 +377,7 @@ PROV provides the following terms to express information pertaining to Versionin
 ### Pros and Cons
 -   (Pros) Prov is a well-known w3c rec;
 -   (Pros) prov offers  [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) , which is also qualified by using  [prov:Revision](https://www.w3.org/TR/prov-o/#Revision) and    [prov:qualifiedRevision](https://www.w3.org/TR/prov-o/#qualifiedRevision).  It is coherently defined as a sub relation of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom), which is a sub properties of [prov:qualifiedInfluence](https://www.w3.org/TR/prov-o/#qualifiedInfluence);
--  (Pros) A non normative mapping with Dcterms exist;
+-  (Pros) A non-normative mapping with Dcterms exist;
 -   (???) Perhaps we need to discuss how prov:wasRevisionOf  fits with dcat:Relationships?
 
 ## 1.5 PAV
@@ -442,7 +442,7 @@ ADMS provides these terms to express information pertaining to Versioning:
 ### Pros and cons:
 -   (Pros) it is simple, it provides adms:versionNotes, which might provide a base for meeting  [Issue #89](https://github.com/w3c/dxwg/issues/89) 
 -   (Pros) It is offered in the W3C family, that implies the same stability that we have for DCAT
--   (Pros) DCAT already use some terms of ADMS for identifies
+-   (Pros) DCAT already uses some terms of ADMS for identifies
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
 -   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
 - ...
@@ -471,7 +471,7 @@ Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/fr
 
 ### Pros and cons:
 - (??) FRBR is for bibliographic records. 
-- (??) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines? 
+- (??) It relies on a four-level structure (Work, Expression; Manifestation; Item), which may be subject to interpretation when implementing it outside the artistic and intellectual creations. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines? 
 
 ## 1.8 Registry / Version	
 
@@ -495,9 +495,9 @@ Other terms might be relevant .
 
 ### Pros and cons
 - (pros)  it somehow relates to DCTERM and PAV though I haven't found explicit mapping ( same relation names implies same semantics?)
-- (cons) XML,  not in RDF
+- (cons) XML,  not in RDF (though, http://www.sparontologies.net/ontologies/datacite provides an independent RDF translation for a previous version 3.1.)
 - (cons) no mapping with prov
-- 
+
 
 
 ## 1.10 Mappings DCTerms - Prov
@@ -510,7 +510,6 @@ The following mappings are copied from [https://www.w3.org/TR/prov-dc/#provenanc
 
 
 - [prov:wasRevisionOf](http://www.w3.org/TR/prov-o/#wasRevisionOf)  rdfs:subPropertyOf  [dcterms:isVersionOf](http://purl.org/dc/terms/isVersionOf)   prov:wasRevisionOf is more restrictive in the sense that it refers to a revised version of a resource, while dcterms:isVersionOf involves versions, editions or adaptations of the original resource. As an example, "West Side Story" is a version (adaptation) of "Romeo and Juliet", but not a revision.
-
   
 
 ### Mapping dcterms:replaces with Prov
