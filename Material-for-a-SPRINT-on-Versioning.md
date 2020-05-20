@@ -4,12 +4,12 @@ This page collects preparatory material for group discussion about [Versioning](
 
 [Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/_edit) provides a discussion of the issues about Versioning, which might need some refresh.
 
-## Overview  of existing vocabularies
+# 1 - Overview  of existing vocabularies
 A short compendium of existing vocabularies in respect to Versioning.  
 
 The pros and cons are a starting point to help the group in comparing existing solutions, and to understand if there is one specific vocabulary that can be adopted for modeling versioning or we need to provide new terms in DCAT.
 
-### Summary table
+## 1.1 Summary table
 
 The following table lists terms from relevant vocabularies, tentatively grouped by versioning aspects. Terms on the same row are not necessary equivalent or linked via a super-/sub-property relationship; rather, they provide different options for describing a versioning aspect. Moreover, the listed versioning aspects are just tentative, and meant for discussion - including whether they should be actually considered as related to "versioning" (e.g., the "derivation" aspect may not fit into this category, as it is very generic, and it covers also cases that are usually not considered in scope with versioning).
 
@@ -338,7 +338,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 </tbody>
 </table>
 
-### OWL 
+## 1.2 OWL 
 
 References: https://www.w3.org/TR/owl-ref/#versionInfo-def
 OWL offers a set of properties for versioning.   owl:imports, owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith.  The ontology-import construct owl:imports and the ontology-versioning constructs owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith are defined in the OWL vocabulary as instances of the OWL built-in class owl:OntologyProperty. **Instances of owl:OntologyProperty must have the class owl:Ontology as their domain and range.**
@@ -351,7 +351,7 @@ The only property not assuming owl:Ontology as domain is owl:versionInfo
 - (pros) owl:versionInfo is a term coming from a solid rec, which is already suggested for representing versionInfo in a wider context (see for example [Data on the Web Best practices examples for versioning](https://www.w3.org/TR/dwbp/#dataVersioning) 
 
 
-### DCTerms
+## 1.3 DCTerms
 DCTerms provides the following terms to express information pertaining to Versioning:
 - [dcterms:hasVersion](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion) links a related resource that is a version, edition, or adaptation of the described resource, to be used with entities not literals.  Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isVersionOf](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf).
 - [dcterms:replaces](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/replaces) links a related resource that is supplanted, displaced, or superseded by the described resource. This property is intended to be used with non-literal values. This property is an inverse property of [dcterms:isReplacedBy](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isReplacedBy).
@@ -367,7 +367,7 @@ All the above are **sub-property** of
 
 
 
-### PROV
+## 1.4 PROV
 PROV provides the following terms to express information pertaining to Versioning:
 -   [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) indicates a revision, which is a derivation for which the resulting entity is a revised version of some original. The implication here is that the resulting entity contains substantial content from the original. Revision is a particular case of derivation.
 	-  It is a **subproperty** of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom),  the **inverse of** prov:hadRevision;
@@ -379,7 +379,7 @@ PROV provides the following terms to express information pertaining to Versionin
 -  (Pros) A non normative mapping with Dcterms exist;
 -   (???) Perhaps we need to discuss how prov:wasRevisionOf  fits with dcat:Relationships?
 
-### PAV
+## 1.5 PAV
 Resources:
 - Ciccarese, P., Soiland-reyes, S., Belhajjame, K., Gray, A.J.G., Goble, C., Clark, T.: PAV ontology : provenance, authoring and versioning. 1–22 (2013).
 - [https://pav-ontology.github.io/pav/](https://pav-ontology.github.io/pav/)
@@ -430,7 +430,7 @@ This property is normally used in a functional way, although PAV does not formal
 -   (cons) due to the previous assumption. It ignores the dcterms:replaces, which links A related resource that is supplanted, displaced, or superseded by the described resource.
 -   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the relations and defining the equivalence or sub-properties to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes from PAV some parts and not other might result in a quite confusing picture fore readers.
 
-### ADMS
+## 1.6 ADMS
 ADMS provides these terms to express information pertaining to Versioning:
 -  [adms:prev](https://www.w3.org/TR/vocab-adms/#adms-prev): A link to the previous version of the Asset, sub property of [xhv:prev](http://www.w3.org/1999/xhtml/vocab#prev), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:next](https://www.w3.org/TR/vocab-adms/#adms-next): A link to the next version of the Asset, subproperty of [xhv:next](http://www.w3.org/1999/xhtml/vocab#next), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
@@ -444,7 +444,7 @@ ADMS provides these terms to express information pertaining to Versioning:
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
 -   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
   
-### Functional Requirement Bibliographic Records (FRBR)  
+## 1.7 Functional Requirement Bibliographic Records (FRBR)  
 References: https://vocab.org/frbr/core#
 
 The FRBR relies on a  conceptual model that consists of Four-level: Work, Expression, Manifestation, Item.
@@ -471,11 +471,11 @@ Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/fr
 - (??) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines?
 
 
-### Registry / Version	
+## 1.8 Registry / Version	
 
 References: https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts
 
-### Datacite:
+## 1.9 Datacite:
 
 DataCite Metadata Working Group: DataCite Metadata Schema Documentation for the Publication and Citation of Research Data. Version 4.3. (2019). [https://schema.datacite.org/meta/kernel-4.3/](https://schema.datacite.org/meta/kernel-4.3/)
 DataCite  provides these terms to express information pertaining to Versioning:
@@ -498,11 +498,11 @@ Other terms might be relevant .
 - 
 
 
-### Mappings DCTerms - Prov
+## 1.10 Mappings DCTerms - Prov
 
 The following mappings are copied from [https://www.w3.org/TR/prov-dc/#provenance-in-dublin-core](https://www.w3.org/TR/prov-dc/#provenance-in-dublin-core)
 
-#### Mapping dcterms:isVersionOf and dcterms:hasVersion with Prov
+### Mapping dcterms:isVersionOf and dcterms:hasVersion with Prov
 
 - [dcterms:hasVersion](http://purl.org/dc/terms/hasVersion) rdfs:subPropertyOf [prov:hadRevision](http://www.w3.org/TR/prov-o/#inverse-names-table),  Inverse property of dcterms:isVersionOf.
 
@@ -511,7 +511,7 @@ The following mappings are copied from [https://www.w3.org/TR/prov-dc/#provenanc
 
   
 
-#### Mapping dcterms:replaces with Prov
+### Mapping dcterms:replaces with Prov
 
 There is a relation between two resources when the former replaces or displaces the latter. However, we can't always assume the replacement is derived from the former resource, because the replacement could have existed and been generated independently from the original (for example, if a catalog replaces a book entitled "Introduction to provenance" with one entitled "Provenance in a nutshell). Therefore the "replace" Activity uses a specialization of the replaced entity (_:oldEntity) and generated a specialization of the replacement (_:newEntity). These specializations model the aspect of the resource which is the subject of replacement, thus, _:newEntity was derived from _:oldEntity.
 
@@ -540,7 +540,9 @@ The term dcterms:isReplacedBy would produce a similar mapping, inverting the rol
 
 
  
-# Design Considerations
+# 2 Design Considerations
+
+## 2.1 Desiderata
 DCAT 2 already acknowledges that 
 - Versioning can be applied to any of the first-class citizens DCAT resources including Catalogs, Datasets, Distributions. 
 - The notion of version is very much related to the community practices, data management policy and the workflows in place. It is up to data providers to decide when and why a new version should be released. For this reason, DCAT refrains from providing definitions or rules about when changes in a resource should turn in a new release of it.
@@ -555,7 +557,7 @@ Ideally, DCAT 3  might want to consider further desiderata, for example
 	 - What is the difference between version X1 and X2? 
 
 
-## Design solutions to explore
+## 2.2 Design solutions to explore
 We might want to discuss and build upon distinct technical solutions:
 
 **Solution A**: To use PAV as it is. Though,  there are many cons to discuss and overcome.
