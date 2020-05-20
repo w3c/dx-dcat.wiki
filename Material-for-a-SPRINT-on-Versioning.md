@@ -346,7 +346,7 @@ OWL offers a set of properties for versioning.   owl:imports, owl:priorVersion, 
 The only property not assuming owl:Ontology as domain is owl:versionInfo
 - [owl:versionInfo](https://www.w3.org/TR/owl-ref/#versionInfo-def): An owl:versionInfo statement generally has as its object a string giving information about this version, for example RCS/CVS keywords. This statement does not contribute to the logical meaning of the ontology other than that given by the RDF(S) model theory. **Although this property is typically used to make statements about ontologies, it may be applied to any OWL construct**. For example, one could attach an owl:versionInfo statement to an OWL class. 
 
-**Pros and cons**
+### Pros and cons
 - (cons) With the exception of owl:versionInfo, the properties for versioning are meant for ontologies.
 - (pros) owl:versionInfo is a term coming from a solid rec, which is already suggested for representing versionInfo in a wider context (see for example [Data on the Web Best practices examples for versioning](https://www.w3.org/TR/dwbp/#dataVersioning) 
 
@@ -361,7 +361,7 @@ All the above are **sub-property** of
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2felements%2f1.1%2frelation)  (http://purl.org/dc/elements/1.1/relation)
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2fterms%2frelation)  (http://purl.org/dc/terms/relation)
 
-**Pros and Cons**:
+### Pros and Cons:
 - (Pros) DCTERM is a prominent, long-lasting and largely adopted, and used extended. 
 - **(Cons) dcterms:hasVersion seems not to distinguish between adaptation and version in the sense of "new release".  As result,  the mapping of dcterms in prov, define it as  super property of prov:wasRevisionOf as it can be other than a revision (e.g., "West Side Story" is a version (adaptation) of "Romeo and Juliet")**.  
 
@@ -373,7 +373,7 @@ PROV provides the following terms to express information pertaining to Versionin
 	-  It is a **subproperty** of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom),  the **inverse of** prov:hadRevision;
 	- it can be qualified with by means of [prov:Revision](https://www.w3.org/TR/prov-o/#Revision) and [prov:qualifiedRevision](https://www.w3.org/TR/prov-o/#qualifiedRevision)  
     
-**Pros and Cons**
+### Pros and Cons
 -   (Pros) Prov is a well-known w3c rec;
 -   (Pros) prov offers  [prov:wasRevisionOf](https://www.w3.org/TR/prov-o/#wasRevisionOf) , which is also qualified by using  [prov:Revision](https://www.w3.org/TR/prov-o/#Revision) and    [prov:qualifiedRevision](https://www.w3.org/TR/prov-o/#qualifiedRevision).  It is coherently defined as a sub relation of [prov:wasDerivedFrom](https://www.w3.org/TR/prov-o/#wasDerivedFrom), which is a sub properties of [prov:qualifiedInfluence](https://www.w3.org/TR/prov-o/#qualifiedInfluence);
 -  (Pros) A non normative mapping with Dcterms exist;
@@ -422,7 +422,7 @@ Similarly, it would normally be incorrect to indicate a pav:hasCurrentVersion fr
 
 This property is normally used in a functional way, although PAV does not formally restrict this.
 
-**Pros and cons**:
+### Pros and cons
 -   (pros) It considers and relates with Prov and DCterms
 -   (pros/cons) It ideally divides long-living and unversioned resources from versioning resources. pav:hasVersion, pav:hasCurrentVersion relates the unversioned res to the versioned, and are sub-properties of dcterms:hasVersion.  Not sure that division makes full-sense.
 -   (cons) It is not very clear the distinction between the PAV properties (pav:previousVersion, pav:derivedFrom) and the PROV’s counterparts. What do PAV properties add to PROV’s? Also, PAV has no qualified counterparts. 
@@ -437,7 +437,7 @@ ADMS provides these terms to express information pertaining to Versioning:
 - [adms:last](https://www.w3.org/TR/vocab-adms/#adms-last):  A link to the current or latest version of the Asset, subproperty of [xhv:last](http://www.w3.org/1999/xhtml/vocab#last), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:versionNotes](https://www.w3.org/TR/vocab-adms/#adms-versionnotes): A description of changes between this version and the previous version of the Asset, ranges in [rdfs:Literal](http://www.w3.org/2000/01/rdf-schema#Literal)
 
-**Pros and cons**:
+### Pros and cons:
 -   (Pros) it is simple, it provides adms:versionNotes, which might provide a base for meeting  [Issue #89](https://github.com/w3c/dxwg/issues/89) 
 -   (Pros) It is offered in the W3C family, that implies the same stability that we have for DCAT
 -   (Pros) DCAT already use some terms of ADMS for identifies
@@ -466,7 +466,7 @@ Examples of properties inducing to be a [frbr:Manifestation]
 Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/frbr/core#term-Work) or a  [frbr:Expression](https://vocab.org/frbr/core#term-Expression):
 - [frbr:successor](https://vocab.org/frbr/core#term-successor): Having a frbr:successor implies being something that, amongst other things, is a frbr:Work or a frbr:Expression.
 
-**Pros and cons:**
+### Pros and cons:
 - (??) FRBR is for bibliographic records. 
 - (??) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines?
 
@@ -491,7 +491,7 @@ Other terms might be relevant .
 - IsObsoletedBy 
 - Obsoletes
 
-**Pros and cons**:
+### Pros and cons
 - (pros)  it somehow relates to DCTERM and PAV though I haven't found explicit mapping ( same relation names implies same semantics?)
 - (cons) XML,  not in RDF
 - (cons) no mapping with prov
