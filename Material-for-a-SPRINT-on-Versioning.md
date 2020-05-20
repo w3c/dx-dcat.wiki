@@ -11,7 +11,7 @@ The pros and cons are a starting point to help the group in comparing existing s
 
 ## 1.1 Summary table
 
-The following table lists terms from relevant vocabularies, tentatively grouped by versioning aspects. Terms on the same row are not necessary equivalent or linked via a super-/sub-property relationship; rather, they provide different options for describing a versioning aspect. Moreover, the listed versioning aspects are just tentative, and meant for discussion - including whether they should be actually considered as related to "versioning" (e.g., the "derivation" aspect may not fit into this category, as it is very generic, and it covers also cases that are usually not considered in scope with versioning).
+The following table lists terms from relevant vocabularies, tentatively grouped by versioning aspects. Terms on the same row are not necessarily equivalent or linked via a super-/sub-property relationship; rather, they provide different options for describing a versioning aspect. Moreover, the listed versioning aspects are just tentative, and meant for discussion - including whether they should be actually considered as related to "versioning" (e.g., the "derivation" aspect may not fit into this category, as it is very generic, and it covers also cases that are usually not considered in scope with versioning).
 
 <table>
 <thead>
@@ -344,7 +344,7 @@ References: https://www.w3.org/TR/owl-ref/#versionInfo-def
 OWL offers a set of properties for versioning.   owl:imports, owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith.  The ontology-import construct owl:imports and the ontology-versioning constructs owl:priorVersion, owl:backwardCompatibleWith and owl:incompatibleWith are defined in the OWL vocabulary as instances of the OWL built-in class owl:OntologyProperty. **Instances of owl:OntologyProperty must have the class owl:Ontology as their domain and range.**
 
 The only property not assuming owl:Ontology as domain is owl:versionInfo
-- [owl:versionInfo](https://www.w3.org/TR/owl-ref/#versionInfo-def): An owl:versionInfo statement generally has as its object a string giving information about this version, for example RCS/CVS keywords. This statement does not contribute to the logical meaning of the ontology other than that given by the RDF(S) model theory. **Although this property is typically used to make statements about ontologies, it may be applied to any OWL construct**. For example, one could attach an owl:versionInfo statement to an OWL class. 
+- [owl:versionInfo](https://www.w3.org/TR/owl-ref/#versionInfo-def): An owl:versionInfo statement generally has as its object a string giving information about this version. This statement does not contribute to the logical meaning of the ontology other than that given by the RDF(S) model theory. **Although this property is typically used to make statements about ontologies, it may be applied to any OWL construct**. For example, one could attach an owl:versionInfo statement to an OWL class. 
 
 ### Pros and cons
 - (cons) With the exception of owl:versionInfo, the properties for versioning are meant for ontologies.
@@ -362,9 +362,10 @@ All the above are **sub-property** of
 -   [Relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http%3a%2f%2fpurl.org%2fdc%2fterms%2frelation)  (http://purl.org/dc/terms/relation)
 
 ### Pros and Cons:
-- (Pros) DCTERM is a prominent, long-lasting and largely adopted, and used extended. 
-- **(Cons) dcterms:hasVersion seems not to distinguish between adaptation and version in the sense of "new release".  As result,  the mapping of dcterms in prov, define it as  super property of prov:wasRevisionOf as it can be other than a revision (e.g., "West Side Story" is a version (adaptation) of "Romeo and Juliet")**.  
-
+- (Pros) DCTERM is a prominent, long-lasting and largely adopted, and extended. 
+- (Pros) A non-normative mapping with prov exist, which might provide a bridge also for qualified relations in prov.
+- **(Cons) dcterms:hasVersion seems not to distinguish between adaptation and version in the sense of "new release".  As result,  the mapping of dcterms in prov defines it as  super property of prov:wasRevisionOf as it can be other than a revision (e.g., "West Side Story" is a version (adaptation) of "Romeo and Juliet")**. 
+- (cons) missing terms for version information
 
 
 ## 1.4 PROV
@@ -387,7 +388,7 @@ Resources:
 PAV somehow distinguishes between long-living unversioned resources and more specific "versioned resources".
 
 **For versioned resources,**  PAV provides the following properties:
-- [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) indicates the previous version of a resource in a lineage. For instance, a news article updated to correct factual information would point to the previous version of the article with [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) . If however, the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339).
+- [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) indicates the previous version of a resource in a lineage. For instance, a news article updated to correct factual information would point to the previous version of the article with [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459). If however, the content has significantly changed so that the two resources no longer share lineage (say a new article that talks about the same facts), they can instead be related using [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339).
 - [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) indicates a versioned resource has an earlier version.  It is a superproperty of  [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459)  SHOULD be used if the earlier version is the direct ancestor of this version. [pav:hasEarlierVersion](https://pav-ontology.github.io/pav/#d4e375) **is transitive,** so it should not be necessary to repeat the earlier versions of an earlier version. A chain of previous versions can be declared using the subproperty [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459), implying that the previous version is also an earlier version. It might however still be useful to declare an earlier version explicitly, for instance, because it is an earlier version of high relevance or because of the complete chain of [pav:previousVersion](https://pav-ontology.github.io/pav/#d4e459) is not available.
 - [pav:derivedFrom](https://pav-ontology.github.io/pav/#d4e339) indicates derivation from a different resource. Derivation concerns itself with derived knowledge. If this resource has the same content as the other resource, but has simply been transcribed to fit a different model (like XML -> RDF or SQL -> CVS), use pav:importedFrom. If a resource was simply retrieved, use pav:retrievedFrom. If the content has however been further refined or modified, pav:derivedFrom should be used.
 - pav:version to provide a resource with a version number.
@@ -411,7 +412,7 @@ For instance, if today is 2013-12-25, then a News page can indicate a correspond
 
 "Equivalent content" is a loose definition, for instance the snapshot resource might include additional information to indicate it is a snapshot, and is not required to be immutable.
 
-Other versioned resources indicating the content at earlier times MAY be indicated with the superproperty pav:hasVersion, one of which MAY be related to the current version using pav:hasCurrentVersion:
+Other versioned resources indicating the content at earlier times MAY be indicated with the super property pav:hasVersion, one of which MAY be related to the current version using pav:hasCurrentVersion:
 
     <http://news.example.com/2013-12-25/> pav:previousVersion <http://news.example.com/2013-12-24/> .
     <http://news.example.com/> pav:hasVersion <http://news.example.com/2013-12-23/> .
@@ -426,9 +427,10 @@ This property is normally used in a functional way, although PAV does not formal
 -   (pros) It considers and relates with Prov and DCterms
 -   (pros/cons) It ideally divides long-living and unversioned resources from versioning resources. pav:hasVersion, pav:hasCurrentVersion relates the unversioned res to the versioned, and are sub-properties of dcterms:hasVersion.  Not sure that division makes full-sense.
 -   (cons) It is not very clear the distinction between the PAV properties (pav:previousVersion, pav:derivedFrom) and the PROV’s counterparts. What do PAV properties add to PROV’s? Also, PAV has no qualified counterparts. 
--  (???) PAV provides a different kind of roles for contributors which are embedded in specific properties (e.g. pav:authoredBy, pav:curatedBy). I wonder if these roles can conflict with roles provided by other metadata standards, as at some extend the roles are community-dependent.
+-  (???) PAV provides a different kind of roles for contributors which are embedded in specific properties (e.g. pav:authoredBy, pav:curatedBy). I wonder if these roles can conflict with roles provided by other metadata standards, as at some extent the roles are community-dependent.
 -   (cons) due to the previous assumption. It ignores the dcterms:replaces, which links A related resource that is supplanted, displaced, or superseded by the described resource.
--   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the relations and defining the equivalence or sub-properties to the original.. ? Also because we might use PAV for versioning, but we might be not very interested in other features such a PAV roles or other, and takes from PAV some parts and not other might result in a quite confusing picture fore readers.
+-   (cons) It is not a “standard”.  Can we suggest it as a non-normative reference? It is not a standard, not sure about its adoption, the namespace is provided by purl, perhaps we might replicate the pattern in DCAT, offering a stable house for the relations and defining the equivalence or sub-properties to the original? 
+- (cons) We might use PAV for versioning, but we might be not very interested in other features such as PAV roles or other, taking from PAV some parts and not others might result in a quite confusing picture for the adopters.
 
 ## 1.6 ADMS
 ADMS provides these terms to express information pertaining to Versioning:
@@ -443,6 +445,7 @@ ADMS provides these terms to express information pertaining to Versioning:
 -   (Pros) DCAT already use some terms of ADMS for identifies
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
 -   (Cons) it does not directly relate with DCTERMS, and prov for the part related to versioning
+- ...
   
 ## 1.7 Functional Requirement Bibliographic Records (FRBR)  
 References: https://vocab.org/frbr/core#
@@ -457,7 +460,7 @@ Represented as four disjoint classes:
 Applying some versioning properties to an object implies belonging to a certain class. 
 
 Examples of properties inducing to be a [frbr:Expression](https://vocab.org/frbr/core#term-Expression)
-- [frbr:translation](https://vocab.org/frbr/core#term-translation): Having a frbr:translation implies being something that, amongst other things, is a frbr:Expression. So being a [frbr:translationOf](https://vocab.org/frbr/core#term-translationOf) which is the inverse of frbr:translation.
+- [frbr:translation](https://vocab.org/frbr/core#term-translation): Having a frbr:translation implies being something that, amongst other things, is a frbr:Expression. So implies being a [frbr:translationOf](https://vocab.org/frbr/core#term-translationOf) which is the inverse of frbr:translation.
 - [frbr:revision](https://vocab.org/frbr/core#term-revision)  Having a frbr:revision implies being something that, amongst other things, is a frbr:Expression [frbr:revisionOf](https://vocab.org/frbr/core#term-revisionOf]
 
 Examples of properties inducing to be a [frbr:Manifestation]
@@ -468,8 +471,7 @@ Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/fr
 
 ### Pros and cons:
 - (??) FRBR is for bibliographic records. 
-- (??) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines?
-
+- (??) It relies on a Four-level structure (Work, Expression; Manifestation; Item) which may be subject to interpretation when implementing it. For example, there is more than one mapping in the case of sensor-based scientific data (e.g.,  [see  RDA document on principle and best practices for data versioning](https://www.rd-alliance.org/group/data-versioning-wg/outcomes/principles-and-best-practices-data-versioning-all-data-sets-big). How these levels map to DCAT? Is there one or more than one possible mapping to DCAT? Might the mapping be depending on the context and the specific application context and data management guidelines? 
 
 ## 1.8 Registry / Version	
 
