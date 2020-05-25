@@ -438,9 +438,12 @@ ADMS provides these terms to express information pertaining to Versioning:
 - [adms:next](https://www.w3.org/TR/vocab-adms/#adms-next): A link to the next version of the Asset, subproperty of [xhv:next](http://www.w3.org/1999/xhtml/vocab#next), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:last](https://www.w3.org/TR/vocab-adms/#adms-last):  A link to the current or latest version of the Asset, subproperty of [xhv:last](http://www.w3.org/1999/xhtml/vocab#last), range in [rdfs:Resource](http://www.w3.org/2000/01/rdf-schema#Resource)
 - [adms:versionNotes](https://www.w3.org/TR/vocab-adms/#adms-versionnotes): A description of changes between this version and the previous version of the Asset, ranges in [rdfs:Literal](http://www.w3.org/2000/01/rdf-schema#Literal)
+- [adms:status](https://www.w3.org/TR/vocab-adms/#adms_status) links the status of the Asset or Asset Distribution in the context of a particular workflow process. 
+No domain is specified for this property, so the property can be applied to entities without inferring that they are adms:Asset(s).  The range is skos:Concept. AFAIU, ADMS does not define a built-in codelist for status, so  the conceptual schema can be chosen by adopters.  
 
 ### Pros and cons:
 -   (Pros) it is simple, it provides adms:versionNotes, which might provide a base for meeting  [Issue #89](https://github.com/w3c/dxwg/issues/89) 
+- (Pros) it provides [adms:status](https://www.w3.org/TR/vocab-adms/#adms_status) which might be a starting point for solving [Issue #1238](https://github.com/w3c/dxwg/issues/1238)
 -   (Pros) It is offered in the W3C family, that implies the same stability that we have for DCAT
 -   (Pros) DCAT already uses some terms of ADMS for identifies
 -   (Cons) It is not a REC but a Working note, so we might not want to have terms for ADMS in the normative part.
