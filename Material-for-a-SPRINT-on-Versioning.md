@@ -1,8 +1,8 @@
 
 
-This page collects preparatory material for group discussion about [Versioning](https://github.com/w3c/dxwg/projects/9). It is work in progress, and it does not describe an official view of the group. 
+This page collects preparatory material for group discussion about Versioning. All the pertaining issues are included in the [versioning GitHub project](https://github.com/w3c/dxwg/projects/9). It is work in progress, and it does not describe an official view of the group. 
 
-[Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/_edit) provides a discussion of the issues about Versioning, which might need some refresh.
+[Dataset (and other DCAT) versioning](https://github.com/w3c/dxwg/wiki/Dataset-%28and-other-DCAT%29-versioning/) provides a discussion of the issues about Versioning, which might need some refresh.
 
 # 1 - Overview  of existing vocabularies
 A short compendium of existing vocabularies in respect to Versioning.  
