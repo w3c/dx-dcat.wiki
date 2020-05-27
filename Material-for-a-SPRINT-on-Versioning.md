@@ -486,7 +486,7 @@ see [documentation](https://github.com/UKGovLD/registry-core/wiki/Principles-and
 - (pros) It reused dcterms terms such as dct:replace, dct:replacedby, dct:isVersionOf
 - (pros) It provides property (reg:status) to register [status and life cycle of the items](https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts#status-and-life-cycle) which ranges into skos:Concept defined in the reg:StatusScheme. 
 - (pros) Customized life-cycle: It is possible to customize the status life-cycle by adding status values and declaring which status values can succeed or precede them. 
-- (cons) it is about registries, and so it has many terms not directly connected with data catalogs.
+- (cons) versioning vocabulary is OWL-full?!?
 
 ## 1.9 Datacite:
 
