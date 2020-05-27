@@ -480,6 +480,14 @@ Examples of properties inducing to be either  a [frbr:Work](https://vocab.org/fr
 
 References: https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts
 
+### Pros and Cons
+- (pros/cons)  Interesting solution that distinguishes between VersionedThing(s) and their Version(s), using an owl-full [version vocabulary](http://purl.org/linked-data/version#). Properties of a versioned thing that are essential to its nature (e.g. its type) are termed rigid and the version vocabulary provides a version:rigidProperty annotation to declare the rigid properties of a class of versioned things. The rigid properties MAY be stored on the base version:VersionedThing since they don’t change. All the properties of a particular version, including the rigid properties are materialized on each version:Version instance.
+see [documentation](https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts#versioned-types)
+- (pros) It reused dcterms terms such as dct:replace, dct:replacedby, dct:isVersionOf
+- (pros) It provides property (reg:status) to register [status and life cycle of the items](https://github.com/UKGovLD/registry-core/wiki/Principles-and-concepts#status-and-life-cycle) which ranges into skos:Concept defined in the reg:StatusScheme. 
+- (pros) Customized life-cycle: It is possible to customize the status life-cycle by adding status values and declaring which status values can succeed or precede them. 
+- (cons) it is about registries, and so it has many terms not directly connected with data catalogs.
+
 ## 1.9 Datacite:
 
 DataCite Metadata Working Group: DataCite Metadata Schema Documentation for the Publication and Citation of Research Data. Version 4.3. (2019). [https://schema.datacite.org/meta/kernel-4.3/](https://schema.datacite.org/meta/kernel-4.3/)
