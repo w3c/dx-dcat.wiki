@@ -104,7 +104,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/issued"><code>dcterms:issued</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td><code>Date/Created</code></td>
+<td><code>Date/Issued</code></td>
 </tr>
 <tr>
 <td><a href=""><code></code></a></td>
