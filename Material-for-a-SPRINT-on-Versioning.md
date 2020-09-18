@@ -157,26 +157,11 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><code>Date/Withdrawn</code></td>
 </tr>
 <tr>
-<td rowspan="4">Variation</td>
+<td rowspan="2">Variation</td>
 <td><a href=""><code></code></a></td>
 <td><a href=""><code></code></a></td>
-<td rowspan="4"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
-<td rowspan="4"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
-<td rowspan="2"><a href="https://www.w3.org/TR/vocab-adms/#adms-translation"><code>adms:translation</code></a></td>
-<td><a href="https://vocab.org/frbr/core#term-translation"><code>frbr:translation</code></a></td>
-<td><a href=""><code></code></a></td>
-<td><code></code></td>
-</tr>
-<tr>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href="https://vocab.org/frbr/core#term-translationOf"><code>frbr:translationOf</code></a></td>
-<td><a href=""><code></code></a></td>
-<td><code></code></td>
-</tr>
-<tr>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
+<td rowspan="2"><a href="https://www.w3.org/TR/prov-o/#alternateOf"><code>prov:alternateOf</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><a href="https://vocab.org/frbr/core#term-alternateOf"><code>frbr:alternateOf</code></a></td>
 <td><a href=""><code></code></a></td>
@@ -320,8 +305,8 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source"><code>dcterms:source</code></a></td>
 <td><a href="https://www.w3.org/TR/prov-o/#wasDerivedFrom"><code>prov:wasDerivedFrom</code></a></td>
 <td><a href="https://pav-ontology.github.io/pav/#d4e339"><code>pav:derivedFrom</code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
+<td rowspan="2"><a href="https://www.w3.org/TR/vocab-adms/#adms-translation"><code>adms:translation</code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-translation"><code>frbr:translation</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><code>IsDerivedFrom</code></td>
 </tr>
@@ -330,8 +315,7 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td><a href=""><code></code></a></td>
 <td><a href="https://www.w3.org/TR/prov-o/hadDerivation#"><code>prov:hadDerivation</code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
-<td><a href=""><code></code></a></td>
+<td><a href="https://vocab.org/frbr/core#term-translationOf"><code>frbr:translationOf</code></a></td>
 <td><a href=""><code></code></a></td>
 <td><code>IsSourceOf</code></td>
 </tr>
