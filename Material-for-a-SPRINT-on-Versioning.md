@@ -182,7 +182,10 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td rowspan="6"><a href="https://www.w3.org/TR/prov-o/#hadRevision"><code>prov:hadRevision</code></a></td>
 <td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasVersion"><code>dcterms:hasVersion</code></a></td>
 <td><a href=""><code></code></a></td>
-<td rowspan="6"><a href="https://vocab.org/frbr/core#term-revision"><code>frbr:revision</code></a></td>
+<td rowspan="6">
+<a href="https://vocab.org/frbr/core#term-revision"><code>frbr:revision</code></a> ,
+<a href="https://vocab.org/frbr/core#term-successor"><code>frbr:successor</code></a>
+</td>
 <td><a href=""><code></code></a></td>
 <td rowspan="5"><code>HasVersion</code></td>
 </tr>
@@ -223,7 +226,10 @@ The following table lists terms from relevant vocabularies, tentatively grouped 
 <td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
 <td rowspan="3"><a href="https://www.w3.org/TR/prov-o/#wasRevisionOf"><code>prov:wasRevisionOf</code></a></td>
 <td><a href=""><code></code></a></td>
-<td><a href="https://vocab.org/frbr/core#term-revisionOf"><code>frbr:revisionOf</code></a></td>
+<td>
+<a href="https://vocab.org/frbr/core#term-revisionOf"><code>frbr:revisionOf</code></a> ,
+<a href="https://vocab.org/frbr/core#term-successorOf"><code>frbr:successorOf</code></a>
+</td>
 <td rowspan="3"><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isVersionOf"><code>dcterms:isVersionOf</code></a></td>
 <td><code>IsVersionOf</code></td>
 </tr>
