@@ -1,9 +1,9 @@
 # Examples on dataset series
 
 
-We collect some examples for tuning the DCAT support for dataset series. The following examples are just note to ease the discussion and do not aim at providing official guidance on how Dataset Series must be deal with DCAT 3.
+We collect some examples for tuning the DCAT support for dataset series. The following examples are meant to ease the discussion and do not aim to provide official guidance on how Dataset Series must be dealt with DCAT 3.
 
-Let's consider an example of Dataset Series, ex:budget, and list some of the angles  of the discussion (hereafter, named "aspects"). The group has discussed most of the aspects in [issue 868](https://github.com/w3c/dxwg/issues/868) and related GitHub issues. 
+Let's consider an example of Dataset Series, ex:budget, and list some of the discussions (hereafter, named "aspects"). The group has discussed most of the aspects in [issue 868](https://github.com/w3c/dxwg/issues/868) and related GitHub issues. 
 
 ## Example 1: Time series
     #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or dcat:Resource?
@@ -31,10 +31,10 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the ang
 	          
 
 
-Other aspects we might want to consider consider:
+Other aspects we might want to consider:
 
- - #aspect  6: Should Dataset Series declare what is the varying variable? e.g., in the example, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable.      Do we wont to support  other than spatial and temporal series?   ( in the case,  we might borrow some idea such as  data structures In RDF cube? )
- - #aspect 7:  there are other types of data aggregations ( see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modelling  and we might want to provide a coherent way to model these aggregations. For example, mapping the above example on qualified relations.
+ - #aspect  6: Should Dataset Series declare what is the varying variable? e.g., in the example, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable.      Do we want to support other than spatial and temporal series?   ( in the case,  we might borrow some ideas such as data structures In RDF cube? )
+ - #aspect 7:  there are other types of data aggregations ( see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modeling and we might want to provide a coherent way to model these aggregations. For example, by mapping the above example into qualified relations.
   
- - are there other aspects to consider?
+ - Are there other aspects to consider?
 
