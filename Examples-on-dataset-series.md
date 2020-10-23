@@ -204,7 +204,7 @@ The spatial coverage of each dataset is specified by a geographic bounding box. 
 
 ## Example 5: Content-related dataset series
 
-This example is about datasets each collecting data about emissions of specific air pollutants, collected on a daily basis from sensors located at the average distance of 500m. The datasets concern for the same geographical area (here, Milan, Italy) and the same time period (year 2018). 
+This example is about datasets each collecting data about emissions of specific air pollutants, collected on a daily basis from sensors located at the average distance of 500m. The datasets is about the same geographical area (here, Milan, Italy) and the same time period (year 2018). 
 
 The dataset series groups them together to enable users to find data related to all the measured emissions of air pollutants.
 
