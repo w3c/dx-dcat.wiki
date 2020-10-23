@@ -1,3 +1,9 @@
+> ℹ️ Page created following discussion in https://www.w3.org/2020/10/20-dxwg-minutes#t03
+>
+> Linked issues: 
+> - https://github.com/w3c/dxwg/issues/806
+> - https://github.com/w3c/dxwg/issues/868#issuecomment-713485006
+
 We collect some examples for tuning the DCAT support for dataset series. The following examples are meant to ease the discussion and do not aim to provide official guidance on how Dataset Series must be dealt with DCAT 3.
 
 Let's consider an example of Dataset Series, ex:budget, and list some of the discussions (hereafter, named "aspects"). The group has discussed most of the aspects in [issue 868](https://github.com/w3c/dxwg/issues/868) and related GitHub issues. 
