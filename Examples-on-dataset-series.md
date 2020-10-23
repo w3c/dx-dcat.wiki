@@ -129,7 +129,13 @@ The previous 2 examples can be combined to create a dataset series containing da
 
 ## Example 4: Another space-related dataset series
 
-This example is about datasets of satellite images, each covering a specific geographical area (possibly overlapping), over the same time period. 
+This example is about datasets of satellite images, each covering a specific geographical area (possibly overlapping), over the same time period (year 2018).
+
+In the example, the satellite images are taken on a daily basis, with a resolution of 10m. The same temporal and spatial resolution are specified at both the dataset and dataset series level.
+
+In case the images are taken at different temporal and/or spatial resolutions, the dataset series should include all of them.
+
+The spatial coverage of each dataset is specified by a geographic bounding box. The spatial coverage of the dataset series is a bounding box corresponding to the union of the bounding boxes of each dataset.
 
 ````turtle
     ex:satellite a dcat:Dataset;
