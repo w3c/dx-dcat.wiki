@@ -11,7 +11,7 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the dis
 ## Example 1: Time-related dataset series
 ````turtle
     #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset 
-    # or dcat:Resource?\
+    # or dcat:Resource?
 
     # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and 
     # raise this issue in the aspects discussed after the examples.
@@ -270,7 +270,8 @@ The dataset series groups them together to enable users to find data related to 
 
 Other aspects we might want to consider:
 
-- #aspect  6: Should Dataset Series declare what is the varying variable? e.g., in Example 1, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable. Do we want to support other than spatial and temporal series? (in the case, we might borrow some ideas such as data structures In RDF cube?)
+- #aspect 1: Softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries should be a subclass of dcat:Dataset or dcat:Resource?
+- #aspect 6: Should Dataset Series declare what is the varying variable? e.g., in Example 1, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable. Do we want to support other than spatial and temporal series? (in the case, we might borrow some ideas such as data structures In RDF cube?)
 
   @andrea-perego: RDF Data Cube, and in particular the notion of "slices", can indeed be a useful general reference about dataset subsetting criteria and dataset series.
 - #aspect 7:  there are other types of data aggregations (see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modeling and we might want to provide a coherent way to model these aggregations. For example, by mapping the above example into qualified relations.
