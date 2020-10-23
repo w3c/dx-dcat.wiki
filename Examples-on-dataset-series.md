@@ -10,11 +10,11 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the dis
 
 ## Example 1: Time-related dataset series
 ````turtle
-    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or
-    # dcat:Resource?\
+    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset 
+    # or dcat:Resource?\
 
-    # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and raise 
-    # this issue in the aspects discussed after the examples.
+    # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and 
+    # raise this issue in the aspects discussed after the examples.
 
     ex:budget a dcat:DatasetSeries;
       dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
