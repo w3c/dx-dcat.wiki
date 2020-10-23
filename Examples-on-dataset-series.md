@@ -1,20 +1,30 @@
 # Examples on dataset series
 
-
 We collect some examples for tuning the DCAT support for dataset series. The following examples are meant to ease the discussion and do not aim to provide official guidance on how Dataset Series must be dealt with DCAT 3.
 
 Let's consider an example of Dataset Series, ex:budget, and list some of the discussions (hereafter, named "aspects"). The group has discussed most of the aspects in [issue 868](https://github.com/w3c/dxwg/issues/868) and related GitHub issues. 
 
-## Example 1: Time series
-    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or dcat:Resource?
+## Example 1: Time-related dataset series
+````turtle
+    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or dcat:Resource?\
+
+    # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and raise this issue in
+    # the aspects discussed after the examples.
+
     ex:budget a dcat:DatasetSeries;
       dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
     #aspect 2: how to express containment?
       dct:hasPart ex:budget2018 ;
       dct:hasPart ex:budget2019;
       dct:hasPart ex:budget2020;
+
     # aspect 3: temporal granularity
-	  dcat:temporalResolution "PT1Y"^^xsd:duration;
+
+    # @andrea-perego: I think temporal resolution should be specified (also) at the child dataset level.
+    # Moreover, the dataset series may have multiple statement about temporal resolution (in case child 
+    # datasets have different temporal resolution).
+
+	  dcat:temporalResolution "P1Y"^^xsd:duration;
     # aspect 4: temporal coverage 
 	  dct:temporal [ a dct:PeriodOfTime ;
 	    dcat:startDate "2018-01-01"^^xsd:date ;
@@ -22,19 +32,235 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the dis
 	  ] .
       
     #aspect 5: the parts of a Dataset Series are datasets or distributions? In the following, datasets, The discussion seems to have solved this aspect .
-    ex:budget2018 a dcat:Dataset;
+
+    # @andrea-perego: Following what stated in the DCAT2 NOTE accompanying the dcat:Distribution class,
+    # the default approach should be to create separate datasets. But dcat:Distribution can be used 
+    # otherwise, depending on the requirements of the application scenario.
+
+    ex:budget2018 a dcat:Dataset;  
 	     dct:title "Budget for 2018";
 	     dct:temporal [ a dct:PeriodOfTime ;
 		    dcat:startDate "2018-01-01"^^xsd:date ;
 		    dcat:endDate   "2018-12-31"^^xsd:date ;
 		  ] .
-	          
+
+    ex:budget2019 a dcat:Dataset;
+	     dct:title "Budget for 2019";
+	     dct:temporal [ a dct:PeriodOfTime ;
+		    dcat:startDate "2019-01-01"^^xsd:date ;
+		    dcat:endDate   "2019-12-31"^^xsd:date ;
+		  ] .
+
+    ex:budget2020 a dcat:Dataset;
+	     dct:title "Budget for 2020";
+	     dct:temporal [ a dct:PeriodOfTime ;
+		    dcat:startDate "2020-01-01"^^xsd:date ;
+		    dcat:endDate   "2020-12-31"^^xsd:date ;
+		  ] .
+````        
+
+## Example 2: Space-related dataset series
+
+This example is a variant of Example 1. It's about 2018 budget data at a country level for all European countries, collected and processed following the same criteria.
+
+This scenario usually leads to the creation of a single dataset, merging all the data. However, there may be cases where it would be desirable (or required) to publish them separately. E.g., if each dataset is produced by a different organisation (e.g., responsible for statistical reporting at the national level), it may be important to know who is the producer of each dataset, for attribution and/or accountability.
+
+````turtle
+    ex:budget-2018 a dcat:Dataset;
+      dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
+    #aspect 2: how to express containment?
+      dct:hasPart ex:budget-2018-fr ;
+      dct:hasPart ex:budget-2018-be ;
+      dct:hasPart ex:budget-2018-it ;
+      ...
+    # aspect 3: temporal granularity
+	  dcat:temporalResolution "P1Y"^^xsd:duration;
+    # aspect 4: temporal coverage 
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+    # aspect 4.A: spatial coverage 
+	  dct:spatial <http://publications.europa.eu/resource/dataset/country/FRA> ,
+            <http://publications.europa.eu/resource/dataset/country/BEL> ,
+            <http://publications.europa.eu/resource/dataset/countryITA> ,
+            ...
+          .
+      
+    ex:budget-fr-2018 a dcat:Dataset;
+	  dct:title "France budget for 2018";
+	  dcat:temporalResolution "P1Y"^^xsd:duration;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/dataset/country/FRA> .
+
+    ex:budget-be-2018 a dcat:Dataset;
+	  dct:title "Belgium budget for 2018";
+	  dcat:temporalResolution "P1Y"^^xsd:duration;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/dataset/country/BEL> .
+
+    ex:budget-it-2018 a dcat:Dataset;
+	  dct:title "Italy budget for 2018";
+	  dcat:temporalResolution "P1Y"^^xsd:duration;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/dataset/countryITA> .
+
+     ...
+````
+
+## Example 3: Time-related and space-related dataset series
+
+The previous 2 examples can be combined to create a dataset series containing dataset for annual budget data for each country.
+
+## Example 4: Another space-related dataset series
+
+This example is about datasets of satellite images, each covering a specific geographical area (possibly overlapping), over the same time period. 
+
+````turtle
+    ex:satellite a dcat:Dataset;
+      dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
+    #aspect 2: how to express containment?
+      dct:hasPart ex:satellite-1 ;
+      dct:hasPart ex:satellite-2 ;
+      dct:hasPart ex:satellite-3 ;
+      ...
+    # aspect 3: temporal granularity
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+    # aspect 3.A: spatial resolution
+	  dcat:spatialResolutionInMeters "10"^^xsd:decimal ;
+    # aspect 4: temporal coverage 
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+    # aspect 4.A: spatial coverage 
+	  dct:spatial [ a dct:Location ;
+            dcat:bbox "POLYGON(...)"^^geosparql:wktLiteral
+          ]
+          .
+      
+    ex:satellite-1 a dcat:Dataset;
+	  dct:title "Satellite images for area 1";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "10"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial [ a dct:Location ;
+            dcat:bbox "POLYGON(...)"^^geosparql:wktLiteral
+          ]
+          .
+
+    ex:satellite-2 a dcat:Dataset;
+	  dct:title "Satellite images for area 2";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "10"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial [ a dct:Location ;
+            dcat:bbox "POLYGON(...)"^^geosparql:wktLiteral
+          ]
+          .
+
+    ex:satellite-3 a dcat:Dataset;
+	  dct:title "Satellite images for area 3";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "10"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial [ a dct:Location ;
+            dcat:bbox "POLYGON(...)"^^geosparql:wktLiteral
+          ]
+          .
+
+     ...
+````
+
+## Example 5: Content-related dataset series
+
+This example is about datasets each collecting data about emissions of specific air pollutants, collected on a daily basis from sensors located at the average distance of 500m. The datasets concern for the same geographical area (here, Milan, Italy) and the same time period (year 2018). 
+
+The dataset series groups them together to enable users to find data related to all the measured emissions of air pollutants.
+
+````turtle
+    ex:emissions a dcat:Dataset;
+      dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
+    #aspect 2: how to express containment?
+      dct:hasPart ex:emissions-co2 ;
+      dct:hasPart ex:emissions-nh3 ;
+      dct:hasPart ex:satellite-pm10 ;
+      ...
+    # aspect 3: temporal granularity
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+    # aspect 3.A: spatial resolution
+	  dcat:spatialResolutionInMeters "500"^^xsd:decimal ;
+    # aspect 4: temporal coverage 
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+    # aspect 4.A: spatial coverage 
+	  dct:spatial <http://publications.europa.eu/resource/authority/place/ITA_MIL>
+          .
+      
+    ex:emissions-co2 a dcat:Dataset;
+	  dct:title "CO2 emissions";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "500"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/authority/place/ITA_MIL>
+          .
+
+    ex:emissions-nh3 a dcat:Dataset;
+	  dct:title "NH3 emissions";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "500"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/authority/place/ITA_MIL>
+          .
+
+    ex:emissions-pm10 a dcat:Dataset;
+	  dct:title "PM10 emissions";
+	  dcat:temporalResolution "P1D"^^xsd:duration;
+	  dcat:spatialResolutionInMeters "500"^^xsd:decimal ;
+	  dct:temporal [ a dct:PeriodOfTime ;
+	    dcat:startDate "2018-01-01"^^xsd:date ;
+	    dcat:endDate   "2018-12-31"^^xsd:date ;
+	  ] ;
+	  dct:spatial <http://publications.europa.eu/resource/authority/place/ITA_MIL>
+          .
+
+     ...
+````
+
+## Discussion
 
 
 Other aspects we might want to consider:
 
- - #aspect  6: Should Dataset Series declare what is the varying variable? e.g., in the example, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable.      Do we want to support other than spatial and temporal series?   ( in the case,  we might borrow some ideas such as data structures In RDF cube? )
- - #aspect 7:  there are other types of data aggregations ( see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modeling and we might want to provide a coherent way to model these aggregations. For example, by mapping the above example into qualified relations.
+- #aspect  6: Should Dataset Series declare what is the varying variable? e.g., in Example 1, it is time, we have a series developed along to years (2018, 2019, 2020). For temporal and spatial series, dcat:temporalResolution and dcat:spatialResolution, if added to the new class dcat:DatasetSeries, might give the gist of the varying variable. Do we want to support other than spatial and temporal series? (in the case, we might borrow some ideas such as data structures In RDF cube?)
+- #aspect 7:  there are other types of data aggregations ( see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modeling and we might want to provide a coherent way to model these aggregations. For example, by mapping the above example into qualified relations.
   
+- (@andrea-perego) #aspect 8: Should we support multi-level dataset series, as in ISO 19115? I.e., the child of a dataset series can be either a dataset or another series (which can in turn contain datasets and other series).
+- (#andrea-perego) #aspect 9: For time-related dataset series, besides the containment relationship, also those specifying the prev / next / latest dataset in the series are relevant (this aspect is partially covered in [the extended draft of the versioning section](https://w3c.github.io/dxwg/dcat/#version-types)). Actually, depending on the use case, the latter can be more relevant than the containment one
  - Are there other aspects to consider?
-
