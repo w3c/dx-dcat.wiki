@@ -10,10 +10,11 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the dis
 
 ## Example 1: Time-related dataset series
 ````turtle
-    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or dcat:Resource?\
+    #aspect 1: softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries is subclass of dcat:Dataset or
+    # dcat:Resource?\
 
-    # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and raise this issue in
-    # the aspects discussed after the examples.
+    # @andrea-perego: I would stick in the examples to what is possible with the current version of DCAT, and raise 
+    # this issue in the aspects discussed after the examples.
 
     ex:budget a dcat:DatasetSeries;
       dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series> ;
@@ -35,7 +36,8 @@ Let's consider an example of Dataset Series, ex:budget, and list some of the dis
 	    dcat:endDate   "2020-12-31"^^xsd:date ;
 	  ] .
       
-    #aspect 5: the parts of a Dataset Series are datasets or distributions? In the following, datasets, The discussion seems to have solved this aspect .
+    #aspect 5: the parts of a Dataset Series are datasets or distributions? In the following, datasets, 
+    # The discussion seems to have solved this aspect .
 
     # @andrea-perego: Following what stated in the DCAT2 NOTE accompanying the dcat:Distribution class,
     # the default approach should be to create separate datasets. But dcat:Distribution can be used 
