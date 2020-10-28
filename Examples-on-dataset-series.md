@@ -290,3 +290,9 @@ Other aspects we might want to consider:
 - (@andrea-perego) #aspect 10: In relation to #aspect 6: where the variables should be specified? At the level of datasets, series, or both? In case the variables are different in child datasets (e.g., different spatial or temporal resolution), how this should be specified at the dataset series level?
 
  - Are there other aspects to consider?
+
+   > @riccardo-albertoni: we might want to group the aspects to ease their discussion 
+   > For example:
+   >- Aspect 1 might relate to aspects 5 and 8. Let's say they deal with "how the dataset series fit in the DCAT backbone"?
+   >- Aspect 6 relates to aspects 7 and 10. As 10 explicitly refers to 6, while using RDF cube structure could be an alternative or a complement to the aggregation by qualified relations. Let's say they deal with "Aggregation vs (qualified) relation and slicing"?
+   
