@@ -271,6 +271,7 @@ The dataset series groups them together to enable users to find data related to 
 Other aspects we might want to consider:
 
 - #aspect 1: Softyping or new class e.g., dcat:DatasetSeries? dcat:DatasetSeries should be a subclass of dcat:Dataset or dcat:Resource?
+  > @riccardo-albertoni: Just for completing the list of the possible superclass, I wonder if also dcat:Catalog might be an option.
 - ...
 - #aspect 5: the parts of a Dataset Series are datasets or distributions? In the following, datasets. The discussion seems to have solved this aspect .
 
