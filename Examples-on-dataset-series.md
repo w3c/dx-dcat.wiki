@@ -281,7 +281,11 @@ Other aspects we might want to consider:
 - #aspect 7:  there are other types of data aggregations (see Makx's list at [issue 868](https://github.com/w3c/dxwg/issues/868#issuecomment-616628077)), which might be worth modeling and we might want to provide a coherent way to model these aggregations. For example, by mapping the above example into qualified relations.
   
 - (@andrea-perego) #aspect 8: Should we support multi-level dataset series, as in ISO 19115? I.e., the child of a dataset series can be either a dataset or another series (which can in turn contain datasets and other series).
+
+  >@riccardo-albertoni: Yes, I guess multi-level dataset series might be needed, considering that they are already included in other standards, I wonder if we can have this almost for free if we model the child as dataset, and dataseries as subclass of dataset. 
 - (@andrea-perego) #aspect 9: For time-related dataset series, besides the containment relationship, also those specifying the prev / next / latest dataset in the series are relevant (this aspect is partially covered in [the extended draft of the versioning section](https://w3c.github.io/dxwg/dcat/#version-types)). Actually, depending on the use case, the latter can be more relevant than the containment one
+
+  >@riccardo-albertoni: Yes, I think it does not harm to include this possibility, and the solution you have identified in the Pull Request draft based on adms's prev /next/ latest, work fine for me.
 - (@andrea-perego) #aspect 10: In relation to #aspect 6: where the variables should be specified? At the level of datasets, series, or both? In case the variables are different in child datasets (e.g., different spatial or temporal resolution), how this should be specified at the dataset series level?
 
  - Are there other aspects to consider?
