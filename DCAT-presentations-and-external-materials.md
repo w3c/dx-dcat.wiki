@@ -1,0 +1,2 @@
+* Link to a short registration to see Peter's talk to DCMI: https://register.gotowebinar.com/recording/2284245713239733520 
+* Alejandra's talk for the UN Data Forum where she also mentioned DCAT: https://agbeltran.github.io/talks/2020-10-16-UN-DataForum
