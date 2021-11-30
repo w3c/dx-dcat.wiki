@@ -316,7 +316,9 @@ This section is a work in progress providing additional examples. The idea under
 	     dcat:startDate "2018-01-01"^^xsd:date ; 
 	     dcat:endDate "2020-12-31"^^xsd:date ; 
 	 ] ; 
-	 dcterms:spatial http://publications.europa.eu/resource/dataset/country/BEL> , <http://publications.europa.eu/resource/dataset/country/FRA> , <http://publications.europa.eu/resource/dataset/country/ITA> , 
+	 dcterms:spatial <http://publications.europa.eu/resource/dataset/country/BEL> , 
+<http://publications.europa.eu/resource/dataset/country/FRA> , 
+<http://publications.europa.eu/resource/dataset/country/ITA> , 
 	 ... ; 
 	 dcat:distribution ex:budget-all;
 		
@@ -391,6 +393,7 @@ This section is a work in progress providing additional examples. The idea under
 
 ## Questions and Notes for the Brainstorming   
 
+### Solution 1  -  as in the second DCAT working draft and the current editors draft
 The current DCAT Editor Draft and the second DCAT working draft acknowledge some flexibility on what to consider as items of [dcat:datasetSeries](https://www.w3.org/TR/2021/WD-vocab-dcat-3-20210504/#Class:Dataset_Series), which already includes the use of Distributions in place of Datasets.
 
 Indeed, the property [dcat:inSeries](https://www.w3.org/TR/2021/WD-vocab-dcat-3-20210504/#Property:dataset_in_series), which links the items to data series, has no domain specified, and its usage note says  
@@ -404,14 +407,17 @@ In order to refine and clarify the recommendation, we might want to answer the f
 
 - Should we keep Dataset as the primary choice solution for representing Items in the dataset series,  suggesting the use of Distributions only when strictly needed (e.g., high frequent publication of the Items)?
 
+### Solution 2 - Alternative Modelling Pattern
+![Diagram showing an alternative pattern for data set Series](https://raw.githubusercontent.com/wiki/w3c/dxwg/images/dcat-datasetSeries.drawio.svg)
+
+### Grounding Use Cases 
+
 - Examples of  theoretically possible use cases that might require to use datasets as Series\' Items:
 	- Dataseries provides Series Items that  are in more than one format  (Data on the web best practice, Best Practice 14: Provide data in multiple formats, https://www.w3.org/TR/dwbp/#dataFormats )
 	- Dataseries whose items are provided by mixed providers see https://github.com/w3c/dxwg/issues/1395 (a fictional another example could be a European dataset series built upon the national observations)
 	- multi-level dataset series (the grounding use case for this is  ISO 19115)
 - Example of use cases that might profit from distribution as series Items
 	- High-frequently updated dataset series.
-### Alternative Modelling Pattern
-![Diagram showing an alternative pattern for data set Series](https://raw.githubusercontent.com/wiki/w3c/dxwg/images/dcat-datasetSeries.drawio.svg)
 
 	
 <!--stackedit_data:
