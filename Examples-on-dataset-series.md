@@ -410,6 +410,9 @@ In order to refine and clarify the recommendation, we might want to answer the f
 	- multi-level dataset series (the grounding use case for this is  ISO 19115)
 - Example of use cases that might profit from distribution as series Items
 	- High-frequently updated dataset series.
+### Alternative Modelling Pattern
+![Diagram showing an alternative pattern for data set Series](https://raw.githubusercontent.com/wiki/w3c/dxwg/images/dcat-datasetSeries.drawio.svg)
+
 	
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbNjY4OTYwNTA5LC0yMTQwMDYyMjY0LDEzOD
