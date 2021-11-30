@@ -406,8 +406,8 @@ In order to refine and clarify the recommendation, we might want to answer the f
 
 - Examples of  theoretically possible use cases that might require to use datasets as Series\' Items:
 	- Dataseries provides Series Items that  are in more than one format  (Data on the web best practice, Best Practice 14: Provide data in multiple formats, https://www.w3.org/TR/dwbp/#dataFormats )
-	- Dataseries whose items are provided by mixed providers see https://github.com/w3c/dxwg/issues/1395 ( a fictional another example could be a European dataset series built upon the national observations)
-	- Multilevel Hierarchical dataset series (what was the grounding  use case for this (INSPIRE or similar)?)
+	- Dataseries whose items are provided by mixed providers see https://github.com/w3c/dxwg/issues/1395 (a fictional another example could be a European dataset series built upon the national observations)
+	- multi-level dataset series (the grounding use case for this is  ISO 19115)
 - Example of use cases that might profit from distribution as series Items
 	- High-frequently updated dataset series.
 	
