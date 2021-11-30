@@ -389,7 +389,7 @@ This section is a work in progress providing additional examples. The idea under
 ````        
 
 
-## Questions Notes for the Brainstorming  
+## Questions and Notes for the Brainstorming   
 
 The current DCAT Editor Draft and the second DCAT working draft acknowledge some flexibility on what to consider as items of [dcat:datasetSeries](https://www.w3.org/TR/2021/WD-vocab-dcat-3-20210504/#Class:Dataset_Series), which already includes the use of Distributions in place of Datasets.
 
