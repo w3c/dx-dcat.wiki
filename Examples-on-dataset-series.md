@@ -1,3 +1,4 @@
+# 1. Examples 2020
 > ℹ️ Page created following discussion in https://www.w3.org/2020/10/20-dxwg-minutes#t03
 >
 > Linked issues: 
@@ -295,4 +296,125 @@ Other aspects we might want to consider:
    > For example:
    >- Aspect 1 might relate to aspects 5 and 8. Let's say they deal with "how the dataset series fit in the DCAT backbone"?
    >- Aspect 6 relates to aspects 7 and 10. As 10 explicitly refers to 6, while using RDF cube structure could be an alternative or a complement to the aggregation by qualified relations. Let's say they deal with "Aggregation vs (qualified) relation and slicing"?
-   
+
+# 2. Examples using distributions as items for DataSeries 
+This section is a work in progress providing additional examples. The idea under discussion is that in some cases, for example when series include items created with high frequency,  distributions can be added to the series without proxy datasets. 
+
+ This section is solely for the purpose of discussion and brainstorming of  issue # [1429](https://github.com/w3c/dxwg/issues/1429) .
+
+
+## Example 2.1: Time and space related  series   using only distributions without datasets.
+````turtle
+
+    ex:budget a dcat:DatasetSeries ;
+     dcterms:title "Budget data"@en ; 
+     dcterms:issued "2019-01-01"^^xsd:date ;
+     dcterms:modified "2021-01-01"^^xsd:date ;
+     dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+     dcat:temporalResolution "P1Y"^^xsd:duration ; 
+     dcterms:temporal [ a dcterms:PeriodOfTime ; 
+	     dcat:startDate "2018-01-01"^^xsd:date ; 
+	     dcat:endDate "2020-12-31"^^xsd:date ; 
+	 ] ; 
+	 dcterms:spatial http://publications.europa.eu/resource/dataset/country/BEL> , <http://publications.europa.eu/resource/dataset/country/FRA> , <http://publications.europa.eu/resource/dataset/country/ITA> , 
+	 ... ; 
+	 dcat:distribution ex:budget-all;
+		
+	 .
+	
+ # the whole dataseries can be access via service
+	ex:budget-all a dcat:Distribution; 
+	  dcterms:title "budget dataset";
+	  dcat:service ex:budgetService;
+	   .
+
+ 
+	ex:budgetService a dcat:DataService;
+	  dcat:endpointDescription <http://example.org/budget> ;
+	  dcat:endpointURL <http://example.org/api/budget-all> ;
+	  dcat:servesDataset ex:budget ;
+	  .
+	   
+ # specific partitions of the dataset are distributed as csv		 
+	ex:budget-2018-be a dcat:Distribution ; 
+		dcterms:title "Belgium budget data for year 2018"@en ; 
+		dcat:inSeries ex:budget ;
+		dcterms:issued "2019-01-01"^^xsd:date ; 
+		dcat:next ex:budget-2019-be ;
+		dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+		dcat:downloadURL <http//:example.org/budget-2018-be-csv>;
+		dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> ;
+		dcat:temporalResolution "P1Y"^^xsd:duration ;
+		dcterms:temporal [ a dcterms:PeriodOfTime ;
+			 dcat:startDate "2018-01-01"^^xsd:date ; 
+			 dcat:endDate "2018-12-31"^^xsd:date ; 
+	     ] ; 
+	     dcterms:spatial <http://publications.europa.eu/resource/dataset/country/BEL> ; 
+		. 
+	... 
+	  
+	ex:budget-2018-fr a dcat:Distribution ; 
+		dcterms:title "France budget data for year 2018"@en ; 
+		dcat:inSeries ex:budget ; 
+		dcterms:issued "2019-01-01"^^xsd:date ; 
+		dcat:next ex:budget-2019-fr ; 
+		dcat:downloadURL <http//:example.org/budget-2019-fr-csv>;
+		dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> ;
+		dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ; 
+		dcat:temporalResolution "P1Y"^^xsd:duration ;
+		dcterms:temporal [ a dcterms:PeriodOfTime ; 
+			dcat:startDate "2018-01-01"^^xsd:date ; 
+			dcat:endDate "2018-12-31"^^xsd:date ; 
+		] ; 
+		dcterms:spatial <http://publications.europa.eu/resource/dataset/country/FRA> ;
+		. 
+	... 
+
+	ex:budget-2018-it a dcat:Distribution ; 
+		dcterms:title "Italy budget data for year 2018"@en ; 
+		dcat:inSeries ex:budget ; 
+		dcterms:issued "2019-01-01"^^xsd:date ;
+		dcat:next ex:budget-2019-it ; 
+		dcat:downloadURL <http//:example.org/budget-2019-it-csv>;
+		dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> ;
+		dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ; 	
+		dcat:temporalResolution "P1Y"^^xsd:duration ; 
+			dcterms:temporal [ a dcterms:PeriodOfTime ; 
+				dcat:startDate "2018-01-01"^^xsd:date ; 
+				dcat:endDate "2018-12-31"^^xsd:date ; 
+		] ; 
+		dcterms:spatial <http://publications.europa.eu/resource/dataset/country/ITA> ; 
+	. 
+	...
+````        
+
+
+## Questions Notes for the Brainstorming  
+
+The current DCAT Editor Draft and the second DCAT working draft acknowledge some flexibility on what to consider as items of [dcat:datasetSeries](https://www.w3.org/TR/2021/WD-vocab-dcat-3-20210504/#Class:Dataset_Series), which already includes the use of Distributions in place of Datasets.
+
+Indeed, the property [dcat:inSeries](https://www.w3.org/TR/2021/WD-vocab-dcat-3-20210504/#Property:dataset_in_series), which links the items to data series, has no domain specified, and its usage note says  
+`
+Normally, child datasets in dataset series are represented as dcat:Dataset. The use of dcat:Distribution for typing child datasets is however recognized as a possible alternative, whenever it addresses more effectively the requirements of a given application scenario.
+`
+
+However, it does not provide deep guidelines and examples about this solution. 
+
+In order to refine and clarify the recommendation, we might want to answer the following macro-question:
+
+- Should we keep Dataset as the primary choice solution for representing Items in the dataset series,  suggesting the use of Distributions only when strictly needed (e.g., high frequent publication of the Items)?
+
+- Examples of  theoretically possible use cases that might require to use datasets as Series\' Items:
+	- Dataseries provides Series Items that  are in more than one format  (Data on the web best practice, Best Practice 14: Provide data in multiple formats, https://www.w3.org/TR/dwbp/#dataFormats )
+	- Dataseries whose items are provided by mixed providers see https://github.com/w3c/dxwg/issues/1395 ( a fictional another example could be a European dataset series built upon the national observations)
+	- Multilevel Hierarchical dataset series (what was the grounding  use case for this (INSPIRE or similar)?)
+- Example of use cases that might profit from distribution as series Items
+	- High-frequently updated dataset series.
+	
+<!--stackedit_data:
+eyJoaXN0b3J5IjpbNjY4OTYwNTA5LC0yMTQwMDYyMjY0LDEzOD
+Y1MjQ1MDAsMTE5OTMwNzgzNywtMTY3MjE2NzMzNSw5NzIwNjgx
+NjUsODYwNTI1MjAyLC00MDI4MDYxNTEsLTE4NzA3MzAyLC04Mj
+IwNDM1NDMsLTcyMjU3NDExOCwzNjQzNzAxNTYsMTk3NjgyMzY5
+OSw5MTA5NDEwNDhdfQ==
+-->
