@@ -1,5 +1,3 @@
-# Examples of strategies for Addressing DCAT Issues - 2026
-
 This note outlines a few possible approaches for progressing the resolution of the current [DCAT issues tracked on GitHub](https://github.com/w3c/dxwg/issues?q=is%3Aissue%20state%3Aopen%20label%3Adcat). The following strategies are proposed to support decision-making for the next phase of the DCAT activity. The strategies can be conbined or alternated.
 
 ## 1. Class-of-Change Issue Labeling
