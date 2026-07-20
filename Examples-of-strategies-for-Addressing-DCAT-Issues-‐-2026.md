@@ -19,7 +19,7 @@ This classification enables a first prioritization step by separating non-normat
 
 A second approach is to group issues by thematic similarity so they can be addressed in focused sprints. This may help editors and contributors work on clusters of related issues together, especially where issues are interdependent or touch the same part of the specification.
 
-These sprints could later be reflected in GitHub milestones, helping the group track progress and communicate how the specification is evolving over time. The sprint-based approach could also be combined with class-of-change labeling, for example, by treating editorial issues as a natural first sprint.
+These sprints could later be reflected in GitHub milestones or projects, helping the group track progress and communicate how the specification is evolving over time. The sprint-based approach could also be combined with class-of-change labeling, for example, by treating editorial issues as a natural first sprint.
 
 Some existing labels may already provide a starting point for this kind of grouping.
 
